@@ -1,8 +1,8 @@
 {
   "version": 2,
   "date": "2026-12-08",
-  "generated_at": "2026-12-08 00:06:46",
-  "batch_filter": "morning",
+  "generated_at": "2026-12-08 11:39:36",
+  "batch_filter": "evening",
   "counts": {
     "total": 2,
     "published": 2,
@@ -44,19 +44,19 @@
   },
   "records": [
     {
-      "title": "塞维利亚半场2-1到6-1马拉加，西甲这场选择更狠",
+      "title": "没想到阿森纳31分还连平，北伦敦德比又卡住",
       "slug": "",
-      "batch_name": "晨读",
-      "platform_id": "7716717362992497187",
+      "batch_name": "晚间",
+      "platform_id": "7716895936747668010",
       "reason": "",
       "images": 3,
       "status": "published"
     },
     {
-      "title": "曼城579对96这账太绕，没想到裁决周日公布",
+      "title": "津门虎41.4万人次上座率，天津球市vs冷清看台",
       "slug": "",
-      "batch_name": "晨读",
-      "platform_id": "7716717666848752143",
+      "batch_name": "晚间",
+      "platform_id": "7716896226817360427",
       "reason": "",
       "images": 3,
       "status": "published"

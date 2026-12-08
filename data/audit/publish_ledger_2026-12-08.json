@@ -1,14 +1,15 @@
 {
   "version": 2,
   "date": "2026-12-08",
-  "generated_at": "2026-12-08 00:06:46",
-  "batch_filter": "morning",
+  "generated_at": "2026-12-08 11:39:36",
+  "batch_filter": "evening+morning",
   "batches": [
+    "evening",
     "morning"
   ],
   "counts": {
-    "total": 2,
-    "published": 2,
+    "total": 4,
+    "published": 4,
     "failed": 0,
     "skipped_prediction": 0,
     "skipped_already_published": 0,
@@ -16,16 +17,16 @@
     "published_without_cover": 0,
     "drafts": 2,
     "dropped_compliance": 0,
-    "lost_upstream": 0,
+    "lost_upstream": -2,
     "published_with_title_gate_issue": 0
   },
   "identity": {
-    "n_records": 2,
-    "known_status": 2,
+    "n_records": 4,
+    "known_status": 4,
     "unaccounted_status": 0,
     "records_identity_ok": true,
-    "cover_ok": true,
-    "lost_upstream": 0,
+    "cover_ok": false,
+    "lost_upstream": -2,
     "scope": "day_cumulative",
     "available": true,
     "reason": ""
@@ -36,6 +37,26 @@
     "missing_meta": false
   },
   "records": [
+    {
+      "title": "没想到阿森纳31分还连平，北伦敦德比又卡住",
+      "slug": "",
+      "batch_name": "晚间",
+      "platform_id": "7716895936747668010",
+      "reason": "",
+      "images": 3,
+      "status": "published",
+      "batch": "evening"
+    },
+    {
+      "title": "津门虎41.4万人次上座率，天津球市vs冷清看台",
+      "slug": "",
+      "batch_name": "晚间",
+      "platform_id": "7716896226817360427",
+      "reason": "",
+      "images": 3,
+      "status": "published",
+      "batch": "evening"
+    },
     {
       "title": "塞维利亚半场2-1到6-1马拉加，西甲这场选择更狠",
       "slug": "",
