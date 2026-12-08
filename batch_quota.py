@@ -28,13 +28,14 @@ LEDGER_PATH = PROJECT_ROOT / "data" / "uplift_ledger.json"
 # 不依赖 constants 的兜底值：constants 不可用时仍能按纪律回落到常态 2 篇
 _FALLBACK = {
     "normal_max": 2,
-    "uplift": {"morning": 3, "noon": 3, "evening": 2},
-    "daily_min": 6,
-    "daily_max": 8,
-    "uplift_reasons": ("thursday_boost", "s_level_event"),
-    "uplift_weekly_limit": 2,
+    "per_batch_normal": {"morning": 2, "noon": 1, "evening": 2},
+    "uplift": {"morning": 2, "noon": 1, "evening": 2},
+    "daily_min": 5,
+    "daily_max": 5,
+    "uplift_reasons": (),
+    "uplift_weekly_limit": 0,
     "thursday_weekday": 3,
-    "source": "策略手册 第五章 / 完善计划 12.1",
+    "source": "策略手册 第五章 / 完善计划 12.1 / 用户指定日更 5 篇（晨2午1晚2，不加发）",
 }
 
 VALID_BATCHES = ("morning", "noon", "evening")
@@ -53,9 +54,17 @@ def policy() -> dict:
     return dict(_FALLBACK)
 
 
-def normal_max() -> int:
-    """常态单批上限（篇）。"""
-    return int(policy()["normal_max"])
+def normal_max(batch: str | None = None) -> int:
+    """常态单批上限（篇）。
+
+    传 batch 时取 per_batch_normal 中该批的常态值（缺省回落到 normal_max）；
+    不传 batch 时返回全局常态上限。
+    """
+    pol = policy()
+    if batch:
+        table = pol.get("per_batch_normal") or {}
+        return int(table.get(batch, pol["normal_max"]))
+    return int(pol["normal_max"])
 
 
 def uplift_max(batch: str) -> int:
@@ -111,7 +120,7 @@ def decide(batch: str, *, weekday: int | None = None, uplift_reason: str | None 
               weekly_limit / weekly_used / detail（供打印与验收）
     """
     pol = policy()
-    normal = int(pol["normal_max"])
+    normal = normal_max(batch)
     cap = uplift_max(batch)
     limit = int(pol["uplift_weekly_limit"])
     used = int(weekly_uplifted or 0)
