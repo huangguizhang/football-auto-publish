@@ -265,13 +265,16 @@ BATCH_TYPES = {
 # 执行细节见 batch_quota.py；本块是唯一权威数值来源，勿在别处硬编码。
 BATCH_QUOTA = {
     "normal_max": 2,
-    "uplift": {"morning": 3, "noon": 3, "evening": 2},
-    "daily_min": 6,
-    "daily_max": 8,
-    "uplift_reasons": ("thursday_boost", "s_level_event"),
-    "uplift_weekly_limit": 2,
+    # 每批常态篇数（2026-12-08 用户指定：晨 2 / 午 1 / 晚 2，日合计 5 篇）
+    "per_batch_normal": {"morning": 2, "noon": 1, "evening": 2},
+    "uplift": {"morning": 2, "noon": 1, "evening": 2},
+    "daily_min": 5,
+    "daily_max": 5,
+    # 关闭加发：用户要求每日严格 5 篇，任何情况（含周四/S 级事件）都不加发
+    "uplift_reasons": (),
+    "uplift_weekly_limit": 0,
     "thursday_weekday": 3,          # 0=周一 … 3=周四
-    "source": "策略手册 第五章 / 完善计划 12.1",
+    "source": "策略手册 第五章 / 完善计划 12.1 / 用户指定日更 5 篇（晨2午1晚2，不加发）",
 }
 
 # --- Batch Column Configuration (v2: Column System) ---
@@ -329,8 +332,8 @@ BATCH_CONFIG = {
     "noon": {
         "name": "午间",
         "time": "12:00",
-        # 常态 2 篇；周四或 S 级事件可加发到 3 篇（午间为主投时段，手册上限 2-3）
-        "max_articles": 2,
+        # 常态 1 篇（2026-12-08 用户指定日更 5 篇：晨2午1晚2）；周四或 S 级事件可加发到 2 篇
+        "max_articles": 1,
         "reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
         "overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
         "slots": [
