@@ -925,6 +925,43 @@ def publish_article(page, article, date_str, draft_mode=False):
         except Exception:
             pass
 
+    # === 声明原创（可选，默认关闭，用环境变量 TOUTIAO_DECLARE_ORIGINAL=1 启用）===
+    # 注意：头条号平台规定「AI 创作内容」不可声明原创，违规扣 20 信用分/次。
+    # 若账号确已开通「文章原创」权益且内容符合原创标准，才建议开启。
+    if os.environ.get("TOUTIAO_DECLARE_ORIGINAL") == "1":
+        try:
+            _declared = False
+            # 「声明原创」通常在发文设置区；部分版本需先点「更多设置/发文设置」展开
+            for label in ["声明原创", "原创"]:
+                try:
+                    el = page.locator(f'text="{label}"').first
+                    if el.is_visible(timeout=1500):
+                        el.click(force=True)
+                        page.wait_for_timeout(800)
+                        _declared = True
+                        print(f"  ✅ 已勾选「{label}」")
+                        break
+                except Exception:
+                    continue
+            # 勾选后可能弹出「声明原创须知」，需同意协议并确定
+            if _declared:
+                for agree_label in ["同意", "确定", "我同意", "确认"]:
+                    try:
+                        btn = page.locator(f'text="{agree_label}"').first
+                        if btn.is_visible(timeout=1500):
+                            btn.click(force=True)
+                            page.wait_for_timeout(800)
+                            print(f"  ✅ 已确认原创协议（{agree_label}）")
+                            break
+                    except Exception:
+                        continue
+            else:
+                print(f"  ⚠️  未找到「声明原创」控件，跳过（可能账号未开通原创权益）")
+        except Exception as e:
+            print(f"  ⚠️  声明原创设置失败（不阻塞发布）: {e}")
+    else:
+        print(f"  ℹ️  声明原创未启用（默认关闭；如需启用请设 TOUTIAO_DECLARE_ORIGINAL=1）")
+
     # === Publish or Save Draft ===
     page.wait_for_timeout(2000)
     if draft_mode:
