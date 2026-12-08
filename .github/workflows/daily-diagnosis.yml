@@ -1,0 +1,65 @@
+name: 每日内容诊断（复盘 · 对标 · 反同质化/去AI味）
+
+# 2026-12-08 建立。为什么单独一个 workflow 而不是塞进 daily-result：
+#   daily-result（08:10 CST）是「门禁」，看规则过没过、红了要拦；
+#   本 workflow（15:00 CST）是「复盘」，看数据好不好、该怎么优化——
+#   它要等 toutiao-collector（14:05）→ perf-ingest（14:40）把昨日真实数据入库后才有意义。
+#
+# 产出：data/diagnosis/daily_<date>.md + daily_diagnosis_latest.json
+# 内容：①昨日展现/阅读/评论自查 ②对标头部账号爆款差距 ③标题同质化+AI味检测 → 优化方向。
+
+on:
+  schedule:
+    # 07:00 UTC = 15:00 CST：晚于 perf-ingest 14:40，确保昨日数据已入库
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-diagnosis
+  cancel-in-progress: false
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 配置 Git 凭据
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 安装依赖
+        run: |
+          python3 -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+
+      - name: 运行每日内容诊断
+        id: diagnosis
+        run: |
+          python3 scripts/daily_diagnosis.py || true
+
+      - name: 回写诊断报告
+        if: always()
+        run: |
+          git add -f data/diagnosis || true
+          if git diff --cached --quiet; then
+            echo "无诊断报告变更"
+            exit 0
+          fi
+          git commit -m "chore(diagnosis): 每日内容诊断报告（复盘/对标/反同质化去AI味）"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then break; fi
+            git pull --rebase origin main || true
+          done
