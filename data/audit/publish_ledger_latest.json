@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08 11:39:36",
-  "batch_filter": "evening",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09 01:56:44",
+  "batch_filter": "morning",
   "counts": {
     "total": 2,
     "published": 2,
@@ -31,7 +31,7 @@
     "available": true,
     "reason": "",
     "scope": "day_cumulative",
-    "path": "/home/runner/work/_temp/output/2026-12-08/metadata.json",
+    "path": "/home/runner/work/_temp/output/2026-12-09/metadata.json",
     "drafts": 2,
     "dropped_compliance": 0,
     "draft_total": 2,
@@ -44,19 +44,19 @@
   },
   "records": [
     {
-      "title": "没想到阿森纳31分还连平，北伦敦德比又卡住",
+      "title": "芒特第33分钟破门，曼联竟然被莱比锡第63分钟扳平",
       "slug": "",
-      "batch_name": "晚间",
-      "platform_id": "7716895936747668010",
+      "batch_name": "晨读",
+      "platform_id": "7717116821648491023",
       "reason": "",
       "images": 3,
       "status": "published"
     },
     {
-      "title": "津门虎41.4万人次上座率，天津球市vs冷清看台",
+      "title": "拜仁3-5布拉格斯拉维亚，第5分钟领先竟成背景板",
       "slug": "",
-      "batch_name": "晚间",
-      "platform_id": "7716896226817360427",
+      "batch_name": "晨读",
+      "platform_id": "7717117126649135631",
       "reason": "",
       "images": 3,
       "status": "published"
