@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-08",
+  "self_check": {
+    "date": "2026-12-08",
+    "articles": 0,
+    "reads": null,
+    "impressions": null,
+    "comments": null,
+    "click_rate": null
+  },
+  "ai_taste": {
+    "n": 4,
+    "template_ratio": 0.0,
+    "anchor_ratio": 0.25,
+    "dup_similarity": 0.081,
+    "template_words_hit": [],
+    "notes": ""
+  },
+  "benchmark": {
+    "my_median_reads": null,
+    "my_over_1000_rate": null,
+    "peers": [],
+    "baseline_file": "/home/runner/work/football-auto-publish/football-auto-publish/data/audit",
+    "note": ""
+  },
+  "recommendations": [
+    "昨日 0 篇发布——先查发布链路是否中断（batch.yml / 头条登录态）。",
+    "标题含具体锚点比例仅 25%——每条标题至少装一个「读者不知道结局」的具体信息。"
+  ]
+}
