@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T01:54:08.764184",
-  "total_articles": 2,
+  "generated_at": "2026-12-09T06:05:06.849813",
+  "total_articles": 3,
   "articles": [
     {
       "index": 1,
@@ -654,102 +654,367 @@
         "images": 3,
         "degraded": []
       }
+    },
+    {
+      "index": 1,
+      "title": "2-1反转背后，巴萨把曼城按回现实",
+      "path": "/home/runner/work/_temp/output/2026-12-09/article-1-21反转背后巴萨-40384e.md",
+      "slug": "21反转背后巴萨-40384e",
+      "tags": [
+        "Barcelona",
+        "Manchester City",
+        "Champions League",
+        "Fermin",
+        "Haaland",
+        "Raphinha",
+        "Olmo"
+      ],
+      "keywords": [
+        "Barcelona",
+        "Manchester City",
+        "Champions League",
+        "Fermin",
+        "Haaland",
+        "Raphinha",
+        "Olmo"
+      ],
+      "images": [
+        "/home/runner/work/_temp/output/2026-12-09/images/article-1-img-001.jpg",
+        "/home/runner/work/_temp/output/2026-12-09/images/article-1-img-002.jpg",
+        "/home/runner/work/_temp/output/2026-12-09/images/article-1-img-003.jpg"
+      ],
+      "image_anchors": [
+        {
+          "file": "article-1-img-001.jpg",
+          "kind": "chart:score",
+          "anchor": {
+            "kind": "score",
+            "entities": [
+              "巴萨",
+              "曼城"
+            ],
+            "numbers": [
+              "2",
+              "1"
+            ],
+            "source": "公开赛事比分",
+            "probe": "巴萨2-1曼城"
+          },
+          "confidence": "high"
+        }
+      ],
+      "image_cards": [],
+      "image_shortfall": null,
+      "image_provenance": [
+        {
+          "file": "article-1-img-001.jpg",
+          "kind": "chart:score",
+          "url": "",
+          "origin": {},
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "file": "article-1-img-002.jpg",
+          "kind": "news_body",
+          "url": "https://tu.duoduocdn.com/uploads/day_261202/6b102ee3bb1c6_1280.jpg",
+          "origin": {
+            "article_url": "https://news.zhibo8.com/zuqiu/2026-12-09/6b18cdd0625ednative.htm",
+            "query": "曼城、巴萨",
+            "alt": "队报：谢尔基对阵巴萨替补出场找回一些状态，梳理了曼城的进攻"
+          },
+          "width": 1200,
+          "height": 799
+        },
+        {
+          "file": "article-1-img-003.jpg",
+          "kind": "news_body",
+          "url": "https://tu.duoduocdn.com/uploads/day_261209/6b18cd203a17d_1280.jpg",
+          "origin": {
+            "article_url": "https://news.zhibo8.com/zuqiu/2026-12-09/6b18c660199aanative.htm",
+            "query": "曼城、巴萨",
+            "alt": "痛击老东家！罗德里表现力压曼城3.75亿3中场 巴萨6000万引援超值"
+          },
+          "width": 1200,
+          "height": 799
+        }
+      ],
+      "_gate": {
+        "fact": {
+          "mode": "v2",
+          "judged": true,
+          "contradictions": [],
+          "suspicious": [
+            "巴萨 失球写作 1（事实 2），单侧归因疑为历史数据",
+            "另有比分 巴萨 1-0 曼城，事实卡是 巴萨 2-1 曼城（本场比分已正确写出，疑为历史交锋）"
+          ],
+          "missing": [],
+          "coverage": 1.0,
+          "legacy_issues": [],
+          "subject": "没想到2-1，巴萨第90分钟翻盘曼城",
+          "legacy_conflicts": []
+        }
+      },
+      "_title_score": {
+        "score": 90,
+        "ok": true,
+        "reasons": [
+          "标题偏短(17字<18)",
+          "无过程锚点(建议写第几分钟/连进几球/谁被换下)",
+          "R11数据:标题含悬念词「反转」，回测点击率 +87%"
+        ],
+        "judged": true
+      },
+      "_anti_copy": {
+        "ok": false,
+        "issues": [
+          "事实点数少于最强源文（29 < 64）"
+        ]
+      },
+      "_fidelity": {
+        "ok": true,
+        "issues": []
+      },
+      "_interaction": null,
+      "_consistency": null,
+      "_compliance": {
+        "drop": false,
+        "blocked_by": [],
+        "risk_score": 0,
+        "judged": 11,
+        "total": 14,
+        "verdicts": [
+          {
+            "id": "TT-01",
+            "name": "违反法律法规和相关政策",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无博彩话术、合规未熔断",
+            "hits": []
+          },
+          {
+            "id": "TT-02",
+            "name": "发布谣言或不实内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无事实矛盾（覆盖率 1.0）",
+            "hits": []
+          },
+          {
+            "id": "TT-03",
+            "name": "旧闻新发 / 旧闻翻炒 / 发布已过时效内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "无 publish_by / source_age_hours 证据；素材侧由 hot_sources 36h 闸门覆盖",
+            "hits": []
+          },
+          {
+            "id": "TT-04",
+            "name": "标题党（严重 70 / 一般 20 / 轻微 10）",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无耸动词、无传闻断言（未覆盖：「标题与内容原意有偏差」这一子类没有判据（需要标题↔正文语义比对）。 当前只覆盖…）",
+            "hits": []
+          },
+          {
+            "id": "TT-05",
+            "name": "内容中关键信息与事实不符",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无事实矛盾（覆盖率 1.0）",
+            "hits": []
+          },
+          {
+            "id": "TT-06",
+            "name": "抄袭侵权（洗稿 / 搬运 / 整合汇编）",
+            "tier": "rewrite",
+            "credit": 20,
+            "status": "pass",
+            "detail": "轻度相似（0 字 / 0%），只记分：事实点数少于最强源文（29 < 64）",
+            "hits": []
+          },
+          {
+            "id": "TT-07",
+            "name": "诱导交互",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-08",
+            "name": "违规涨粉 / 引导互粉",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-09",
+            "name": "图文不符 / 相关性差",
+            "tier": "block",
+            "credit": 10,
+            "status": "n/a",
+            "detail": "本篇无数据图锚点（只有信息图/新闻图），本条不适用",
+            "hits": []
+          },
+          {
+            "id": "TT-10",
+            "name": "格式低质",
+            "tier": "rewrite",
+            "credit": 10,
+            "status": "pass",
+            "detail": "31 段，无乱码与重复段",
+            "hits": []
+          },
+          {
+            "id": "TT-11",
+            "name": "失实表述（含 AI 生成未标识）",
+            "tier": "block",
+            "credit": 10,
+            "status": "pass",
+            "detail": "正文含 AI 标识",
+            "hits": []
+          },
+          {
+            "id": "TT-12",
+            "name": "违规声明头条首发",
+            "tier": "pass",
+            "credit": 5,
+            "status": "pass",
+            "detail": "单平台（仅头条号）：72 小时内仅在头条发布客观成立",
+            "hits": []
+          },
+          {
+            "id": "TT-13",
+            "name": "无资质发布专业领域内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无时政类表述",
+            "hits": []
+          },
+          {
+            "id": "TT-14",
+            "name": "低质 AIGC（账号级处置）",
+            "tier": "warn",
+            "credit": 0,
+            "status": "not_judged",
+            "detail": "批量级判据（需 ≥5 篇可比样本），出口单篇不判；由发布前 verify_compliance 与每日层负责",
+            "hits": []
+          }
+        ]
+      },
+      "sources_used": [
+        "直播吧 zhibo8.cc"
+      ],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "热点球评",
+      "topic_category": "战报比分",
+      "column_id": "re-dian-su-ping",
+      "column_name": "热点速评",
+      "batch_name": "午间",
+      "is_prediction": false,
+      "prediction_basis": 0,
+      "prediction_basis_items": [],
+      "is_recap": false,
+      "supply_layer": "二级·突发",
+      "title_elements": {
+        "numbers": [
+          "比分"
+        ],
+        "contrasts": [
+          "比分对照"
+        ],
+        "proper_nouns": [
+          "巴萨",
+          "曼城"
+        ],
+        "has_number": true,
+        "has_contrast": true,
+        "has_proper": true,
+        "count": 3
+      },
+      "title_gate": {
+        "question_ending": false,
+        "fallback": "",
+        "anchor_kinds": [],
+        "anchor_repick": false,
+        "score": 90,
+        "pass": true,
+        "reasons": [
+          "标题偏短(17字<18)",
+          "无过程锚点(建议写第几分钟/连进几球/谁被换下)"
+        ],
+        "quota": {
+          "limit": 2,
+          "used": 0,
+          "exhausted": false
+        }
+      },
+      "content_stats": {
+        "chars": 1176,
+        "han_len": 786,
+        "paragraphs": 20,
+        "headings": 3,
+        "bullets": 0,
+        "quotes": 4,
+        "tags": [],
+        "cta": true,
+        "images": 3,
+        "degraded": []
+      }
     }
   ],
   "topics": [
     {
-      "title": "7分芒特压过6分B费，曼联1-1竟然靠他撑脸面",
-      "angle": "从曼晚评分切入芒特7分最高、B费6分、拉门斯4分最低，观点很明确：曼联这场1-1最难看的不是没赢，而是真正把中场踢得像个主心骨的人，竟然是芒特。老球迷看的是队伍气质，不是热闹。",
+      "title": "没想到2-1，巴萨第90分钟翻盘曼城",
+      "angle": "从文章列表里的巴萨2-1曼城切入，重点写比赛后段完成反超的戏剧性。老球迷看这种球，最过瘾的不是强弱排队，而是强队被压住时那口气能不能顶回来。",
       "keywords": [
-        "Manchester United",
-        "Mount",
-        "Bruno Fernandes",
-        "RB Leipzig",
-        "player ratings"
+        "Barcelona",
+        "Manchester City",
+        "Champions League"
       ],
       "keywords_cn": [
-        "曼联",
-        "芒特",
-        "B费",
-        "莱比锡",
-        "球员评分"
+        "巴萨",
+        "曼城",
+        "欧冠"
       ],
       "content_type": "热点球评",
-      "score": 96,
-      "controversy_level": "high",
-      "target_emotion": "愤怒",
+      "score": 82,
+      "controversy_level": "medium",
+      "target_emotion": "震惊",
       "resonance_angle": "老球迷身份认同",
       "series_id": "无",
-      "why_pick": "评分落差大，曼联老粉有话说",
+      "why_pick": "豪门欧冠逆转，情绪足",
       "_category": "战报比分",
-      "_column_id": "chen-du-kuai-xun",
-      "_column_name": "晨读快讯",
-      "_column_icon": "📰",
-      "_writing_style": "群聊播报体",
-      "_style_detail": "每条消息3-5句，格式为【事件概述】+一句话老六辣评。短句、快节奏、有信息量但不啰嗦。像一个人肉RSS但有态度。禁止长篇大论，每条独立成块。",
+      "_column_id": "re-dian-su-ping",
+      "_column_name": "热点速评",
+      "_column_icon": "🔥",
+      "_writing_style": "赛后快刀体",
+      "_style_detail": "直接砸观点不铺垫 → 2-3个论据支撑 → 亮明立场。像从沙发上跳起来说的第一句话，锋利不留余地。500字以内，短平快。",
       "_word_count_range": [
-        300,
-        500
+        400,
+        600
       ],
-      "_interaction_type": "prediction_poll",
-      "_interaction_guidance": "文末把判断抛给读者：'你觉得XX这笔转会能成吗？'，自己先给判断，再说理由。",
-      "_topic_domain": "足球快讯",
-      "_topic_guidance": "3-5条最新足球短消息加一句话辣评。可以是一条比赛结果+一条转会动态+一条花边/争议新闻。像微信群里的足球老哥早上发的第一条消息。每条独立成块，短句快节奏。",
+      "_interaction_type": "side_taking_vote",
+      "_interaction_guidance": "文末说：'我这话是不是太极端了？你先说说你的判断，我先来——…'",
+      "_topic_domain": "足球热点评论",
+      "_topic_guidance": "从上午的比赛/新闻中选一个最值得聊的话题，快速给出观点和点评。不是深度分析，是'看完比赛后和朋友说的第一句话'。可以是一场精彩比赛的快速复盘，也可以是一个转会传闻的犀利点评。",
       "_data_source_hint": "match_preferred",
-      "_batch_name": "晨读",
-      "_batch_time": "08:00",
-      "_reader_scenario": "通勤/早咖啡，需要快速了解发生了什么",
-      "_overall_tone": "轻快、信息密度高、适合碎片化阅读",
-      "_rank_id": "topic-4"
-    },
-    {
-      "title": "20881人国安主场领跑，亚冠场均9891人说明啥",
-      "angle": "从亚冠精英第6轮观众统计切入：场均9891人，国安主场20881人。观点不是简单夸上座，而是说中国球迷不是不来看球，是得有像样的比赛和氛围；这份数据给足协和中超提了个醒。",
-      "keywords": [
-        "AFC Champions League Elite",
-        "Beijing Guoan",
-        "attendance",
-        "20881",
-        "9891"
-      ],
-      "keywords_cn": [
-        "亚冠精英联赛",
-        "北京国安",
-        "上座人数",
-        "20881",
-        "9891"
-      ],
-      "content_type": "数据对比",
-      "score": 86,
-      "controversy_level": "medium",
-      "target_emotion": "骄傲",
-      "resonance_angle": "国足情结",
-      "series_id": "guozu-chronicle",
-      "why_pick": "上座数据扎实，能接中国足球",
-      "_category": "中国足球",
-      "_column_id": "chen-du-kuai-xun",
-      "_column_name": "晨读快讯",
-      "_column_icon": "📰",
-      "_writing_style": "群聊播报体",
-      "_style_detail": "每条消息3-5句，格式为【事件概述】+一句话老六辣评。短句、快节奏、有信息量但不啰嗦。像一个人肉RSS但有态度。禁止长篇大论，每条独立成块。",
-      "_word_count_range": [
-        300,
-        500
-      ],
-      "_interaction_type": "prediction_poll",
-      "_interaction_guidance": "文末把判断抛给读者：'你觉得XX这笔转会能成吗？'，自己先给判断，再说理由。",
-      "_topic_domain": "足球快讯",
-      "_topic_guidance": "3-5条最新足球短消息加一句话辣评。可以是一条比赛结果+一条转会动态+一条花边/争议新闻。像微信群里的足球老哥早上发的第一条消息。每条独立成块，短句快节奏。",
-      "_data_source_hint": "match_preferred",
-      "_batch_name": "晨读",
-      "_batch_time": "08:00",
-      "_reader_scenario": "通勤/早咖啡，需要快速了解发生了什么",
-      "_overall_tone": "轻快、信息密度高、适合碎片化阅读",
-      "_rank_id": "topic-2"
-    },
-    {
-      "title": "拜仁 3-5 布拉格斯拉维亚，8球对攻大战",
-      "content_type": "紧急球评-进球大战"
+      "_batch_name": "午间",
+      "_batch_time": "12:00",
+      "_reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
+      "_overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
+      "_rank_id": "topic-7"
     }
   ],
   "data_sources": {},
@@ -758,19 +1023,19 @@
       "2026-11-26",
       "2026-12-09"
     ],
-    "n": 76,
-    "batch_n": 2,
+    "n": 77,
+    "batch_n": 1,
     "ok": false,
     "table": {
       "转会官宣": {
         "count": 5,
-        "pct": 6.6,
+        "pct": 6.5,
         "target": 30.0,
         "over": false
       },
       "中国足球": {
         "count": 8,
-        "pct": 10.5,
+        "pct": 10.4,
         "target": 25.0,
         "over": false
       },
@@ -782,13 +1047,13 @@
       },
       "未分类": {
         "count": 32,
-        "pct": 42.1,
+        "pct": 41.6,
         "target": 15.0,
         "over": true
       },
       "战报比分": {
-        "count": 30,
-        "pct": 39.5,
+        "count": 31,
+        "pct": 40.3,
         "target": 10.0,
         "over": true
       }
@@ -797,15 +1062,15 @@
   "mix_overshoot": [
     {
       "type": "战报比分",
-      "actual": 39.5,
+      "actual": 40.3,
       "target": 10.0,
-      "delta": 29.5
+      "delta": 30.3
     },
     {
       "type": "未分类",
-      "actual": 42.1,
+      "actual": 41.6,
       "target": 15.0,
-      "delta": 27.1
+      "delta": 26.6
     }
   ],
   "image_floor": {
@@ -814,10 +1079,10 @@
     "articles_below": 0
   },
   "supply_layers": {
-    "total": 2,
+    "total": 1,
     "counts": {
       "一级·确定性": 0,
-      "二级·突发": 2,
+      "二级·突发": 1,
       "三级·软性": 0
     },
     "ratios": {
@@ -847,86 +1112,80 @@
   },
   "degrade_events": [
     {
-      "环节": "赛程源",
-      "原因": "本批无可用赛程选题（源不可用或无匹配）",
-      "处置": "退化为纯新闻流驱动，选题池仅由事实卡装配",
-      "数量": 1
-    },
-    {
       "环节": "反洗稿记分",
-      "原因": "事实点数少于最强源文（32 < 68）",
-      "处置": "不阻断发布，已记入 metadata 的 _anti_copy（v2 只记分）",
-      "数量": 1
-    },
-    {
-      "环节": "软性补位跳过",
-      "原因": "晨读批禁用软性补位（P0-2：晨读吃隔夜赛果+硬新闻）",
-      "处置": "本批篇数不足，按实际成稿发布（不拿软性顶替）",
-      "数量": 1
-    },
-    {
-      "环节": "反洗稿记分",
-      "原因": "事实点数少于最强源文（31 < 61）",
+      "原因": "事实点数少于最强源文（29 < 64）",
       "处置": "不阻断发布，已记入 metadata 的 _anti_copy（v2 只记分）",
       "数量": 1
     }
   ],
   "type": "match_analysis",
   "quota": {
-    "batch": "morning",
-    "max_articles": 2,
+    "batch": "noon",
+    "max_articles": 1,
     "uplifted": false,
     "reason": null,
     "requested_reason": null,
-    "normal_max": 2,
-    "uplift_max": 2,
+    "normal_max": 1,
+    "uplift_max": 1,
     "weekly_limit": 0,
     "weekly_used": 0,
-    "detail": "常态 2 篇（该批次不加发）",
+    "detail": "常态 1 篇（该批次不加发）",
     "source": "策略手册 第五章 / 完善计划 12.1 / 用户指定日更 5 篇（晨2午1晚2，不加发）"
   },
   "ranker_mode": "llm",
   "batch_mix": {
     "slots": [
-      "main",
-      "data"
+      "main"
     ],
     "picked": [
       {
         "slot": "main",
         "type": "热点球评",
-        "title": "7分芒特压过6分B费，曼联1-1竟然靠他撑脸面"
-      },
-      {
-        "slot": "data",
-        "type": "数据对比",
-        "title": "20881人国安主场领跑，亚冠场均9891人说明啥"
+        "title": "没想到2-1，巴萨第90分钟翻盘曼城"
       }
     ],
     "degraded": [],
     "skipped": [
       {
         "type": "转会资讯",
-        "title": "2031爱心续约，赖斯晒照，阿森纳这步棋原来很稳"
+        "title": "没想到拉比奥2年续约米兰，谈判已初步谈妥"
+      },
+      {
+        "type": "转会资讯",
+        "title": "张玉宁留国安？玉昆2个赛季就想挖人"
+      },
+      {
+        "type": "转会资讯",
+        "title": "安佩姆达2年半合同，海港边锋竟要去沙特"
+      },
+      {
+        "type": "转会资讯",
+        "title": "穆斯卡特续约海港，阿洛伊西1人进澳帅候选"
       },
       {
         "type": "八卦趣事",
-        "title": "凯恩太老赖斯太贵，曼联旧回复竟然错过两套答案"
+        "title": "没想到范晓冬一句话，把中超外援水准说透了"
       },
       {
-        "type": "热点球评",
-        "title": "亚青赛八强避开日韩，国青原来等来一口硬气签"
+        "type": "八卦趣事",
+        "title": "王钰栋1次小打大，杨晨为何看得这么重"
+      },
+      {
+        "type": "八卦趣事",
+        "title": "刘祝润1个偶像武磊，奥斯卡早就看出特点"
       }
     ],
-    "day_counts": {},
-    "selected": 2,
-    "requested": 2
+    "day_counts": {
+      "热点球评": 2
+    },
+    "selected": 1,
+    "requested": 1
   },
   "batches_generated": [
-    "morning"
+    "noon"
   ],
-  "last_batch": "morning",
-  "last_updated": "2026-12-09 09:56:44",
+  "last_batch": "noon",
+  "last_updated": "2026-12-09 14:05:06",
   "batches_completed": [
     "morning"
   ]
