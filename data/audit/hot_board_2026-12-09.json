@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-09",
-  "generated_at": "2026-12-09 09:53:22",
-  "board_total": 130,
+  "generated_at": "2026-12-09 14:04:44",
+  "board_total": 131,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.41
+        "elapsed_s": 2.13
       },
       "weibo": {
         "status": "ok",
-        "count": 50,
+        "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 0.92
+        "elapsed_s": 0.96
       },
       "dongqiudi": {
-        "status": "empty",
-        "count": 0,
+        "status": "ok",
+        "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.45
+        "elapsed_s": 0.37
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 2.6
+        "elapsed_s": 4.36
       },
       "sina_sports": {
         "status": "disabled",
@@ -66,13 +66,23 @@
     },
     "errors": [],
     "stale_dropped": 0,
-    "unknown_time": 0
+    "unknown_time": 8
   },
   "football_hits": [
     {
+      "word": "华裔演员为梁杰财发声后被节目解约",
+      "rank": 13,
+      "heat": 0,
+      "source": "baidu",
+      "kind": "board",
+      "url": "",
+      "published_at": "",
+      "entities": []
+    },
+    {
       "word": "京介疑似被猎鹰下放替补席",
-      "rank": 19,
-      "heat": 357780,
+      "rank": 22,
+      "heat": 96660,
       "source": "tieba",
       "kind": "ugc",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373395&amp;topic_name=%E4%BA%AC%E4%BB%8B%E7%96%91%E4%BC%BC%E8%A2%AB%E7%8C%8E%E9%B9%B0%E4%B8%8B%E6%94%BE%E6%9B%BF%E8%A1%A5%E5%B8%AD",
@@ -81,8 +91,8 @@
     },
     {
       "word": "国乒混团世界杯4连冠",
-      "rank": 23,
-      "heat": 228360,
+      "rank": 26,
+      "heat": 42335,
       "source": "tieba",
       "kind": "ugc",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373362&amp;topic_name=%E5%9B%BD%E4%B9%92%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF4%E8%BF%9E%E5%86%A0",
@@ -90,20 +100,41 @@
       "entities": []
     },
     {
-      "word": "巴萨2比1曼城 哈兰德破门难救主",
-      "rank": 41,
+      "word": "凯尔特人胜老鹰晋级NBA杯决赛",
+      "rank": 48,
       "heat": 0,
       "source": "baidu",
       "kind": "board",
       "url": "",
       "published_at": "",
       "entities": [
-        "哈兰德",
-        "巴萨",
-        "曼城"
+        "凯尔特人"
       ]
     }
   ],
-  "candidates": [],
+  "candidates": [
+    {
+      "word": "隆戈：拉比奥与米兰续约达成初步协议，双方接近签约意甲4 评",
+      "rank": 15,
+      "heat": 0,
+      "source": "dongqiudi",
+      "entities": [
+        "拉比奥",
+        "AC米兰"
+      ],
+      "support": [
+        {
+          "title": "隆戈：拉比奥与米兰续约达成初步协议，双方接近签约意甲4 评",
+          "url": "https://www.dongqiudi.com/articles/6743405.html",
+          "source": "dongqiudi"
+        }
+      ],
+      "event_key": "AC米兰|拉比奥#contract",
+      "providers": [
+        "dongqiudi"
+      ],
+      "channel": "media"
+    }
+  ],
   "note": "热搜词只作选题线索；候选必须带支撑报道才会被产出。football_hits 是榜单的足球切片，用于事后核对「今天到底热了什么」。"
 }
