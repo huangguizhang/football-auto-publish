@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-10",
-  "generated_at": "2026-12-10 14:15:00",
-  "board_total": 131,
+  "generated_at": "2026-12-10 20:07:59",
+  "board_total": 132,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,14 +10,14 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.59
+        "elapsed_s": 1.42
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 52,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.08
+        "elapsed_s": 0.84
       },
       "dongqiudi": {
         "status": "empty",
@@ -31,7 +31,7 @@
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.45
+        "elapsed_s": 1.15
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,34 +70,12 @@
   },
   "football_hits": [
     {
-      "word": "“美国队长”在8℃的上海穿短袖",
-      "rank": 7,
-      "heat": 0,
-      "source": "baidu",
-      "kind": "board",
-      "url": "",
-      "published_at": "",
-      "entities": [
-        "普利西奇"
-      ]
-    },
-    {
-      "word": "京介疑似被猎鹰下放替补席",
-      "rank": 28,
-      "heat": 10965,
+      "word": "Falcons两大将进转会名单",
+      "rank": 3,
+      "heat": 1039024,
       "source": "tieba",
       "kind": "ugc",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373395&amp;topic_name=%E4%BA%AC%E4%BB%8B%E7%96%91%E4%BC%BC%E8%A2%AB%E7%8C%8E%E9%B9%B0%E4%B8%8B%E6%94%BE%E6%9B%BF%E8%A1%A5%E5%B8%AD",
-      "published_at": "",
-      "entities": []
-    },
-    {
-      "word": "短剧顶流刘念解约“罗生门”",
-      "rank": 41,
-      "heat": 0,
-      "source": "baidu",
-      "kind": "board",
-      "url": "",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374182&amp;topic_name=Falcons%E4%B8%A4%E5%A4%A7%E5%B0%86%E8%BF%9B%E8%BD%AC%E4%BC%9A%E5%90%8D%E5%8D%95",
       "published_at": "",
       "entities": []
     }
