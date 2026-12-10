@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T06:15:14.588309",
-  "total_articles": 3,
+  "generated_at": "2026-12-10T12:08:13.226444",
+  "total_articles": 5,
   "articles": [
     {
       "index": 1,
@@ -925,50 +925,555 @@
         "images": 3,
         "degraded": []
       }
+    },
+    {
+      "index": 1,
+      "title": "C罗5次世界杯进球后，历史射手榜仍差梅西一截",
+      "path": "/home/runner/work/_temp/output/2026-12-10/article-1-C罗5次世界杯进-5469b9.md",
+      "slug": "C罗5次世界杯进-5469b9",
+      "tags": [
+        "World Cup",
+        "Top Scorers",
+        "Klose",
+        "Messi",
+        "Ronaldo",
+        "Tactics"
+      ],
+      "keywords": [
+        "World Cup",
+        "Top Scorers",
+        "Klose",
+        "Messi",
+        "Ronaldo",
+        "Tactics"
+      ],
+      "images": [
+        "/home/runner/work/_temp/output/2026-12-10/images/article-1-img-001.jpg",
+        "/home/runner/work/_temp/output/2026-12-10/images/article-1-img-002.jpg",
+        "/home/runner/work/_temp/output/2026-12-10/images/article-1-img-003.jpg"
+      ],
+      "image_anchors": [],
+      "image_cards": [],
+      "image_shortfall": null,
+      "image_provenance": [
+        {
+          "file": "article-1-img-001.jpg",
+          "kind": "news_body",
+          "url": "https://tu.duoduocdn.com/uploads/day_261107/6aef16b6582e8.jpg",
+          "origin": {
+            "article_url": "https://news.zhibo8.com/zuqiu/2026-12-01/6b0eabdddd1e1native.htm",
+            "query": "C罗、梅西",
+            "alt": "语出惊人！卡萨诺：内马尔是仅次于梅西的球员，比C罗+小罗强得多"
+          },
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "file": "article-1-img-002.jpg",
+          "kind": "news_body",
+          "url": "https://tu.duoduocdn.com/uploads/day_261209/202612091657179372.jpg",
+          "origin": {
+            "article_url": "https://news.zhibo8.com/zuqiu/2026-12-09/6b19101b9eeacnative.htm",
+            "query": "C罗、梅西",
+            "alt": "葡媒列2026俱乐部射手榜：凯恩41球第3 梅西30球第17 C罗28球第19"
+          },
+          "width": 1152,
+          "height": 2048
+        },
+        {
+          "file": "article-1-img-003.jpg",
+          "kind": "news_body",
+          "url": "https://tu.duoduocdn.com/uploads/day_261208/202612081702336579_1280.jpg",
+          "origin": {
+            "article_url": "https://news.zhibo8.com/zuqiu/2026-12-08/6b17c79e1095anative.htm",
+            "query": "C罗、梅西",
+            "alt": "TyC：梅西正在冲击仅获得过1次的环足奖年度最佳，而C罗已6次获奖"
+          },
+          "width": 720,
+          "height": 960
+        }
+      ],
+      "_gate": null,
+      "_title_score": 77,
+      "_anti_copy": null,
+      "_fidelity": null,
+      "_interaction": null,
+      "_consistency": null,
+      "_compliance": {
+        "drop": false,
+        "blocked_by": [],
+        "risk_score": 0,
+        "judged": 8,
+        "total": 14,
+        "verdicts": [
+          {
+            "id": "TT-01",
+            "name": "违反法律法规和相关政策",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无博彩话术、合规未熔断",
+            "hits": []
+          },
+          {
+            "id": "TT-02",
+            "name": "发布谣言或不实内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "metadata 无 _gate.fact（这篇没经过 v2 闸门或被清空）",
+            "hits": []
+          },
+          {
+            "id": "TT-03",
+            "name": "旧闻新发 / 旧闻翻炒 / 发布已过时效内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "无 publish_by / source_age_hours 证据；素材侧由 hot_sources 36h 闸门覆盖",
+            "hits": []
+          },
+          {
+            "id": "TT-04",
+            "name": "标题党（严重 70 / 一般 20 / 轻微 10）",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无耸动词、无传闻断言（未覆盖：「标题与内容原意有偏差」这一子类没有判据（需要标题↔正文语义比对）。 当前只覆盖…）",
+            "hits": []
+          },
+          {
+            "id": "TT-05",
+            "name": "内容中关键信息与事实不符",
+            "tier": "block",
+            "credit": 20,
+            "status": "not_judged",
+            "detail": "metadata 无 _gate.fact（这篇没经过 v2 闸门或被清空）",
+            "hits": []
+          },
+          {
+            "id": "TT-06",
+            "name": "抄袭侵权（洗稿 / 搬运 / 整合汇编）",
+            "tier": "rewrite",
+            "credit": 20,
+            "status": "not_judged",
+            "detail": "无相似度/信息增量记录（未走改写路径或未记分）",
+            "hits": []
+          },
+          {
+            "id": "TT-07",
+            "name": "诱导交互",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-08",
+            "name": "违规涨粉 / 引导互粉",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-09",
+            "name": "图文不符 / 相关性差",
+            "tier": "block",
+            "credit": 10,
+            "status": "n/a",
+            "detail": "本篇无数据图锚点（只有信息图/新闻图），本条不适用",
+            "hits": []
+          },
+          {
+            "id": "TT-10",
+            "name": "格式低质",
+            "tier": "rewrite",
+            "credit": 10,
+            "status": "pass",
+            "detail": "23 段，无乱码与重复段",
+            "hits": []
+          },
+          {
+            "id": "TT-11",
+            "name": "失实表述（含 AI 生成未标识）",
+            "tier": "block",
+            "credit": 10,
+            "status": "pass",
+            "detail": "正文含 AI 标识",
+            "hits": []
+          },
+          {
+            "id": "TT-12",
+            "name": "违规声明头条首发",
+            "tier": "pass",
+            "credit": 5,
+            "status": "pass",
+            "detail": "单平台（仅头条号）：72 小时内仅在头条发布客观成立",
+            "hits": []
+          },
+          {
+            "id": "TT-13",
+            "name": "无资质发布专业领域内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无时政类表述",
+            "hits": []
+          },
+          {
+            "id": "TT-14",
+            "name": "低质 AIGC（账号级处置）",
+            "tier": "warn",
+            "credit": 0,
+            "status": "not_judged",
+            "detail": "批量级判据（需 ≥5 篇可比样本），出口单篇不判；由发布前 verify_compliance 与每日层负责",
+            "hits": []
+          }
+        ]
+      },
+      "sources_used": [],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "榜单",
+      "topic_category": "未分类",
+      "column_id": "fan-life",
+      "column_name": "战术榜单",
+      "batch_name": "晚间",
+      "is_prediction": false,
+      "prediction_basis": 0,
+      "prediction_basis_items": [],
+      "is_recap": false,
+      "supply_layer": "三级·软性",
+      "title_elements": {
+        "numbers": [
+          "度量"
+        ],
+        "contrasts": [],
+        "proper_nouns": [
+          "梅西",
+          "C罗",
+          "世界杯"
+        ],
+        "has_number": true,
+        "has_contrast": false,
+        "has_proper": true,
+        "count": 2
+      },
+      "title_gate": {
+        "question_ending": false,
+        "fallback": "",
+        "anchor_kinds": [],
+        "anchor_repick": false,
+        "score": 77,
+        "pass": true,
+        "reasons": [
+          "无过程锚点(建议写第几分钟/连进几球/谁被换下)",
+          "缺冲突/反差动作"
+        ],
+        "quota": {
+          "limit": 2,
+          "used": 0,
+          "exhausted": false
+        }
+      },
+      "content_stats": {
+        "chars": 1733,
+        "han_len": 1276,
+        "paragraphs": 12,
+        "headings": 3,
+        "bullets": 0,
+        "quotes": 15,
+        "tags": [],
+        "cta": false,
+        "images": 3,
+        "degraded": []
+      }
+    },
+    {
+      "index": 2,
+      "title": "齐达内2002年决赛那脚凌空，压过马拉多纳86年连过5人",
+      "path": "/home/runner/work/_temp/output/2026-12-10/article-2-齐达内2002年-620d4c.md",
+      "slug": "齐达内2002年-620d4c",
+      "tags": [
+        "Zidane",
+        "Maradona",
+        "2002 UCL final",
+        "1986 World Cup",
+        "data comparison",
+        "midfield control"
+      ],
+      "keywords": [
+        "Zidane",
+        "Maradona",
+        "2002 UCL final",
+        "1986 World Cup",
+        "data comparison",
+        "midfield control"
+      ],
+      "images": [
+        "/home/runner/work/_temp/output/2026-12-10/images/article-2-img-001.jpg",
+        "/home/runner/work/_temp/output/2026-12-10/images/article-2-img-002.jpg",
+        "/home/runner/work/_temp/output/2026-12-10/images/article-2-img-003.jpg"
+      ],
+      "image_anchors": [],
+      "image_cards": [
+        {
+          "file": "article-2-img-001.jpg",
+          "variant": "title",
+          "theme": "navy"
+        },
+        {
+          "file": "article-2-img-002.jpg",
+          "variant": "points",
+          "theme": "navy"
+        },
+        {
+          "file": "article-2-img-003.jpg",
+          "variant": "numbers",
+          "theme": "navy"
+        }
+      ],
+      "image_shortfall": null,
+      "image_provenance": [
+        {
+          "file": "article-2-img-001.jpg",
+          "kind": "card:title",
+          "url": "",
+          "origin": {},
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "file": "article-2-img-002.jpg",
+          "kind": "card:points",
+          "url": "",
+          "origin": {},
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "file": "article-2-img-003.jpg",
+          "kind": "card:numbers",
+          "url": "",
+          "origin": {},
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "_gate": null,
+      "_title_score": 60,
+      "_anti_copy": null,
+      "_fidelity": null,
+      "_interaction": null,
+      "_consistency": null,
+      "_compliance": {
+        "drop": false,
+        "blocked_by": [],
+        "risk_score": 0,
+        "judged": 8,
+        "total": 14,
+        "verdicts": [
+          {
+            "id": "TT-01",
+            "name": "违反法律法规和相关政策",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无博彩话术、合规未熔断",
+            "hits": []
+          },
+          {
+            "id": "TT-02",
+            "name": "发布谣言或不实内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "metadata 无 _gate.fact（这篇没经过 v2 闸门或被清空）",
+            "hits": []
+          },
+          {
+            "id": "TT-03",
+            "name": "旧闻新发 / 旧闻翻炒 / 发布已过时效内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "无 publish_by / source_age_hours 证据；素材侧由 hot_sources 36h 闸门覆盖",
+            "hits": []
+          },
+          {
+            "id": "TT-04",
+            "name": "标题党（严重 70 / 一般 20 / 轻微 10）",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无耸动词、无传闻断言（未覆盖：「标题与内容原意有偏差」这一子类没有判据（需要标题↔正文语义比对）。 当前只覆盖…）",
+            "hits": []
+          },
+          {
+            "id": "TT-05",
+            "name": "内容中关键信息与事实不符",
+            "tier": "block",
+            "credit": 20,
+            "status": "not_judged",
+            "detail": "metadata 无 _gate.fact（这篇没经过 v2 闸门或被清空）",
+            "hits": []
+          },
+          {
+            "id": "TT-06",
+            "name": "抄袭侵权（洗稿 / 搬运 / 整合汇编）",
+            "tier": "rewrite",
+            "credit": 20,
+            "status": "not_judged",
+            "detail": "无相似度/信息增量记录（未走改写路径或未记分）",
+            "hits": []
+          },
+          {
+            "id": "TT-07",
+            "name": "诱导交互",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-08",
+            "name": "违规涨粉 / 引导互粉",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-09",
+            "name": "图文不符 / 相关性差",
+            "tier": "block",
+            "credit": 10,
+            "status": "n/a",
+            "detail": "本篇无数据图锚点（只有信息图/新闻图），本条不适用",
+            "hits": []
+          },
+          {
+            "id": "TT-10",
+            "name": "格式低质",
+            "tier": "rewrite",
+            "credit": 10,
+            "status": "pass",
+            "detail": "21 段，无乱码与重复段",
+            "hits": []
+          },
+          {
+            "id": "TT-11",
+            "name": "失实表述（含 AI 生成未标识）",
+            "tier": "block",
+            "credit": 10,
+            "status": "pass",
+            "detail": "正文含 AI 标识",
+            "hits": []
+          },
+          {
+            "id": "TT-12",
+            "name": "违规声明头条首发",
+            "tier": "pass",
+            "credit": 5,
+            "status": "pass",
+            "detail": "单平台（仅头条号）：72 小时内仅在头条发布客观成立",
+            "hits": []
+          },
+          {
+            "id": "TT-13",
+            "name": "无资质发布专业领域内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无时政类表述",
+            "hits": []
+          },
+          {
+            "id": "TT-14",
+            "name": "低质 AIGC（账号级处置）",
+            "tier": "warn",
+            "credit": 0,
+            "status": "not_judged",
+            "detail": "批量级判据（需 ≥5 篇可比样本），出口单篇不判；由发布前 verify_compliance 与每日层负责",
+            "hits": []
+          }
+        ]
+      },
+      "sources_used": [],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "数据对比",
+      "topic_category": "未分类",
+      "column_id": "fan-life",
+      "column_name": "战术榜单",
+      "batch_name": "晚间",
+      "is_prediction": false,
+      "prediction_basis": 0,
+      "prediction_basis_items": [],
+      "is_recap": false,
+      "supply_layer": "三级·软性",
+      "title_elements": {
+        "numbers": [
+          "度量"
+        ],
+        "contrasts": [],
+        "proper_nouns": [
+          "马拉多纳",
+          "齐达内"
+        ],
+        "has_number": true,
+        "has_contrast": false,
+        "has_proper": true,
+        "count": 2
+      },
+      "title_gate": {
+        "question_ending": false,
+        "fallback": "",
+        "anchor_kinds": [],
+        "anchor_repick": false,
+        "score": 60,
+        "pass": true,
+        "reasons": [
+          "无过程锚点(建议写第几分钟/连进几球/谁被换下)",
+          "缺具体对阵/球队/人物"
+        ],
+        "quota": {
+          "limit": 2,
+          "used": 0,
+          "exhausted": false
+        }
+      },
+      "content_stats": {
+        "chars": 1429,
+        "han_len": 1004,
+        "paragraphs": 10,
+        "headings": 3,
+        "bullets": 0,
+        "quotes": 9,
+        "tags": [],
+        "cta": false,
+        "images": 3,
+        "degraded": []
+      }
     }
   ],
   "topics": [
     {
-      "title": "30人冬训分阶段，国足这回真要算细账",
-      "angle": "国足12月27日左右海口冬训，集训规模30人以上还要分阶段调整。老球迷都懂，名单不是越热闹越好，关键是能不能把位置钉死、把状态练出来。这个话题能聊出国足情结，也能聊出对选人机制的质疑。",
-      "keywords": [
-        "China national team",
-        "Haikou training",
-        "30-man squad"
-      ],
-      "keywords_cn": [
-        "国足",
-        "海口冬训",
-        "30人集训",
-        "分阶段调整"
-      ],
-      "content_type": "热点球评",
-      "score": 86,
-      "controversy_level": "medium",
-      "target_emotion": "愤怒",
-      "resonance_angle": "国足情结",
-      "series_id": "无",
-      "why_pick": "国足冬训天然牵动球迷神经",
-      "_category": "冲突舆情",
-      "_column_id": "wu-jian-kuai-xun",
-      "_column_name": "午间快讯",
-      "_column_icon": "⚡",
-      "_writing_style": "群聊播报体",
-      "_style_detail": "3-5条消息，每条3-5句。格式：【事件概述】+ 一句话老六辣评。短句、快节奏、有信息量但不啰嗦。每条独立成块。",
-      "_word_count_range": [
-        300,
-        500
-      ],
-      "_interaction_type": "prediction_poll",
-      "_interaction_guidance": "文末列三个选项让读者挑：'今天上午最劲爆的消息是？A.XX B.XX C.XX，我选A，你呢？'",
-      "_topic_domain": "足球快讯",
-      "_topic_guidance": "上午最新足球消息精选：比赛结果、转会动态、突发事件。用短句快节奏呈现，每条独立成块，每条包含事件概述+一句话老六辣评。像中午在食堂打开手机扫一眼就知道上午发生了什么。",
-      "_data_source_hint": "match_preferred",
-      "_batch_name": "午间",
-      "_batch_time": "12:00",
-      "_reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
-      "_overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
-      "_rank_id": "topic-0"
+      "title": "C罗5次世界杯进球后，历史射手榜仍差梅西一截",
+      "content_type": "榜单",
+      "_column_name": "战术榜单",
+      "_from_reservoir": true
+    },
+    {
+      "title": "齐达内2002年决赛那脚凌空，压过马拉多纳86年连过5人",
+      "content_type": "数据对比",
+      "_column_name": "战术榜单",
+      "_from_reservoir": true
     }
   ],
   "data_sources": {},
@@ -977,19 +1482,19 @@
       "2026-11-27",
       "2026-12-10"
     ],
-    "n": 76,
-    "batch_n": 1,
+    "n": 78,
+    "batch_n": 2,
     "ok": false,
     "table": {
       "转会官宣": {
         "count": 5,
-        "pct": 6.6,
+        "pct": 6.4,
         "target": 30.0,
         "over": false
       },
       "中国足球": {
         "count": 10,
-        "pct": 13.2,
+        "pct": 12.8,
         "target": 25.0,
         "over": false
       },
@@ -1000,14 +1505,14 @@
         "over": false
       },
       "未分类": {
-        "count": 32,
-        "pct": 42.1,
+        "count": 34,
+        "pct": 43.6,
         "target": 15.0,
         "over": true
       },
       "战报比分": {
         "count": 28,
-        "pct": 36.8,
+        "pct": 35.9,
         "target": 10.0,
         "over": true
       }
@@ -1016,15 +1521,15 @@
   "mix_overshoot": [
     {
       "type": "未分类",
-      "actual": 42.1,
+      "actual": 43.6,
       "target": 15.0,
-      "delta": 27.1
+      "delta": 28.6
     },
     {
       "type": "战报比分",
-      "actual": 36.8,
+      "actual": 35.9,
       "target": 10.0,
-      "delta": 26.8
+      "delta": 25.9
     }
   ],
   "image_floor": {
@@ -1033,16 +1538,16 @@
     "articles_below": 0
   },
   "supply_layers": {
-    "total": 1,
+    "total": 2,
     "counts": {
       "一级·确定性": 0,
-      "二级·突发": 1,
-      "三级·软性": 0
+      "二级·突发": 0,
+      "三级·软性": 2
     },
     "ratios": {
       "一级·确定性": 0.0,
-      "二级·突发": 100.0,
-      "三级·软性": 0.0
+      "二级·突发": 0.0,
+      "三级·软性": 100.0
     },
     "targets": {
       "一级·确定性": 30.0,
@@ -1051,12 +1556,12 @@
     },
     "deviations": {
       "一级·确定性": -30.0,
-      "二级·突发": 50.0,
-      "三级·软性": -20.0
+      "二级·突发": -50.0,
+      "三级·软性": 80.0
     },
     "unclassified": 0,
     "l3_breakdown": {
-      "data_driven": 0,
+      "data_driven": 2,
       "other": 0,
       "data_types": [
         "数据对比",
@@ -1066,9 +1571,9 @@
   },
   "degrade_events": [
     {
-      "环节": "反洗稿记分",
-      "原因": "与源文连续重合 15 字（>12，疑似洗稿）",
-      "处置": "不阻断发布，已记入 metadata 的 _anti_copy（v2 只记分）",
+      "环节": "赛程源",
+      "原因": "本批无可用赛程选题（源不可用或无匹配）",
+      "处置": "退化为纯新闻流驱动，选题池仅由事实卡装配",
       "数量": 1
     },
     {
@@ -1086,61 +1591,47 @@
   ],
   "type": "match_analysis",
   "quota": {
-    "batch": "noon",
-    "max_articles": 1,
+    "batch": "evening",
+    "max_articles": 2,
     "uplifted": false,
     "reason": null,
     "requested_reason": "thursday_boost",
-    "normal_max": 1,
-    "uplift_max": 1,
+    "normal_max": 2,
+    "uplift_max": 2,
     "weekly_limit": 0,
     "weekly_used": 0,
-    "detail": "常态 1 篇（原因 thursday_boost 不在白名单，不加发）",
+    "detail": "常态 2 篇（原因 thursday_boost 不在白名单，不加发）",
     "source": "策略手册 第五章 / 完善计划 12.1 / 用户指定日更 5 篇（晨2午1晚2，不加发）"
   },
   "ranker_mode": "rule",
   "batch_mix": {
     "slots": [
-      "main"
+      "main",
+      "data"
     ],
-    "picked": [
-      {
-        "slot": "main",
-        "type": "热点球评",
-        "title": "30人冬训分阶段，国足这回真要算细账"
-      }
+    "picked": [],
+    "degraded": [
+      "main 槽无可用候选（不凑数，本批少写 1 篇）",
+      "data 槽无可用候选（不凑数，本批少写 1 篇）"
     ],
-    "degraded": [],
     "skipped": [
       {
-        "type": "排行榜",
-        "title": "8490人上座，没想到K联赛比中超更会过日子"
-      },
-      {
-        "type": "数据对比",
-        "title": "17球对11球，没想到孙雯还卡在第五"
-      },
-      {
-        "type": "数据对比",
-        "title": "20万欧对21战1球，侯永永这账扎心"
-      },
-      {
-        "type": "八卦趣事",
-        "title": "3250元到夺冠，英博这故事真不套路"
+        "type": "转会资讯",
+        "title": "身价暴跌200万欧，热菲尼奥这锅谁背"
       }
     ],
     "day_counts": {
-      "热点球评": 1,
+      "热点球评": 2,
       "数据对比": 1
     },
-    "selected": 1,
-    "requested": 1
+    "selected": 0,
+    "requested": 2
   },
   "batches_generated": [
-    "noon"
+    "evening"
   ],
-  "last_batch": "noon",
-  "last_updated": "2026-12-10 14:16:41",
+  "last_batch": "evening",
+  "last_updated": "2026-12-10 20:08:13",
   "batches_completed": [
     "morning",
     "noon"
