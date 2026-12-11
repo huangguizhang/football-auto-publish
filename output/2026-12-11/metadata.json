@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T06:07:53.915517",
-  "total_articles": 2,
+  "generated_at": "2026-12-11T06:27:20.924981",
+  "total_articles": 3,
   "articles": [
     {
       "index": 1,
@@ -589,51 +589,281 @@
         "images": 3,
         "degraded": []
       }
+    },
+    {
+      "index": 1,
+      "title": "罗纳尔多2002年8球封金靴，如今发福慢走惹人叹",
+      "path": "/home/runner/work/_temp/output/2026-12-11/article-1-罗纳尔多2002-c7c3ea.md",
+      "slug": "罗纳尔多2002-c7c3ea",
+      "tags": [
+        "Ronaldo",
+        "2002 World Cup",
+        "Golden Boot",
+        "Brazil",
+        "Nostalgia",
+        "Old Fans"
+      ],
+      "keywords": [
+        "Ronaldo",
+        "2002 World Cup",
+        "Golden Boot",
+        "Brazil",
+        "Nostalgia",
+        "Old Fans"
+      ],
+      "images": [
+        "/home/runner/work/_temp/output/2026-12-11/images/article-1-img-001.jpg",
+        "/home/runner/work/_temp/output/2026-12-11/images/article-1-img-002.jpg",
+        "/home/runner/work/_temp/output/2026-12-11/images/article-1-img-003.jpg"
+      ],
+      "image_anchors": [],
+      "image_cards": [
+        {
+          "file": "article-1-img-002.jpg",
+          "variant": "points",
+          "theme": "navy"
+        },
+        {
+          "file": "article-1-img-003.jpg",
+          "variant": "numbers",
+          "theme": "navy"
+        }
+      ],
+      "image_shortfall": null,
+      "image_provenance": [
+        {
+          "file": "article-1-img-001.jpg",
+          "kind": "wikipedia",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/051119SMcC0014.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "origin": {
+            "article_url": "",
+            "query": "罗纳尔多",
+            "alt": "罗纳尔多"
+          },
+          "width": 1200,
+          "height": 1659
+        },
+        {
+          "file": "article-1-img-002.jpg",
+          "kind": "card:points",
+          "url": "",
+          "origin": {},
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "file": "article-1-img-003.jpg",
+          "kind": "card:numbers",
+          "url": "",
+          "origin": {},
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "_gate": null,
+      "_title_score": 60,
+      "_anti_copy": null,
+      "_fidelity": null,
+      "_interaction": null,
+      "_consistency": null,
+      "_compliance": {
+        "drop": false,
+        "blocked_by": [],
+        "risk_score": 0,
+        "judged": 8,
+        "total": 14,
+        "verdicts": [
+          {
+            "id": "TT-01",
+            "name": "违反法律法规和相关政策",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无博彩话术、合规未熔断",
+            "hits": []
+          },
+          {
+            "id": "TT-02",
+            "name": "发布谣言或不实内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "metadata 无 _gate.fact（这篇没经过 v2 闸门或被清空）",
+            "hits": []
+          },
+          {
+            "id": "TT-03",
+            "name": "旧闻新发 / 旧闻翻炒 / 发布已过时效内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "无 publish_by / source_age_hours 证据；素材侧由 hot_sources 36h 闸门覆盖",
+            "hits": []
+          },
+          {
+            "id": "TT-04",
+            "name": "标题党（严重 70 / 一般 20 / 轻微 10）",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无耸动词、无传闻断言（未覆盖：「标题与内容原意有偏差」这一子类没有判据（需要标题↔正文语义比对）。 当前只覆盖…）",
+            "hits": []
+          },
+          {
+            "id": "TT-05",
+            "name": "内容中关键信息与事实不符",
+            "tier": "block",
+            "credit": 20,
+            "status": "not_judged",
+            "detail": "metadata 无 _gate.fact（这篇没经过 v2 闸门或被清空）",
+            "hits": []
+          },
+          {
+            "id": "TT-06",
+            "name": "抄袭侵权（洗稿 / 搬运 / 整合汇编）",
+            "tier": "rewrite",
+            "credit": 20,
+            "status": "not_judged",
+            "detail": "无相似度/信息增量记录（未走改写路径或未记分）",
+            "hits": []
+          },
+          {
+            "id": "TT-07",
+            "name": "诱导交互",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-08",
+            "name": "违规涨粉 / 引导互粉",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-09",
+            "name": "图文不符 / 相关性差",
+            "tier": "block",
+            "credit": 10,
+            "status": "n/a",
+            "detail": "本篇无数据图锚点（只有信息图/新闻图），本条不适用",
+            "hits": []
+          },
+          {
+            "id": "TT-10",
+            "name": "格式低质",
+            "tier": "rewrite",
+            "credit": 10,
+            "status": "pass",
+            "detail": "22 段，无乱码与重复段",
+            "hits": []
+          },
+          {
+            "id": "TT-11",
+            "name": "失实表述（含 AI 生成未标识）",
+            "tier": "block",
+            "credit": 10,
+            "status": "pass",
+            "detail": "正文含 AI 标识",
+            "hits": []
+          },
+          {
+            "id": "TT-12",
+            "name": "违规声明头条首发",
+            "tier": "pass",
+            "credit": 5,
+            "status": "pass",
+            "detail": "单平台（仅头条号）：72 小时内仅在头条发布客观成立",
+            "hits": []
+          },
+          {
+            "id": "TT-13",
+            "name": "无资质发布专业领域内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无时政类表述",
+            "hits": []
+          },
+          {
+            "id": "TT-14",
+            "name": "低质 AIGC（账号级处置）",
+            "tier": "warn",
+            "credit": 0,
+            "status": "not_judged",
+            "detail": "批量级判据（需 ≥5 篇可比样本），出口单篇不判；由发布前 verify_compliance 与每日层负责",
+            "hits": []
+          }
+        ]
+      },
+      "sources_used": [],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "人物故事",
+      "topic_category": "未分类",
+      "column_id": "fan-life",
+      "column_name": "人物故事",
+      "batch_name": "午间",
+      "is_prediction": false,
+      "prediction_basis": 0,
+      "prediction_basis_items": [],
+      "is_recap": false,
+      "supply_layer": "三级·软性",
+      "title_elements": {
+        "numbers": [
+          "度量"
+        ],
+        "contrasts": [],
+        "proper_nouns": [
+          "罗纳尔多"
+        ],
+        "has_number": true,
+        "has_contrast": false,
+        "has_proper": true,
+        "count": 2
+      },
+      "title_gate": {
+        "question_ending": false,
+        "fallback": "",
+        "anchor_kinds": [],
+        "anchor_repick": false,
+        "score": 60,
+        "pass": true,
+        "reasons": [
+          "无过程锚点(建议写第几分钟/连进几球/谁被换下)",
+          "缺具体对阵/球队/人物"
+        ],
+        "quota": {
+          "limit": 2,
+          "used": 0,
+          "exhausted": false
+        }
+      },
+      "content_stats": {
+        "chars": 1624,
+        "han_len": 1228,
+        "paragraphs": 12,
+        "headings": 2,
+        "bullets": 0,
+        "quotes": 11,
+        "tags": [],
+        "cta": true,
+        "images": 3,
+        "degraded": []
+      }
     }
   ],
   "topics": [
     {
-      "title": "1664天后，魏祥鑫竟然又进法甲大名单",
-      "angle": "素材显示魏祥鑫连场进入法甲大名单，距中国球员此前相关节点已有1664天。别急着吹成未来巨星，但中国球员重新摸到五大联赛门框，值得盯。",
-      "keywords": [
-        "Wei Xiangxin",
-        "Ligue 1",
-        "Chinese player",
-        "squad list"
-      ],
-      "keywords_cn": [
-        "魏祥鑫",
-        "法甲",
-        "中国球员",
-        "大名单"
-      ],
-      "content_type": "热点球评",
-      "score": 96,
-      "controversy_level": "medium",
-      "target_emotion": "骄傲",
-      "resonance_angle": "国足情结",
-      "series_id": "guozu-chronicle",
-      "why_pick": "留洋节点戳中中国球迷情结",
-      "_category": "中国足球",
-      "_column_id": "re-dian-su-ping",
-      "_column_name": "热点速评",
-      "_column_icon": "🔥",
-      "_writing_style": "赛后快刀体",
-      "_style_detail": "直接砸观点不铺垫 → 2-3个论据支撑 → 亮明立场。像从沙发上跳起来说的第一句话，锋利不留余地。500字以内，短平快。",
-      "_word_count_range": [
-        400,
-        600
-      ],
-      "_interaction_type": "side_taking_vote",
-      "_interaction_guidance": "文末说：'我这话是不是太极端了？你先说说你的判断，我先来——…'",
-      "_topic_domain": "足球热点评论",
-      "_topic_guidance": "从上午的比赛/新闻中选一个最值得聊的话题，快速给出观点和点评。不是深度分析，是'看完比赛后和朋友说的第一句话'。可以是一场精彩比赛的快速复盘，也可以是一个转会传闻的犀利点评。",
-      "_data_source_hint": "match_preferred",
-      "_batch_name": "午间",
-      "_batch_time": "12:00",
-      "_reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
-      "_overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
-      "_rank_id": "topic-3"
+      "title": "罗纳尔多2002年8球封金靴，如今发福慢走惹人叹",
+      "content_type": "人物故事",
+      "_column_name": "人物故事",
+      "_from_reservoir": true
     }
   ],
   "data_sources": {},
@@ -642,37 +872,37 @@
       "2026-11-28",
       "2026-12-11"
     ],
-    "n": 74,
-    "batch_n": 0,
+    "n": 75,
+    "batch_n": 1,
     "ok": false,
     "table": {
       "转会官宣": {
         "count": 5,
-        "pct": 6.8,
+        "pct": 6.7,
         "target": 30.0,
         "over": false
       },
       "中国足球": {
         "count": 9,
-        "pct": 12.2,
+        "pct": 12.0,
         "target": 25.0,
         "over": false
       },
       "冲突舆情": {
         "count": 1,
-        "pct": 1.4,
+        "pct": 1.3,
         "target": 20.0,
         "over": false
       },
       "未分类": {
-        "count": 32,
-        "pct": 43.2,
+        "count": 33,
+        "pct": 44.0,
         "target": 15.0,
         "over": true
       },
       "战报比分": {
         "count": 27,
-        "pct": 36.5,
+        "pct": 36.0,
         "target": 10.0,
         "over": true
       }
@@ -681,15 +911,15 @@
   "mix_overshoot": [
     {
       "type": "未分类",
-      "actual": 43.2,
+      "actual": 44.0,
       "target": 15.0,
-      "delta": 28.2
+      "delta": 29.0
     },
     {
       "type": "战报比分",
-      "actual": 36.5,
+      "actual": 36.0,
       "target": 10.0,
-      "delta": 26.5
+      "delta": 26.0
     }
   ],
   "image_floor": {
@@ -697,41 +927,17 @@
     "min_per_article": 3,
     "articles_below": 0
   },
-  "compliance_dropped": [
-    {
-      "index": 1,
-      "title": "魏祥鑫连进法甲大名单，中国球员28年空窗有戏",
-      "blocked_by": [
-        "TT-13"
-      ],
-      "risk_score": 70,
-      "verdicts": [
-        {
-          "id": "TT-13",
-          "name": "无资质发布专业领域内容",
-          "tier": "block",
-          "credit": 70,
-          "status": "fail",
-          "detail": "涉时政/敏感表述：人大",
-          "hits": [
-            "人大"
-          ]
-        }
-      ]
-    }
-  ],
-  "zero_publish_reason": "合规审核：本批 1 篇全部被合规规则剔除，发布集合 0 篇",
   "supply_layers": {
     "total": 1,
     "counts": {
       "一级·确定性": 0,
-      "二级·突发": 1,
-      "三级·软性": 0
+      "二级·突发": 0,
+      "三级·软性": 1
     },
     "ratios": {
       "一级·确定性": 0.0,
-      "二级·突发": 100.0,
-      "三级·软性": 0.0
+      "二级·突发": 0.0,
+      "三级·软性": 100.0
     },
     "targets": {
       "一级·确定性": 30.0,
@@ -740,13 +946,13 @@
     },
     "deviations": {
       "一级·确定性": -30.0,
-      "二级·突发": 50.0,
-      "三级·软性": -20.0
+      "二级·突发": -50.0,
+      "三级·软性": 80.0
     },
     "unclassified": 0,
     "l3_breakdown": {
       "data_driven": 0,
-      "other": 0,
+      "other": 1,
       "data_types": [
         "数据对比",
         "排行榜"
@@ -755,33 +961,9 @@
   },
   "degrade_events": [
     {
-      "环节": "反洗稿记分",
-      "原因": "与源文连续重合 27 字（>12，疑似洗稿）；事实点数少于最强源文（24 < 35）",
-      "处置": "不阻断发布，已记入 metadata 的 _anti_copy（v2 只记分）",
-      "数量": 1
-    },
-    {
-      "环节": "封面兜底",
-      "原因": "图源全断，改用标题数据卡",
-      "处置": "已配图发布；数据卡只兜底观感，不替代真实图",
-      "数量": 1
-    },
-    {
       "环节": "配图补齐",
-      "原因": "真实图源只拿到 0 张",
+      "原因": "真实图源只拿到 1 张",
       "处置": "用 2 张原创信息图补到 3 张",
-      "数量": 1
-    },
-    {
-      "环节": "合规审核",
-      "原因": "TT-13(70分)",
-      "处置": "丢弃该篇成稿，不停整批",
-      "数量": 1
-    },
-    {
-      "环节": "合规审核",
-      "原因": "本批 1 篇全部被合规规则剔除，发布集合 0 篇",
-      "处置": "按 compliance_dropped 逐条复核规则是否过严；如需补发走补发 cron",
       "数量": 1
     }
   ],
@@ -804,48 +986,36 @@
     "slots": [
       "main"
     ],
-    "picked": [
-      {
-        "slot": "main",
-        "type": "热点球评",
-        "title": "1664天后，魏祥鑫竟然又进法甲大名单"
-      }
+    "picked": [],
+    "degraded": [
+      "main 槽无可用候选（不凑数，本批少写 1 篇）"
     ],
-    "degraded": [],
     "skipped": [
       {
         "type": "转会资讯",
-        "title": "1500万变8000万，努萨这账莱比锡真会算"
+        "title": "31岁杨明洋续约蓉城，李霄鹏接手后先稳住更衣室"
       },
       {
         "type": "转会资讯",
-        "title": "一年200万欧归化预算，蓉城泰山为啥没想法"
+        "title": "2年前1500万买进，努萨竟被莱比锡标价8000万欧"
       },
       {
         "type": "八卦趣事",
-        "title": "25岁退役，李可这句告别竟然这么重"
-      },
-      {
-        "type": "数据对比",
-        "title": "80场4年后，张修维告别西海岸有点沉"
-      },
-      {
-        "type": "数据对比",
-        "title": "58次出场后，杨希来年真不只是加点"
+        "title": "4年80次出场后告别，张修维这次真要翻篇了"
       }
     ],
     "day_counts": {
       "热点球评": 1,
       "数据对比": 1
     },
-    "selected": 1,
+    "selected": 0,
     "requested": 1
   },
   "batches_generated": [
     "noon"
   ],
   "last_batch": "noon",
-  "last_updated": "2026-12-11 14:07:53",
+  "last_updated": "2026-12-11 14:27:20",
   "batches_completed": [
     "morning"
   ]
