@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10 12:11:37",
-  "batch_filter": "evening",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11 02:24:01",
+  "batch_filter": "morning",
   "counts": {
     "total": 2,
     "published": 2,
@@ -31,7 +31,7 @@
     "available": true,
     "reason": "",
     "scope": "day_cumulative",
-    "path": "/home/runner/work/_temp/output/2026-12-10/metadata.json",
+    "path": "/home/runner/work/_temp/output/2026-12-11/metadata.json",
     "drafts": 2,
     "dropped_compliance": 0,
     "draft_total": 2,
@@ -44,19 +44,19 @@
   },
   "records": [
     {
-      "title": "C罗5次世界杯进球后，历史射手榜仍差梅西一截",
+      "title": "英博夺冠后60000球迷散场，大连这回真不一样",
       "slug": "",
-      "batch_name": "晚间",
-      "platform_id": "7717646357011399219",
+      "batch_name": "晨读",
+      "platform_id": "7717865988955406888",
       "reason": "",
       "images": 3,
       "status": "published"
     },
     {
-      "title": "齐达内2002年决赛那脚凌空，压过马拉多纳86年连过5人",
+      "title": "津门虎765万欧身价榜，哈达斯压基莱斯",
       "slug": "",
-      "batch_name": "晚间",
-      "platform_id": "7717646663157875250",
+      "batch_name": "晨读",
+      "platform_id": "7717866291319423523",
       "reason": "",
       "images": 3,
       "status": "published"
