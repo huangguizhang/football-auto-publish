@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T02:21:25.629835",
+  "generated_at": "2026-12-11T06:07:53.915517",
   "total_articles": 2,
   "articles": [
     {
@@ -593,86 +593,47 @@
   ],
   "topics": [
     {
-      "title": "2亿投入却总被看低，英博这波反转真有点硬",
-      "angle": "英博总经理亲口说今年投入约2亿、投资人答应冠军奖励，还强调外界长期不看好却把不可能做成。老六认为，这种小俱乐部硬气，比空喊口号更值得聊。",
+      "title": "1664天后，魏祥鑫竟然又进法甲大名单",
+      "angle": "素材显示魏祥鑫连场进入法甲大名单，距中国球员此前相关节点已有1664天。别急着吹成未来巨星，但中国球员重新摸到五大联赛门框，值得盯。",
       "keywords": [
-        "Dalian Yingbo",
-        "investment",
-        "championship bonus"
+        "Wei Xiangxin",
+        "Ligue 1",
+        "Chinese player",
+        "squad list"
       ],
       "keywords_cn": [
-        "英博",
-        "2亿投入",
-        "冠军奖励"
+        "魏祥鑫",
+        "法甲",
+        "中国球员",
+        "大名单"
       ],
       "content_type": "热点球评",
-      "score": 82,
+      "score": 96,
       "controversy_level": "medium",
       "target_emotion": "骄傲",
-      "resonance_angle": "老球迷身份认同",
-      "series_id": "无",
-      "why_pick": "小俱乐部逆袭有情绪有数字",
-      "_category": "未分类",
-      "_column_id": "chen-du-kuai-xun",
-      "_column_name": "晨读快讯",
-      "_column_icon": "📰",
-      "_writing_style": "群聊播报体",
-      "_style_detail": "每条消息3-5句，格式为【事件概述】+一句话老六辣评。短句、快节奏、有信息量但不啰嗦。像一个人肉RSS但有态度。禁止长篇大论，每条独立成块。",
-      "_word_count_range": [
-        300,
-        500
-      ],
-      "_interaction_type": "prediction_poll",
-      "_interaction_guidance": "文末把判断抛给读者：'你觉得XX这笔转会能成吗？'，自己先给判断，再说理由。",
-      "_topic_domain": "足球快讯",
-      "_topic_guidance": "3-5条最新足球短消息加一句话辣评。可以是一条比赛结果+一条转会动态+一条花边/争议新闻。像微信群里的足球老哥早上发的第一条消息。每条独立成块，短句快节奏。",
-      "_data_source_hint": "match_preferred",
-      "_batch_name": "晨读",
-      "_batch_time": "08:00",
-      "_reader_scenario": "通勤/早咖啡，需要快速了解发生了什么",
-      "_overall_tone": "轻快、信息密度高、适合碎片化阅读",
-      "_rank_id": "topic-2"
-    },
-    {
-      "title": "765万欧第11，津门虎身价藏着中超冷现实",
-      "angle": "津媒给出津门虎总身价765万欧、中超第11，基莱斯200万欧队内第一。老六想说的是，别光看情怀，账本才是中超球队真实座次。",
-      "keywords": [
-        "Tianjin Jinmen Tiger",
-        "squad value",
-        "Cedric Bakambu"
-      ],
-      "keywords_cn": [
-        "津门虎",
-        "765万欧",
-        "基莱斯"
-      ],
-      "content_type": "数据对比",
-      "score": 86,
-      "controversy_level": "medium",
-      "target_emotion": "好奇",
-      "resonance_angle": "老球迷身份认同",
-      "series_id": "无",
-      "why_pick": "身价排名数字可核可争",
+      "resonance_angle": "国足情结",
+      "series_id": "guozu-chronicle",
+      "why_pick": "留洋节点戳中中国球迷情结",
       "_category": "中国足球",
-      "_column_id": "hua-ti-lei-tai",
-      "_column_name": "话题擂台",
-      "_column_icon": "🥊",
-      "_writing_style": "烧烤摊辩论体",
-      "_style_detail": "先摆出争议话题（一句话定调）→ 正方观点（2-3个论据）→ 反方观点（2-3个论据）→ 老六亮明态度（核心论据）→ 邀请读者说出自己的判断。语气像烧烤摊上和朋友抬杠，可以激动但不说脏话。必须给双方都有说话的机会，但最后必须有你自己的态度。",
+      "_column_id": "re-dian-su-ping",
+      "_column_name": "热点速评",
+      "_column_icon": "🔥",
+      "_writing_style": "赛后快刀体",
+      "_style_detail": "直接砸观点不铺垫 → 2-3个论据支撑 → 亮明立场。像从沙发上跳起来说的第一句话，锋利不留余地。500字以内，短平快。",
       "_word_count_range": [
         400,
         600
       ],
       "_interaction_type": "side_taking_vote",
-      "_interaction_guidance": "文末把判断抛给读者：'你更认哪一边？我先说我的判断和理由——…'",
-      "_topic_domain": "足球争议话题",
-      "_topic_guidance": "一个有争议的足球话题，列出正反两方观点，最后给出老六的判断和理由。话题要能让读者看完后立刻想去评论区表态。适合的话题：'XX该不该下课''XX转会到底值不值''VAR到底该不该废除'等。",
-      "_data_source_hint": "gzh_preferred",
-      "_batch_name": "晨读",
-      "_batch_time": "08:00",
-      "_reader_scenario": "通勤/早咖啡，需要快速了解发生了什么",
-      "_overall_tone": "轻快、信息密度高、适合碎片化阅读",
-      "_rank_id": "topic-1"
+      "_interaction_guidance": "文末说：'我这话是不是太极端了？你先说说你的判断，我先来——…'",
+      "_topic_domain": "足球热点评论",
+      "_topic_guidance": "从上午的比赛/新闻中选一个最值得聊的话题，快速给出观点和点评。不是深度分析，是'看完比赛后和朋友说的第一句话'。可以是一场精彩比赛的快速复盘，也可以是一个转会传闻的犀利点评。",
+      "_data_source_hint": "match_preferred",
+      "_batch_name": "午间",
+      "_batch_time": "12:00",
+      "_reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
+      "_overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
+      "_rank_id": "topic-3"
     }
   ],
   "data_sources": {},
@@ -682,7 +643,7 @@
       "2026-12-11"
     ],
     "n": 74,
-    "batch_n": 2,
+    "batch_n": 0,
     "ok": false,
     "table": {
       "转会官宣": {
@@ -736,17 +697,41 @@
     "min_per_article": 3,
     "articles_below": 0
   },
+  "compliance_dropped": [
+    {
+      "index": 1,
+      "title": "魏祥鑫连进法甲大名单，中国球员28年空窗有戏",
+      "blocked_by": [
+        "TT-13"
+      ],
+      "risk_score": 70,
+      "verdicts": [
+        {
+          "id": "TT-13",
+          "name": "无资质发布专业领域内容",
+          "tier": "block",
+          "credit": 70,
+          "status": "fail",
+          "detail": "涉时政/敏感表述：人大",
+          "hits": [
+            "人大"
+          ]
+        }
+      ]
+    }
+  ],
+  "zero_publish_reason": "合规审核：本批 1 篇全部被合规规则剔除，发布集合 0 篇",
   "supply_layers": {
-    "total": 2,
+    "total": 1,
     "counts": {
       "一级·确定性": 0,
       "二级·突发": 1,
-      "三级·软性": 1
+      "三级·软性": 0
     },
     "ratios": {
       "一级·确定性": 0.0,
-      "二级·突发": 50.0,
-      "三级·软性": 50.0
+      "二级·突发": 100.0,
+      "三级·软性": 0.0
     },
     "targets": {
       "一级·确定性": 30.0,
@@ -755,12 +740,12 @@
     },
     "deviations": {
       "一级·确定性": -30.0,
-      "二级·突发": 0.0,
-      "三级·软性": 30.0
+      "二级·突发": 50.0,
+      "三级·软性": -20.0
     },
     "unclassified": 0,
     "l3_breakdown": {
-      "data_driven": 1,
+      "data_driven": 0,
       "other": 0,
       "data_types": [
         "数据对比",
@@ -770,15 +755,9 @@
   },
   "degrade_events": [
     {
-      "环节": "赛程源",
-      "原因": "本批无可用赛程选题（源不可用或无匹配）",
-      "处置": "退化为纯新闻流驱动，选题池仅由事实卡装配",
-      "数量": 1
-    },
-    {
-      "环节": "标题评分记分",
-      "原因": "0分：[三要素] 标题信息量不足（三要素只命中 1/3，下限 2 项且须含专名）。缺：一处对比或落差（1平",
-      "处置": "不阻断发布，已尝试重拟与三要素兜底（v2 只记分）",
+      "环节": "反洗稿记分",
+      "原因": "与源文连续重合 27 字（>12，疑似洗稿）；事实点数少于最强源文（24 < 35）",
+      "处置": "不阻断发布，已记入 metadata 的 _anti_copy（v2 只记分）",
       "数量": 1
     },
     {
@@ -794,72 +773,79 @@
       "数量": 1
     },
     {
-      "环节": "标题三要素",
-      "原因": "缺可用数字/专名，拼不出兜底标题",
-      "处置": "保留原题发布，metadata 记 title_elements.count",
+      "环节": "合规审核",
+      "原因": "TT-13(70分)",
+      "处置": "丢弃该篇成稿，不停整批",
       "数量": 1
     },
     {
-      "环节": "封面兜底",
-      "原因": "图源全断，改用标题数据卡",
-      "处置": "已配图发布；数据卡只兜底观感，不替代真实图",
-      "数量": 1
-    },
-    {
-      "环节": "配图补齐",
-      "原因": "真实图源只拿到 0 张",
-      "处置": "用 2 张原创信息图补到 3 张",
+      "环节": "合规审核",
+      "原因": "本批 1 篇全部被合规规则剔除，发布集合 0 篇",
+      "处置": "按 compliance_dropped 逐条复核规则是否过严；如需补发走补发 cron",
       "数量": 1
     }
   ],
   "type": "match_analysis",
   "quota": {
-    "batch": "morning",
-    "max_articles": 2,
+    "batch": "noon",
+    "max_articles": 1,
     "uplifted": false,
     "reason": null,
     "requested_reason": null,
-    "normal_max": 2,
-    "uplift_max": 2,
+    "normal_max": 1,
+    "uplift_max": 1,
     "weekly_limit": 0,
     "weekly_used": 0,
-    "detail": "常态 2 篇（该批次不加发）",
+    "detail": "常态 1 篇（该批次不加发）",
     "source": "策略手册 第五章 / 完善计划 12.1 / 用户指定日更 5 篇（晨2午1晚2，不加发）"
   },
-  "ranker_mode": "rule",
+  "ranker_mode": "llm",
   "batch_mix": {
     "slots": [
-      "main",
-      "data"
+      "main"
     ],
     "picked": [
       {
         "slot": "main",
         "type": "热点球评",
-        "title": "2亿投入却总被看低，英博这波反转真有点硬"
-      },
-      {
-        "slot": "data",
-        "type": "数据对比",
-        "title": "765万欧第11，津门虎身价藏着中超冷现实"
+        "title": "1664天后，魏祥鑫竟然又进法甲大名单"
       }
     ],
     "degraded": [],
     "skipped": [
       {
+        "type": "转会资讯",
+        "title": "1500万变8000万，努萨这账莱比锡真会算"
+      },
+      {
+        "type": "转会资讯",
+        "title": "一年200万欧归化预算，蓉城泰山为啥没想法"
+      },
+      {
         "type": "八卦趣事",
-        "title": "33岁李可退役，没想到归化初心竟散得这么快"
+        "title": "25岁退役，李可这句告别竟然这么重"
+      },
+      {
+        "type": "数据对比",
+        "title": "80场4年后，张修维告别西海岸有点沉"
+      },
+      {
+        "type": "数据对比",
+        "title": "58次出场后，杨希来年真不只是加点"
       }
     ],
-    "day_counts": {},
-    "selected": 2,
-    "requested": 2
+    "day_counts": {
+      "热点球评": 1,
+      "数据对比": 1
+    },
+    "selected": 1,
+    "requested": 1
   },
   "batches_generated": [
-    "morning"
+    "noon"
   ],
-  "last_batch": "morning",
-  "last_updated": "2026-12-11 10:24:01",
+  "last_batch": "noon",
+  "last_updated": "2026-12-11 14:07:53",
   "batches_completed": [
     "morning"
   ]
