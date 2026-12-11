@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-11",
-  "generated_at": "2026-12-11 14:07:38",
+  "generated_at": "2026-12-11 14:27:18",
   "board_total": 131,
   "diag": {
     "providers": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.78
+        "elapsed_s": 1.55
       },
       "weibo": {
         "status": "ok",
         "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.21
+        "elapsed_s": 1.16
       },
       "dongqiudi": {
-        "status": "empty",
-        "count": 0,
+        "status": "ok",
+        "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.28
+        "elapsed_s": 0.21
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.8
+        "elapsed_s": 5.0
       },
       "sina_sports": {
         "status": "disabled",
@@ -66,7 +66,7 @@
     },
     "errors": [],
     "stale_dropped": 0,
-    "unknown_time": 0
+    "unknown_time": 8
   },
   "football_hits": [
     {
@@ -78,28 +78,30 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374182&amp;topic_name=Falcons%E4%B8%A4%E5%A4%A7%E5%B0%86%E8%BF%9B%E8%BD%AC%E4%BC%9A%E5%90%8D%E5%8D%95",
       "published_at": "",
       "entities": []
-    },
-    {
-      "word": "傅园慧退役后在家躺了3个月",
-      "rank": 44,
-      "heat": 0,
-      "source": "baidu",
-      "kind": "board",
-      "url": "",
-      "published_at": "",
-      "entities": []
-    },
-    {
-      "word": "傅园慧退役后在家躺了3个月",
-      "rank": 49,
-      "heat": 206807,
-      "source": "weibo",
-      "kind": "board",
-      "url": "",
-      "published_at": "",
-      "entities": []
     }
   ],
-  "candidates": [],
+  "candidates": [
+    {
+      "word": "05:40聊聊塞媒以“红星一队不用去转会市场了”报道万项世界杯表现圣和大圣足球频道1526 播放",
+      "rank": 21,
+      "heat": 0,
+      "source": "dongqiudi",
+      "entities": [
+        "贝尔格莱德红星"
+      ],
+      "support": [
+        {
+          "title": "05:40聊聊塞媒以“红星一队不用去转会市场了”报道万项世界杯表现圣和大圣足球频道1526 播放",
+          "url": "https://www.dongqiudi.com/articles/6740749.html",
+          "source": "dongqiudi"
+        }
+      ],
+      "event_key": "贝尔格莱德红星#transfer",
+      "providers": [
+        "dongqiudi"
+      ],
+      "channel": "media"
+    }
+  ],
   "note": "热搜词只作选题线索；候选必须带支撑报道才会被产出。football_hits 是榜单的足球切片，用于事后核对「今天到底热了什么」。"
 }
