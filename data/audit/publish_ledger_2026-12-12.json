@@ -1,37 +1,38 @@
 {
   "version": 2,
   "date": "2026-12-12",
-  "generated_at": "2026-12-12 02:14:38",
-  "batch_filter": "morning",
+  "generated_at": "2026-12-12 06:08:41",
+  "batch_filter": "morning+noon",
   "batches": [
-    "morning"
+    "morning",
+    "noon"
   ],
   "counts": {
-    "total": 2,
-    "published": 2,
+    "total": 3,
+    "published": 3,
     "failed": 0,
     "skipped_prediction": 0,
     "skipped_already_published": 0,
     "published_without_id": 0,
     "published_without_cover": 0,
-    "drafts": 2,
+    "drafts": 1,
     "dropped_compliance": 0,
-    "lost_upstream": 0,
+    "lost_upstream": -2,
     "published_with_title_gate_issue": 0
   },
   "identity": {
-    "n_records": 2,
-    "known_status": 2,
+    "n_records": 3,
+    "known_status": 3,
     "unaccounted_status": 0,
     "records_identity_ok": true,
-    "cover_ok": true,
-    "lost_upstream": 0,
+    "cover_ok": false,
+    "lost_upstream": -2,
     "scope": "day_cumulative",
     "available": true,
     "reason": ""
   },
   "platform_id_binding": {
-    "bound": 2,
+    "bound": 1,
     "unmatched": [],
     "missing_meta": false
   },
@@ -55,6 +56,16 @@
       "images": 3,
       "status": "published",
       "batch": "morning"
+    },
+    {
+      "title": "黄喜灿上半场补时破门，沙尔克3-1终结10场不胜",
+      "slug": "",
+      "batch_name": "午间",
+      "platform_id": "7718295303568376347",
+      "reason": "",
+      "images": 3,
+      "status": "published",
+      "batch": "noon"
     }
   ],
   "no_publishable": null,
