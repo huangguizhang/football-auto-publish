@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11 12:05:03",
-  "batch_filter": "evening",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12 02:14:38",
+  "batch_filter": "morning",
   "counts": {
     "total": 2,
     "published": 2,
@@ -31,7 +31,7 @@
     "available": true,
     "reason": "",
     "scope": "day_cumulative",
-    "path": "/home/runner/work/_temp/output/2026-12-11/metadata.json",
+    "path": "/home/runner/work/_temp/output/2026-12-12/metadata.json",
     "drafts": 2,
     "dropped_compliance": 0,
     "draft_total": 2,
@@ -44,19 +44,19 @@
   },
   "records": [
     {
-      "title": "27人破千万的亚足联身价榜，孙兴慜1200万并列12",
+      "title": "中国女足落位D组，加拿大女足vs意大利女足先来敲门",
       "slug": "",
-      "batch_name": "晚间",
-      "platform_id": "7718015751709278747",
+      "batch_name": "晨读",
+      "platform_id": "7718234677018690048",
       "reason": "",
       "images": 3,
       "status": "published"
     },
     {
-      "title": "卡卡重庆之行落幕，中国球迷热情vs流连忘返",
+      "title": "孙继海vs舒梅切尔，曼城训练课冲突老球迷都懂",
       "slug": "",
-      "batch_name": "晚间",
-      "platform_id": "7718015990855893542",
+      "batch_name": "晨读",
+      "platform_id": "7718234957847511592",
       "reason": "",
       "images": 3,
       "status": "published"
