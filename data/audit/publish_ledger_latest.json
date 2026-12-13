@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12 11:43:11",
-  "batch_filter": "evening",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13 02:20:40",
+  "batch_filter": "morning",
   "counts": {
     "total": 2,
     "published": 2,
@@ -31,7 +31,7 @@
     "available": true,
     "reason": "",
     "scope": "day_cumulative",
-    "path": "/home/runner/work/_temp/output/2026-12-12/metadata.json",
+    "path": "/home/runner/work/_temp/output/2026-12-13/metadata.json",
     "drafts": 2,
     "dropped_compliance": 0,
     "draft_total": 2,
@@ -44,19 +44,19 @@
   },
   "records": [
     {
-      "title": "梅西7座金球压C罗5座，34岁美洲杯后才补上落差",
+      "title": "大马丁伤情反转，7处骨折仍准备上场",
       "slug": "",
-      "batch_name": "晚间",
-      "platform_id": "7718381162107879990",
+      "batch_name": "晨读",
+      "platform_id": "7718607295667503651",
       "reason": "",
       "images": 3,
       "status": "published"
     },
     {
-      "title": "罗纳尔多2002年8球封王，如今发福慢走让人鼻酸",
+      "title": "原来大马丁手指骨折后，还带伤出战欧联杯决赛",
       "slug": "",
-      "batch_name": "晚间",
-      "platform_id": "7718381334594404907",
+      "batch_name": "晨读",
+      "platform_id": "7718607605262598690",
       "reason": "",
       "images": 3,
       "status": "published"
