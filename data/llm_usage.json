@@ -181,15 +181,15 @@
     "last_fail_at": "2026-12-12T14:05:29+08:00"
   },
   "kimi-k3.1-pro-highspeed": {
-    "prompt_tokens": 1864,
-    "completion_tokens": 3900,
-    "total_tokens": 108764,
-    "fail_streak": 7,
+    "prompt_tokens": 2564,
+    "completion_tokens": 6840,
+    "total_tokens": 112404,
+    "fail_streak": 1,
     "free_quota_pct": 89.7,
     "free_quota_expires_at": "2027-10-26 09:32:41",
     "quota_synced_at": "2026-12-04 15:19:22",
     "free_quota_total_tokens": 1000000,
-    "last_fail_at": "2026-12-12T14:06:40+08:00"
+    "last_fail_at": "2026-12-13T10:17:25+08:00"
   },
   "minimax-m3.1-flash": {
     "prompt_tokens": 0,
@@ -249,8 +249,8 @@
     "free_quota_total_tokens": 1000000,
     "free_quota_expires_at": "2027-08-11 11:04:10",
     "quota_synced_at": "2026-12-04 15:19:22",
-    "fail_streak": 6,
-    "last_fail_at": "2026-12-12T14:02:42+08:00"
+    "fail_streak": 7,
+    "last_fail_at": "2026-12-13T10:15:24+08:00"
   },
   "minimax-m3": {
     "total_tokens": 243000,
@@ -311,15 +311,15 @@
     "stale_since": "2026-12-04 15:19:22"
   },
   "hy4-flash": {
-    "total_tokens": 594216,
-    "prompt_tokens": 424960,
-    "completion_tokens": 93833,
+    "total_tokens": 614745,
+    "prompt_tokens": 441954,
+    "completion_tokens": 97368,
     "free_quota_pct": 92.4,
     "free_quota_total_tokens": 1000000,
     "free_quota_expires_at": "2027-11-17 10:17:01",
     "quota_synced_at": "2026-12-04 15:19:22",
     "fail_streak": 0,
-    "last_fail_at": "2026-12-05T08:02:58+08:00"
+    "last_fail_at": "2026-12-13T10:14:47+08:00"
   },
   "glm-5.4": {
     "total_tokens": 0,
