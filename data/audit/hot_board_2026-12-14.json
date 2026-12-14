@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-14",
-  "generated_at": "2026-12-14 14:35:03",
-  "board_total": 132,
+  "generated_at": "2026-12-14 20:18:03",
+  "board_total": 131,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 3.37
+        "elapsed_s": 1.54
       },
       "weibo": {
         "status": "ok",
-        "count": 52,
+        "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.24
+        "elapsed_s": 1.04
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.12
+        "elapsed_s": 0.2
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 3.27
+        "elapsed_s": 1.73
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,27 +70,17 @@
   },
   "football_hits": [
     {
-      "word": "文班亚马绝杀超时",
-      "rank": 2,
-      "heat": 1181357,
-      "source": "weibo",
-      "kind": "board",
-      "url": "",
-      "published_at": "",
-      "entities": []
-    },
-    {
-      "word": "Falcons两大将进转会名单",
-      "rank": 27,
-      "heat": 27192,
+      "word": "cs老将揽责不退役",
+      "rank": 5,
+      "heat": 947102,
       "source": "tieba",
       "kind": "ugc",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374182&amp;topic_name=Falcons%E4%B8%A4%E5%A4%A7%E5%B0%86%E8%BF%9B%E8%BD%AC%E4%BC%9A%E5%90%8D%E5%8D%95",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374686&amp;topic_name=cs%E8%80%81%E5%B0%86%E6%8F%BD%E8%B4%A3%E4%B8%8D%E9%80%80%E5%BD%B9",
       "published_at": "",
       "entities": []
     },
     {
-      "word": "文班亚马绝杀超时",
+      "word": "证监会：加力发挥“国家队”稳市作用",
       "rank": 38,
       "heat": 0,
       "source": "baidu",
@@ -98,24 +88,12 @@
       "url": "",
       "published_at": "",
       "entities": []
-    },
-    {
-      "word": "英超13冠王曼联深陷降级区",
-      "rank": 51,
-      "heat": 0,
-      "source": "baidu",
-      "kind": "board",
-      "url": "",
-      "published_at": "",
-      "entities": [
-        "曼联"
-      ]
     }
   ],
   "candidates": [
     {
-      "word": "17:12【中文播报】巴萨冬窗转会计划荔枝看球89 播放",
-      "rank": 19,
+      "word": "每体：巴萨欲签特温特18岁中卫，或以租借球员抵价西甲五洲4 评",
+      "rank": 10,
       "heat": 0,
       "source": "dongqiudi",
       "entities": [
@@ -123,8 +101,8 @@
       ],
       "support": [
         {
-          "title": "17:12【中文播报】巴萨冬窗转会计划荔枝看球89 播放",
-          "url": "https://www.dongqiudi.com/articles/6750298.html",
+          "title": "每体：巴萨欲签特温特18岁中卫，或以租借球员抵价西甲五洲4 评",
+          "url": "https://www.dongqiudi.com/articles/6757104.html",
           "source": "dongqiudi"
         }
       ],
