@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T02:19:31.499797",
-  "total_articles": 2,
+  "generated_at": "2026-12-14T06:35:12.986301",
+  "total_articles": 3,
   "articles": [
     {
       "index": 1,
@@ -633,90 +633,280 @@
         "images": 3,
         "degraded": []
       }
+    },
+    {
+      "index": 1,
+      "title": "巴乔1994年决赛罚丢点球后，背影成了不夺冠的神话",
+      "path": "/home/runner/work/_temp/output/2026-12-14/article-1-巴乔1994年决-be5294.md",
+      "slug": "巴乔1994年决-be5294",
+      "tags": [
+        "Roberto Baggio",
+        "1994 World Cup",
+        "Italy",
+        "Azzurri",
+        "penalty miss",
+        "nostalgia",
+        "classic football"
+      ],
+      "keywords": [
+        "Roberto Baggio",
+        "1994 World Cup",
+        "Italy",
+        "Azzurri",
+        "penalty miss",
+        "nostalgia",
+        "classic football"
+      ],
+      "images": [
+        "/home/runner/work/_temp/output/2026-12-14/images/article-1-img-001.jpg",
+        "/home/runner/work/_temp/output/2026-12-14/images/article-1-img-002.jpg",
+        "/home/runner/work/_temp/output/2026-12-14/images/article-1-img-003.jpg"
+      ],
+      "image_anchors": [],
+      "image_cards": [],
+      "image_shortfall": null,
+      "image_provenance": [
+        {
+          "file": "article-1-img-001.jpg",
+          "kind": "news_body",
+          "url": "https://tu.duoduocdn.com/uploads/day_261212/202612121556136622_1280.jpg",
+          "origin": {
+            "article_url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1cfdc3b5b50native.htm",
+            "query": "巴乔",
+            "alt": "巴乔：当年为意大利队拒绝皇萨多特 世界杯见梅西最难忘他的谦逊"
+          },
+          "width": 1200,
+          "height": 666
+        },
+        {
+          "file": "article-1-img-002.jpg",
+          "kind": "news_body",
+          "url": "https://tu.duoduocdn.com/uploads/day_261128/6b0a48d532ecb_1280.jpg",
+          "origin": {
+            "article_url": "https://news.zhibo8.com/zuqiu/2026-12-10/6b19f324a9280native.htm",
+            "query": "巴乔",
+            "alt": "巴乔谈梅西：他给人的感觉就是一个纯粹、善良的人，完全表里如一"
+          },
+          "width": 720,
+          "height": 480
+        },
+        {
+          "file": "article-1-img-003.jpg",
+          "kind": "news_body",
+          "url": "https://tu.duoduocdn.com/uploads/day_261212/202612121556355260_1280.jpg",
+          "origin": {
+            "article_url": "https://news.zhibo8.com/zuqiu/2026-12-12/6b1cfdc3b5b50native.htm",
+            "query": "巴乔",
+            "alt": "巴乔：当年为意大利队拒绝皇萨多特 世界杯见梅西最难忘他的谦逊"
+          },
+          "width": 1200,
+          "height": 659
+        }
+      ],
+      "_gate": null,
+      "_title_score": 62,
+      "_anti_copy": null,
+      "_fidelity": null,
+      "_interaction": null,
+      "_consistency": null,
+      "_compliance": {
+        "drop": false,
+        "blocked_by": [],
+        "risk_score": 0,
+        "judged": 8,
+        "total": 14,
+        "verdicts": [
+          {
+            "id": "TT-01",
+            "name": "违反法律法规和相关政策",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无博彩话术、合规未熔断",
+            "hits": []
+          },
+          {
+            "id": "TT-02",
+            "name": "发布谣言或不实内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "metadata 无 _gate.fact（这篇没经过 v2 闸门或被清空）",
+            "hits": []
+          },
+          {
+            "id": "TT-03",
+            "name": "旧闻新发 / 旧闻翻炒 / 发布已过时效内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "无 publish_by / source_age_hours 证据；素材侧由 hot_sources 36h 闸门覆盖",
+            "hits": []
+          },
+          {
+            "id": "TT-04",
+            "name": "标题党（严重 70 / 一般 20 / 轻微 10）",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无耸动词、无传闻断言（未覆盖：「标题与内容原意有偏差」这一子类没有判据（需要标题↔正文语义比对）。 当前只覆盖…）",
+            "hits": []
+          },
+          {
+            "id": "TT-05",
+            "name": "内容中关键信息与事实不符",
+            "tier": "block",
+            "credit": 20,
+            "status": "not_judged",
+            "detail": "metadata 无 _gate.fact（这篇没经过 v2 闸门或被清空）",
+            "hits": []
+          },
+          {
+            "id": "TT-06",
+            "name": "抄袭侵权（洗稿 / 搬运 / 整合汇编）",
+            "tier": "rewrite",
+            "credit": 20,
+            "status": "not_judged",
+            "detail": "无相似度/信息增量记录（未走改写路径或未记分）",
+            "hits": []
+          },
+          {
+            "id": "TT-07",
+            "name": "诱导交互",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-08",
+            "name": "违规涨粉 / 引导互粉",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-09",
+            "name": "图文不符 / 相关性差",
+            "tier": "block",
+            "credit": 10,
+            "status": "n/a",
+            "detail": "本篇无数据图锚点（只有信息图/新闻图），本条不适用",
+            "hits": []
+          },
+          {
+            "id": "TT-10",
+            "name": "格式低质",
+            "tier": "rewrite",
+            "credit": 10,
+            "status": "pass",
+            "detail": "22 段，无乱码与重复段",
+            "hits": []
+          },
+          {
+            "id": "TT-11",
+            "name": "失实表述（含 AI 生成未标识）",
+            "tier": "block",
+            "credit": 10,
+            "status": "pass",
+            "detail": "正文含 AI 标识",
+            "hits": []
+          },
+          {
+            "id": "TT-12",
+            "name": "违规声明头条首发",
+            "tier": "pass",
+            "credit": 5,
+            "status": "pass",
+            "detail": "单平台（仅头条号）：72 小时内仅在头条发布客观成立",
+            "hits": []
+          },
+          {
+            "id": "TT-13",
+            "name": "无资质发布专业领域内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无时政类表述",
+            "hits": []
+          },
+          {
+            "id": "TT-14",
+            "name": "低质 AIGC（账号级处置）",
+            "tier": "warn",
+            "credit": 0,
+            "status": "not_judged",
+            "detail": "批量级判据（需 ≥5 篇可比样本），出口单篇不判；由发布前 verify_compliance 与每日层负责",
+            "hits": []
+          }
+        ]
+      },
+      "sources_used": [],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "人物故事",
+      "topic_category": "未分类",
+      "column_id": "fan-life",
+      "column_name": "人物故事",
+      "batch_name": "午间",
+      "is_prediction": false,
+      "prediction_basis": 0,
+      "prediction_basis_items": [],
+      "is_recap": false,
+      "supply_layer": "三级·软性",
+      "title_elements": {
+        "numbers": [
+          "度量"
+        ],
+        "contrasts": [],
+        "proper_nouns": [
+          "巴乔"
+        ],
+        "has_number": true,
+        "has_contrast": false,
+        "has_proper": true,
+        "count": 2
+      },
+      "title_gate": {
+        "question_ending": false,
+        "fallback": "",
+        "anchor_kinds": [],
+        "anchor_repick": false,
+        "score": 62,
+        "pass": true,
+        "reasons": [
+          "无过程锚点(建议写第几分钟/连进几球/谁被换下)",
+          "缺具体对阵/球队/人物"
+        ],
+        "quota": {
+          "limit": 2,
+          "used": 1,
+          "exhausted": false
+        }
+      },
+      "content_stats": {
+        "chars": 1683,
+        "han_len": 1292,
+        "paragraphs": 11,
+        "headings": 3,
+        "bullets": 0,
+        "quotes": 12,
+        "tags": [],
+        "cta": false,
+        "images": 3,
+        "degraded": []
+      }
     }
   ],
   "topics": [
     {
-      "title": "1胜7场，波切蒂诺执教曼联竟然追平最差",
-      "angle": "从波切蒂诺前7场1胜切入，这不是简单水土不服，而是曼联又把重建做成了急着换人的老毛病。老球迷都懂，名帅沉浮背后，是俱乐部耐心再一次缺席。",
-      "keywords": [
-        "Manchester United",
-        "Pochettino",
-        "Premier League"
-      ],
-      "keywords_cn": [
-        "曼联",
-        "波切蒂诺",
-        "英超"
-      ],
-      "content_type": "热点球评",
-      "score": 92,
-      "controversy_level": "high",
-      "target_emotion": "愤怒",
-      "resonance_angle": "名帅名宿沉浮",
-      "series_id": "无",
-      "why_pick": "名帅曼联开局争议足",
-      "_category": "转会官宣",
-      "_column_id": "chen-du-kuai-xun",
-      "_column_name": "晨读快讯",
-      "_column_icon": "📰",
-      "_writing_style": "群聊播报体",
-      "_style_detail": "每条消息3-5句，格式为【事件概述】+一句话老六辣评。短句、快节奏、有信息量但不啰嗦。像一个人肉RSS但有态度。禁止长篇大论，每条独立成块。",
-      "_word_count_range": [
-        300,
-        500
-      ],
-      "_interaction_type": "prediction_poll",
-      "_interaction_guidance": "文末把判断抛给读者：'你觉得XX这笔转会能成吗？'，自己先给判断，再说理由。",
-      "_topic_domain": "足球快讯",
-      "_topic_guidance": "3-5条最新足球短消息加一句话辣评。可以是一条比赛结果+一条转会动态+一条花边/争议新闻。像微信群里的足球老哥早上发的第一条消息。每条独立成块，短句快节奏。",
-      "_data_source_hint": "match_preferred",
-      "_batch_name": "晨读",
-      "_batch_time": "08:00",
-      "_reader_scenario": "通勤/早咖啡，需要快速了解发生了什么",
-      "_overall_tone": "轻快、信息密度高、适合碎片化阅读",
-      "_rank_id": "topic-0"
-    },
-    {
-      "title": "4-0，波帅离任后美国竟让17岁小将双响",
-      "angle": "波切蒂诺离开后，美国4-0大胜牙买加，17岁卡文·沙利文梅开二度。别急着把功劳全算给换帅，真正值得聊的是美国青训已经敢把年轻人推上台。",
-      "keywords": [
-        "United States",
-        "Jamaica",
-        "Kevin Sullivan"
-      ],
-      "keywords_cn": [
-        "美国队",
-        "牙买加",
-        "卡文·沙利文"
-      ],
-      "content_type": "热点球评",
-      "score": 84,
-      "controversy_level": "medium",
-      "target_emotion": "好奇",
-      "resonance_angle": "国足情结",
-      "series_id": "guozu-chronicle",
-      "why_pick": "美国青训照见国足旧痛",
-      "_category": "战报比分",
-      "_column_id": "chen-du-kuai-xun",
-      "_column_name": "晨读快讯",
-      "_column_icon": "📰",
-      "_writing_style": "群聊播报体",
-      "_style_detail": "每条消息3-5句，格式为【事件概述】+一句话老六辣评。短句、快节奏、有信息量但不啰嗦。像一个人肉RSS但有态度。禁止长篇大论，每条独立成块。",
-      "_word_count_range": [
-        300,
-        500
-      ],
-      "_interaction_type": "prediction_poll",
-      "_interaction_guidance": "文末把判断抛给读者：'你觉得XX这笔转会能成吗？'，自己先给判断，再说理由。",
-      "_topic_domain": "足球快讯",
-      "_topic_guidance": "3-5条最新足球短消息加一句话辣评。可以是一条比赛结果+一条转会动态+一条花边/争议新闻。像微信群里的足球老哥早上发的第一条消息。每条独立成块，短句快节奏。",
-      "_data_source_hint": "match_preferred",
-      "_batch_name": "晨读",
-      "_batch_time": "08:00",
-      "_reader_scenario": "通勤/早咖啡，需要快速了解发生了什么",
-      "_overall_tone": "轻快、信息密度高、适合碎片化阅读",
-      "_rank_id": "topic-4"
+      "title": "巴乔1994年决赛罚丢点球后，背影成了不夺冠的神话",
+      "content_type": "人物故事",
+      "_column_name": "人物故事",
+      "_from_reservoir": true
     }
   ],
   "data_sources": {},
@@ -725,19 +915,19 @@
       "2026-12-01",
       "2026-12-14"
     ],
-    "n": 71,
-    "batch_n": 2,
+    "n": 72,
+    "batch_n": 1,
     "ok": false,
     "table": {
       "转会官宣": {
         "count": 5,
-        "pct": 7.0,
+        "pct": 6.9,
         "target": 30.0,
         "over": false
       },
       "中国足球": {
         "count": 8,
-        "pct": 11.3,
+        "pct": 11.1,
         "target": 25.0,
         "over": false
       },
@@ -748,14 +938,14 @@
         "over": false
       },
       "未分类": {
-        "count": 33,
-        "pct": 46.5,
+        "count": 34,
+        "pct": 47.2,
         "target": 15.0,
         "over": true
       },
       "战报比分": {
         "count": 23,
-        "pct": 32.4,
+        "pct": 31.9,
         "target": 10.0,
         "over": true
       }
@@ -764,15 +954,15 @@
   "mix_overshoot": [
     {
       "type": "未分类",
-      "actual": 46.5,
+      "actual": 47.2,
       "target": 15.0,
-      "delta": 31.5
+      "delta": 32.2
     },
     {
       "type": "战报比分",
-      "actual": 32.4,
+      "actual": 31.9,
       "target": 10.0,
-      "delta": 22.4
+      "delta": 21.9
     }
   ],
   "image_floor": {
@@ -781,16 +971,16 @@
     "articles_below": 0
   },
   "supply_layers": {
-    "total": 2,
+    "total": 1,
     "counts": {
       "一级·确定性": 0,
-      "二级·突发": 2,
-      "三级·软性": 0
+      "二级·突发": 0,
+      "三级·软性": 1
     },
     "ratios": {
       "一级·确定性": 0.0,
-      "二级·突发": 100.0,
-      "三级·软性": 0.0
+      "二级·突发": 0.0,
+      "三级·软性": 100.0
     },
     "targets": {
       "一级·确定性": 30.0,
@@ -799,121 +989,54 @@
     },
     "deviations": {
       "一级·确定性": -30.0,
-      "二级·突发": 50.0,
-      "三级·软性": -20.0
+      "二级·突发": -50.0,
+      "三级·软性": 80.0
     },
     "unclassified": 0,
     "l3_breakdown": {
       "data_driven": 0,
-      "other": 0,
+      "other": 1,
       "data_types": [
         "数据对比",
         "排行榜"
       ]
     }
   },
-  "degrade_events": [
-    {
-      "环节": "赛程源",
-      "原因": "本批无可用赛程选题（源不可用或无匹配）",
-      "处置": "退化为纯新闻流驱动，选题池仅由事实卡装配",
-      "数量": 1
-    },
-    {
-      "环节": "反洗稿记分",
-      "原因": "与源文连续重合 14 字（>12，疑似洗稿）",
-      "处置": "不阻断发布，已记入 metadata 的 _anti_copy（v2 只记分）",
-      "数量": 1
-    },
-    {
-      "环节": "标题评分记分",
-      "原因": "0分：[三要素] 标题信息量不足（三要素只命中 2/3，下限 2 项且须含专名）。缺：一个可检索的专名（球",
-      "处置": "不阻断发布，已尝试重拟与三要素兜底（v2 只记分）",
-      "数量": 1
-    },
-    {
-      "环节": "反洗稿记分",
-      "原因": "事实点数少于最强源文（24 < 61）",
-      "处置": "不阻断发布，已记入 metadata 的 _anti_copy（v2 只记分）",
-      "数量": 1
-    },
-    {
-      "环节": "标题三要素",
-      "原因": "缺可用数字/专名，拼不出兜底标题",
-      "处置": "保留原题发布，metadata 记 title_elements.count",
-      "数量": 1
-    },
-    {
-      "环节": "封面兜底",
-      "原因": "图源全断，改用标题数据卡",
-      "处置": "已配图发布；数据卡只兜底观感，不替代真实图",
-      "数量": 1
-    },
-    {
-      "环节": "配图补齐",
-      "原因": "真实图源只拿到 0 张",
-      "处置": "用 2 张原创信息图补到 3 张",
-      "数量": 1
-    }
-  ],
   "type": "match_analysis",
   "quota": {
-    "batch": "morning",
-    "max_articles": 2,
+    "batch": "noon",
+    "max_articles": 1,
     "uplifted": false,
     "reason": null,
     "requested_reason": null,
-    "normal_max": 2,
-    "uplift_max": 2,
+    "normal_max": 1,
+    "uplift_max": 1,
     "weekly_limit": 0,
     "weekly_used": 0,
-    "detail": "常态 2 篇（该批次不加发）",
+    "detail": "常态 1 篇（该批次不加发）",
     "source": "策略手册 第五章 / 完善计划 12.1 / 用户指定日更 5 篇（晨2午1晚2，不加发）"
   },
-  "ranker_mode": "llm",
+  "ranker_mode": "rule",
   "batch_mix": {
     "slots": [
-      "main",
-      "data"
+      "main"
     ],
-    "picked": [
-      {
-        "slot": "main",
-        "type": "热点球评",
-        "title": "1胜7场，波切蒂诺执教曼联竟然追平最差"
-      },
-      {
-        "slot": "data",
-        "type": "热点球评",
-        "title": "4-0，波帅离任后美国竟让17岁小将双响"
-      }
-    ],
+    "picked": [],
     "degraded": [
-      "data 槽用次优类型补位"
+      "main 槽无可用候选（不凑数，本批少写 1 篇）"
     ],
-    "skipped": [
-      {
-        "type": "转会资讯",
-        "title": "200万欧，没想到申花要签34岁舒尼奇"
-      },
-      {
-        "type": "八卦趣事",
-        "title": "11场不胜，费耶诺德球迷竟然围了大巴"
-      },
-      {
-        "type": "八卦趣事",
-        "title": "2次送点，亚当斯竟是亨利铁粉和枪迷"
-      }
-    ],
-    "day_counts": {},
-    "selected": 2,
-    "requested": 2
+    "skipped": [],
+    "day_counts": {
+      "热点球评": 2
+    },
+    "selected": 0,
+    "requested": 1
   },
   "batches_generated": [
-    "morning"
+    "noon"
   ],
-  "last_batch": "morning",
-  "last_updated": "2026-12-14 10:22:07",
+  "last_batch": "noon",
+  "last_updated": "2026-12-14 14:35:12",
   "batches_completed": [
     "morning"
   ]
