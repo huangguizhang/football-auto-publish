@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-14",
-  "generated_at": "2026-12-14 10:19:06",
-  "board_total": 131,
+  "generated_at": "2026-12-14 14:35:03",
+  "board_total": 132,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.53
+        "elapsed_s": 3.37
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 52,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.13
+        "elapsed_s": 1.24
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.75
+        "elapsed_s": 0.12
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 3.81
+        "elapsed_s": 3.27
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,9 +70,19 @@
   },
   "football_hits": [
     {
+      "word": "文班亚马绝杀超时",
+      "rank": 2,
+      "heat": 1181357,
+      "source": "weibo",
+      "kind": "board",
+      "url": "",
+      "published_at": "",
+      "entities": []
+    },
+    {
       "word": "Falcons两大将进转会名单",
-      "rank": 26,
-      "heat": 31170,
+      "rank": 27,
+      "heat": 27192,
       "source": "tieba",
       "kind": "ugc",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374182&amp;topic_name=Falcons%E4%B8%A4%E5%A4%A7%E5%B0%86%E8%BF%9B%E8%BD%AC%E4%BC%9A%E5%90%8D%E5%8D%95",
@@ -80,8 +90,8 @@
       "entities": []
     },
     {
-      "word": "会宁居民：晃动和声响持续约1分钟",
-      "rank": 30,
+      "word": "文班亚马绝杀超时",
+      "rank": 38,
       "heat": 0,
       "source": "baidu",
       "kind": "board",
@@ -90,33 +100,35 @@
       "entities": []
     },
     {
-      "word": "雨果户上隼辅争冠",
-      "rank": 41,
-      "heat": 183999,
-      "source": "weibo",
+      "word": "英超13冠王曼联深陷降级区",
+      "rank": 51,
+      "heat": 0,
+      "source": "baidu",
       "kind": "board",
       "url": "",
       "published_at": "",
-      "entities": []
+      "entities": [
+        "曼联"
+      ]
     }
   ],
   "candidates": [
     {
-      "word": "外媒：申花就波黑国脚舒尼奇的转会达成协议，球员效力帕福斯中超五洲2 评",
-      "rank": 4,
+      "word": "17:12【中文播报】巴萨冬窗转会计划荔枝看球89 播放",
+      "rank": 19,
       "heat": 0,
       "source": "dongqiudi",
       "entities": [
-        "上海申花"
+        "巴萨"
       ],
       "support": [
         {
-          "title": "外媒：申花就波黑国脚舒尼奇的转会达成协议，球员效力帕福斯中超五洲2 评",
-          "url": "https://www.dongqiudi.com/articles/6756441.html",
+          "title": "17:12【中文播报】巴萨冬窗转会计划荔枝看球89 播放",
+          "url": "https://www.dongqiudi.com/articles/6750298.html",
           "source": "dongqiudi"
         }
       ],
-      "event_key": "上海申花#transfer",
+      "event_key": "巴萨#transfer",
       "providers": [
         "dongqiudi"
       ],
