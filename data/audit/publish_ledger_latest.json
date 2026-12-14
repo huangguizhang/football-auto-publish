@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13 11:51:40",
-  "batch_filter": "evening",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14 02:22:07",
+  "batch_filter": "morning",
   "counts": {
     "total": 2,
     "published": 2,
@@ -31,7 +31,7 @@
     "available": true,
     "reason": "",
     "scope": "day_cumulative",
-    "path": "/home/runner/work/_temp/output/2026-12-13/metadata.json",
+    "path": "/home/runner/work/_temp/output/2026-12-14/metadata.json",
     "drafts": 2,
     "dropped_compliance": 0,
     "draft_total": 2,
@@ -44,19 +44,19 @@
   },
   "records": [
     {
-      "title": "厄德高认错vs赖斯续约，阿森纳今晚压力全给对手",
+      "title": "没想到曼联1-2水晶宫，13轮1胜排倒数第二",
       "slug": "",
-      "batch_name": "晚间",
-      "platform_id": "7718754465339179563",
+      "batch_name": "晨读",
+      "platform_id": "7718978775001629224",
       "reason": "",
       "images": 3,
       "status": "published"
     },
     {
-      "title": "王钰栋身价涨到200万欧，中日德兰这边真有位置吗",
+      "title": "波切蒂诺离任后首战，美国4-0牙买加给回应",
       "slug": "",
-      "batch_name": "晚间",
-      "platform_id": "7718754751910806070",
+      "batch_name": "晨读",
+      "platform_id": "7718979078972916264",
       "reason": "",
       "images": 3,
       "status": "published"
