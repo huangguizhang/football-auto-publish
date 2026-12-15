@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-15",
-  "generated_at": "2026-12-15 20:10:19",
-  "board_total": 131,
+  "generated_at": "2026-12-15 20:13:42",
+  "board_total": 132,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,11 +10,11 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 2.88
+        "elapsed_s": 4.27
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 52,
         "kind": "board",
         "tier": "P0",
         "elapsed_s": 0.83
@@ -24,7 +24,7 @@
         "count": 0,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.09
+        "elapsed_s": 1.04
       },
       "tieba": {
         "status": "ok",
