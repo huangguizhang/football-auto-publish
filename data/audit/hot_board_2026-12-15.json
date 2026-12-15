@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-15",
-  "generated_at": "2026-12-15 14:11:15",
-  "board_total": 131,
+  "generated_at": "2026-12-15 14:28:45",
+  "board_total": 132,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.69
+        "elapsed_s": 1.71
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 52,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.23
+        "elapsed_s": 1.21
       },
       "dongqiudi": {
         "status": "empty",
         "count": 0,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.92
+        "elapsed_s": 0.03
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.9
+        "elapsed_s": 3.18
       },
       "sina_sports": {
         "status": "disabled",
