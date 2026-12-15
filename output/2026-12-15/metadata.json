@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T06:11:29.705552",
-  "total_articles": 2,
+  "generated_at": "2026-12-15T06:29:00.605404",
+  "total_articles": 3,
   "articles": [
     {
       "index": 1,
@@ -593,21 +593,322 @@
         "images": 3,
         "degraded": []
       }
+    },
+    {
+      "index": 1,
+      "title": "国足2027热身赛安排落地，5场背后全是老球迷的牵挂",
+      "path": "/home/runner/work/_temp/output/2026-12-15/article-1-国足2027热身-5cc6d3.md",
+      "slug": "国足2027热身-5cc6d3",
+      "tags": [
+        "China FA",
+        "national football team",
+        "friendly matches",
+        "2027",
+        "venue",
+        "training ground"
+      ],
+      "keywords": [
+        "China FA",
+        "national football team",
+        "friendly matches",
+        "2027",
+        "venue",
+        "training ground"
+      ],
+      "images": [
+        "/home/runner/work/_temp/output/2026-12-15/images/article-1-img-001.jpg",
+        "/home/runner/work/_temp/output/2026-12-15/images/article-1-img-002.jpg",
+        "/home/runner/work/_temp/output/2026-12-15/images/article-1-img-003.jpg"
+      ],
+      "image_anchors": [],
+      "image_cards": [
+        {
+          "file": "article-1-img-001.jpg",
+          "variant": "title",
+          "theme": "navy"
+        },
+        {
+          "file": "article-1-img-002.jpg",
+          "variant": "points",
+          "theme": "navy"
+        },
+        {
+          "file": "article-1-img-003.jpg",
+          "variant": "numbers",
+          "theme": "navy"
+        }
+      ],
+      "image_shortfall": null,
+      "image_provenance": [
+        {
+          "file": "article-1-img-001.jpg",
+          "kind": "card:title",
+          "url": "",
+          "origin": {},
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "file": "article-1-img-002.jpg",
+          "kind": "card:points",
+          "url": "",
+          "origin": {},
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "file": "article-1-img-003.jpg",
+          "kind": "card:numbers",
+          "url": "",
+          "origin": {},
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "_gate": {
+        "fact": {
+          "mode": "v2",
+          "judged": false,
+          "contradictions": [],
+          "suspicious": [],
+          "missing": [
+            "事实卡为空"
+          ],
+          "coverage": 0.0,
+          "legacy_issues": [],
+          "subject": "没想到跨洲附加赛7争2，国足排名劣势真要命",
+          "legacy_conflicts": []
+        }
+      },
+      "_title_score": {
+        "score": 77,
+        "ok": true,
+        "reasons": [
+          "无过程锚点(建议写第几分钟/连进几球/谁被换下)",
+          "缺冲突/反差动作",
+          "R11数据:标题 26 字落在 21-30 回测最优区间"
+        ],
+        "judged": true
+      },
+      "_anti_copy": {
+        "ok": false,
+        "issues": [
+          "事实点数少于最强源文（17 < 37）"
+        ]
+      },
+      "_fidelity": {
+        "ok": true,
+        "issues": []
+      },
+      "_interaction": null,
+      "_consistency": null,
+      "_compliance": {
+        "drop": false,
+        "blocked_by": [],
+        "risk_score": 0,
+        "judged": 9,
+        "total": 14,
+        "verdicts": [
+          {
+            "id": "TT-01",
+            "name": "违反法律法规和相关政策",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无博彩话术、合规未熔断",
+            "hits": []
+          },
+          {
+            "id": "TT-02",
+            "name": "发布谣言或不实内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "闸门判 judged=False（空事实卡，未判定 ≠ 通过）",
+            "hits": []
+          },
+          {
+            "id": "TT-03",
+            "name": "旧闻新发 / 旧闻翻炒 / 发布已过时效内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "无 publish_by / source_age_hours 证据；素材侧由 hot_sources 36h 闸门覆盖",
+            "hits": []
+          },
+          {
+            "id": "TT-04",
+            "name": "标题党（严重 70 / 一般 20 / 轻微 10）",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无耸动词、无传闻断言（未覆盖：「标题与内容原意有偏差」这一子类没有判据（需要标题↔正文语义比对）。 当前只覆盖…）",
+            "hits": []
+          },
+          {
+            "id": "TT-05",
+            "name": "内容中关键信息与事实不符",
+            "tier": "block",
+            "credit": 20,
+            "status": "not_judged",
+            "detail": "闸门判 judged=False（空事实卡，未判定 ≠ 通过）",
+            "hits": []
+          },
+          {
+            "id": "TT-06",
+            "name": "抄袭侵权（洗稿 / 搬运 / 整合汇编）",
+            "tier": "rewrite",
+            "credit": 20,
+            "status": "pass",
+            "detail": "轻度相似（0 字 / 2%），只记分：事实点数少于最强源文（17 < 37）",
+            "hits": []
+          },
+          {
+            "id": "TT-07",
+            "name": "诱导交互",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-08",
+            "name": "违规涨粉 / 引导互粉",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-09",
+            "name": "图文不符 / 相关性差",
+            "tier": "block",
+            "credit": 10,
+            "status": "n/a",
+            "detail": "本篇无数据图锚点（只有信息图/新闻图），本条不适用",
+            "hits": []
+          },
+          {
+            "id": "TT-10",
+            "name": "格式低质",
+            "tier": "rewrite",
+            "credit": 10,
+            "status": "pass",
+            "detail": "26 段，无乱码与重复段",
+            "hits": []
+          },
+          {
+            "id": "TT-11",
+            "name": "失实表述（含 AI 生成未标识）",
+            "tier": "block",
+            "credit": 10,
+            "status": "pass",
+            "detail": "正文含 AI 标识",
+            "hits": []
+          },
+          {
+            "id": "TT-12",
+            "name": "违规声明头条首发",
+            "tier": "pass",
+            "credit": 5,
+            "status": "pass",
+            "detail": "单平台（仅头条号）：72 小时内仅在头条发布客观成立",
+            "hits": []
+          },
+          {
+            "id": "TT-13",
+            "name": "无资质发布专业领域内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无时政类表述",
+            "hits": []
+          },
+          {
+            "id": "TT-14",
+            "name": "低质 AIGC（账号级处置）",
+            "tier": "warn",
+            "credit": 0,
+            "status": "not_judged",
+            "detail": "批量级判据（需 ≥5 篇可比样本），出口单篇不判；由发布前 verify_compliance 与每日层负责",
+            "hits": []
+          }
+        ]
+      },
+      "sources_used": [
+        "直播吧 zhibo8.cc"
+      ],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "热点球评",
+      "topic_category": "中国足球",
+      "column_id": "re-dian-su-ping",
+      "column_name": "热点速评",
+      "batch_name": "午间",
+      "is_prediction": false,
+      "prediction_basis": 0,
+      "prediction_basis_items": [],
+      "is_recap": false,
+      "supply_layer": "二级·突发",
+      "title_elements": {
+        "numbers": [
+          "度量"
+        ],
+        "contrasts": [],
+        "proper_nouns": [
+          "国足"
+        ],
+        "has_number": true,
+        "has_contrast": false,
+        "has_proper": true,
+        "count": 2
+      },
+      "title_gate": {
+        "question_ending": false,
+        "fallback": "",
+        "anchor_kinds": [],
+        "anchor_repick": false,
+        "score": 77,
+        "pass": true,
+        "reasons": [
+          "无过程锚点(建议写第几分钟/连进几球/谁被换下)",
+          "缺冲突/反差动作"
+        ],
+        "quota": {
+          "limit": 2,
+          "used": 1,
+          "exhausted": false
+        }
+      },
+      "content_stats": {
+        "chars": 1066,
+        "han_len": 715,
+        "paragraphs": 15,
+        "headings": 3,
+        "bullets": 0,
+        "quotes": 7,
+        "tags": [],
+        "cta": false,
+        "images": 3,
+        "degraded": []
+      }
     }
   ],
   "topics": [
     {
-      "title": "7争2附加赛摆上台，国足这回真没退路了？",
-      "angle": "跨洲附加赛从旧规则变成7队争2个名额，国足若落入这套玩法，排名劣势就是硬伤。老球迷都懂，怕的不是抽签，怕的是每一次改革都把中国队往墙角挤。",
+      "title": "没想到跨洲附加赛7争2，国足排名劣势真要命",
+      "angle": "这不是吓唬人，规则一旦往7争2走，国足过去那种“算分盼别人”的老路更窄了。老球迷都懂：怕的不是硬仗，怕的是还没开踢就先被规则摁住。",
       "keywords": [
         "China national team",
         "intercontinental playoff",
-        "World Cup qualification"
+        "FIFA ranking"
       ],
       "keywords_cn": [
         "国足",
         "跨洲附加赛",
-        "世界杯预选赛"
+        "排名劣势"
       ],
       "content_type": "热点球评",
       "score": 96,
@@ -615,7 +916,7 @@
       "target_emotion": "愤怒",
       "resonance_angle": "国足情结",
       "series_id": "guozu-chronicle",
-      "why_pick": "国足命运规则变动，老球迷情绪强",
+      "why_pick": "国足命运规则变化，老球迷情绪最强",
       "_category": "中国足球",
       "_column_id": "re-dian-su-ping",
       "_column_name": "热点速评",
@@ -635,7 +936,7 @@
       "_batch_time": "12:00",
       "_reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
       "_overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
-      "_rank_id": "topic-3"
+      "_rank_id": "topic-1"
     }
   ],
   "data_sources": {},
@@ -644,19 +945,19 @@
       "2026-12-02",
       "2026-12-15"
     ],
-    "n": 70,
-    "batch_n": 0,
+    "n": 71,
+    "batch_n": 1,
     "ok": false,
     "table": {
       "转会官宣": {
         "count": 5,
-        "pct": 7.1,
+        "pct": 7.0,
         "target": 30.0,
         "over": false
       },
       "中国足球": {
-        "count": 8,
-        "pct": 11.4,
+        "count": 9,
+        "pct": 12.7,
         "target": 25.0,
         "over": false
       },
@@ -668,13 +969,13 @@
       },
       "未分类": {
         "count": 34,
-        "pct": 48.6,
+        "pct": 47.9,
         "target": 15.0,
         "over": true
       },
       "战报比分": {
         "count": 22,
-        "pct": 31.4,
+        "pct": 31.0,
         "target": 10.0,
         "over": true
       }
@@ -683,15 +984,15 @@
   "mix_overshoot": [
     {
       "type": "未分类",
-      "actual": 48.6,
+      "actual": 47.9,
       "target": 15.0,
-      "delta": 33.6
+      "delta": 32.9
     },
     {
       "type": "战报比分",
-      "actual": 31.4,
+      "actual": 31.0,
       "target": 10.0,
-      "delta": 21.4
+      "delta": 21.0
     }
   ],
   "image_floor": {
@@ -699,32 +1000,6 @@
     "min_per_article": 3,
     "articles_below": 0
   },
-  "compliance_dropped": [
-    {
-      "index": 1,
-      "title": "国足2027热身赛安排出炉，3月30日这场藏着老球迷熟悉的味道",
-      "blocked_by": [
-        "TT-03"
-      ],
-      "risk_score": 70,
-      "verdicts": [
-        {
-          "id": "TT-03",
-          "name": "旧闻新发 / 旧闻翻炒 / 发布已过时效内容",
-          "tier": "block",
-          "credit": 70,
-          "status": "fail",
-          "detail": "正文出现 3 处未来日期，晚于成稿日 2026-12-15",
-          "hits": [
-            "2027年3月30",
-            "2027年1月10",
-            "2027年3月30"
-          ]
-        }
-      ]
-    }
-  ],
-  "zero_publish_reason": "合规审核：本批 1 篇全部被合规规则剔除，发布集合 0 篇",
   "supply_layers": {
     "total": 1,
     "counts": {
@@ -760,7 +1035,7 @@
   "degrade_events": [
     {
       "环节": "反洗稿记分",
-      "原因": "与源文连续重合 13 字（>12，疑似洗稿）；事实点数少于最强源文（18 < 37）",
+      "原因": "事实点数少于最强源文（17 < 37）",
       "处置": "不阻断发布，已记入 metadata 的 _anti_copy（v2 只记分）",
       "数量": 1
     },
@@ -774,18 +1049,6 @@
       "环节": "配图补齐",
       "原因": "真实图源只拿到 0 张",
       "处置": "用 2 张原创信息图补到 3 张",
-      "数量": 1
-    },
-    {
-      "环节": "合规审核",
-      "原因": "TT-03(70分)",
-      "处置": "丢弃该篇成稿，不停整批",
-      "数量": 1
-    },
-    {
-      "环节": "合规审核",
-      "原因": "本批 1 篇全部被合规规则剔除，发布集合 0 篇",
-      "处置": "按 compliance_dropped 逐条复核规则是否过严；如需补发走补发 cron",
       "数量": 1
     }
   ],
@@ -812,38 +1075,22 @@
       {
         "slot": "main",
         "type": "热点球评",
-        "title": "7争2附加赛摆上台，国足这回真没退路了？"
+        "title": "没想到跨洲附加赛7争2，国足排名劣势真要命"
       }
     ],
     "degraded": [],
     "skipped": [
       {
         "type": "转会资讯",
-        "title": "1.2亿欧标价摆着，加拉塔萨雷冬窗真敢放奥斯梅恩？"
+        "title": "1.2亿欧标价，加拉塔萨雷竟然冬窗不放奥斯梅恩"
       },
       {
-        "type": "数据对比",
-        "title": "100万欧身价冒头，王钰栋这批年轻人真赶上好时候？"
-      },
-      {
-        "type": "转会资讯",
-        "title": "2选1选帅摆上台，亚泰这次别再折腾老球迷了"
+        "type": "八卦趣事",
+        "title": "3球1助攻，没想到万项进了世少赛最佳35人阵容"
       },
       {
         "type": "热点球评",
-        "title": "68分钟首发登场，魏祥鑫在欧塞尔等来了机会"
-      },
-      {
-        "type": "热点球评",
-        "title": "第77分钟替补登场，徐彬在狼队U21终于露脸"
-      },
-      {
-        "type": "数据对比",
-        "title": "3球1助攻入选最佳35人，万项这步走得太早吗？"
-      },
-      {
-        "type": "热点球评",
-        "title": "2个比赛日各1场，足协这次先把台子搭起来"
+        "title": "18岁魏祥鑫踢满68分钟，法甲豪门青训原来这样用人"
       }
     ],
     "day_counts": {
@@ -857,7 +1104,7 @@
     "noon"
   ],
   "last_batch": "noon",
-  "last_updated": "2026-12-15 14:11:29",
+  "last_updated": "2026-12-15 14:29:00",
   "batches_completed": [
     "morning"
   ]
