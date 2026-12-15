@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T02:11:39.573630",
+  "generated_at": "2026-12-15T06:11:29.705552",
   "total_articles": 2,
   "articles": [
     {
@@ -597,90 +597,45 @@
   ],
   "topics": [
     {
-      "title": "没想到斯洛特这回被杰拉德点名，场面真遮不住了",
-      "angle": "从杰拉德回应斯洛特切入，观点很明确：下课不夺冠不是原罪，场面难看才是真问题。老球迷看球几十年，最怕的不是输，是输得没内容。",
+      "title": "7争2附加赛摆上台，国足这回真没退路了？",
+      "angle": "跨洲附加赛从旧规则变成7队争2个名额，国足若落入这套玩法，排名劣势就是硬伤。老球迷都懂，怕的不是抽签，怕的是每一次改革都把中国队往墙角挤。",
       "keywords": [
-        "Steven Gerrard",
-        "Arne Slot",
-        "Liverpool",
-        "manager pressure"
+        "China national team",
+        "intercontinental playoff",
+        "World Cup qualification"
       ],
       "keywords_cn": [
-        "杰拉德",
-        "斯洛特",
-        "利物浦",
-        "主帅压力"
+        "国足",
+        "跨洲附加赛",
+        "世界杯预选赛"
       ],
       "content_type": "热点球评",
-      "score": 92,
+      "score": 96,
       "controversy_level": "high",
       "target_emotion": "愤怒",
-      "resonance_angle": "名帅名宿沉浮",
-      "series_id": "无",
-      "why_pick": "名宿开火主帅，矛盾感强",
-      "_category": "转会官宣",
-      "_column_id": "chen-du-kuai-xun",
-      "_column_name": "晨读快讯",
-      "_column_icon": "📰",
-      "_writing_style": "群聊播报体",
-      "_style_detail": "每条消息3-5句，格式为【事件概述】+一句话老六辣评。短句、快节奏、有信息量但不啰嗦。像一个人肉RSS但有态度。禁止长篇大论，每条独立成块。",
-      "_word_count_range": [
-        300,
-        500
-      ],
-      "_interaction_type": "prediction_poll",
-      "_interaction_guidance": "文末把判断抛给读者：'你觉得XX这笔转会能成吗？'，自己先给判断，再说理由。",
-      "_topic_domain": "足球快讯",
-      "_topic_guidance": "3-5条最新足球短消息加一句话辣评。可以是一条比赛结果+一条转会动态+一条花边/争议新闻。像微信群里的足球老哥早上发的第一条消息。每条独立成块，短句快节奏。",
-      "_data_source_hint": "match_preferred",
-      "_batch_name": "晨读",
-      "_batch_time": "08:00",
-      "_reader_scenario": "通勤/早咖啡，需要快速了解发生了什么",
-      "_overall_tone": "轻快、信息密度高、适合碎片化阅读",
-      "_rank_id": "topic-0"
-    },
-    {
-      "title": "2030世预赛仍8席，国足这次还剩多少窗口",
-      "angle": "马德兴称2030世界杯亚足联仍为8席、世预赛与亚预赛脱钩。角度落在国足情结：名额没变，时间线变了，老球迷最懂这种又看到希望又怕失望的滋味。",
-      "keywords": [
-        "2030 World Cup",
-        "AFC",
-        "World Cup qualifiers",
-        "China national team"
-      ],
-      "keywords_cn": [
-        "2030世界杯",
-        "亚足联",
-        "世预赛",
-        "国足"
-      ],
-      "content_type": "数据对比",
-      "score": 89,
-      "controversy_level": "medium",
-      "target_emotion": "怀旧",
       "resonance_angle": "国足情结",
       "series_id": "guozu-chronicle",
-      "why_pick": "8席与脱钩直接关系国足",
+      "why_pick": "国足命运规则变动，老球迷情绪强",
       "_category": "中国足球",
-      "_column_id": "chen-du-kuai-xun",
-      "_column_name": "晨读快讯",
-      "_column_icon": "📰",
-      "_writing_style": "群聊播报体",
-      "_style_detail": "每条消息3-5句，格式为【事件概述】+一句话老六辣评。短句、快节奏、有信息量但不啰嗦。像一个人肉RSS但有态度。禁止长篇大论，每条独立成块。",
+      "_column_id": "re-dian-su-ping",
+      "_column_name": "热点速评",
+      "_column_icon": "🔥",
+      "_writing_style": "赛后快刀体",
+      "_style_detail": "直接砸观点不铺垫 → 2-3个论据支撑 → 亮明立场。像从沙发上跳起来说的第一句话，锋利不留余地。500字以内，短平快。",
       "_word_count_range": [
-        300,
-        500
+        400,
+        600
       ],
-      "_interaction_type": "prediction_poll",
-      "_interaction_guidance": "文末把判断抛给读者：'你觉得XX这笔转会能成吗？'，自己先给判断，再说理由。",
-      "_topic_domain": "足球快讯",
-      "_topic_guidance": "3-5条最新足球短消息加一句话辣评。可以是一条比赛结果+一条转会动态+一条花边/争议新闻。像微信群里的足球老哥早上发的第一条消息。每条独立成块，短句快节奏。",
+      "_interaction_type": "side_taking_vote",
+      "_interaction_guidance": "文末说：'我这话是不是太极端了？你先说说你的判断，我先来——…'",
+      "_topic_domain": "足球热点评论",
+      "_topic_guidance": "从上午的比赛/新闻中选一个最值得聊的话题，快速给出观点和点评。不是深度分析，是'看完比赛后和朋友说的第一句话'。可以是一场精彩比赛的快速复盘，也可以是一个转会传闻的犀利点评。",
       "_data_source_hint": "match_preferred",
-      "_batch_name": "晨读",
-      "_batch_time": "08:00",
-      "_reader_scenario": "通勤/早咖啡，需要快速了解发生了什么",
-      "_overall_tone": "轻快、信息密度高、适合碎片化阅读",
-      "_rank_id": "topic-2"
+      "_batch_name": "午间",
+      "_batch_time": "12:00",
+      "_reader_scenario": "午休刷手机，需要快速了解上午发生了什么",
+      "_overall_tone": "信息密度高、快节奏、适合午休碎片阅读",
+      "_rank_id": "topic-3"
     }
   ],
   "data_sources": {},
@@ -690,7 +645,7 @@
       "2026-12-15"
     ],
     "n": 70,
-    "batch_n": 2,
+    "batch_n": 0,
     "ok": false,
     "table": {
       "转会官宣": {
@@ -744,17 +699,43 @@
     "min_per_article": 3,
     "articles_below": 0
   },
+  "compliance_dropped": [
+    {
+      "index": 1,
+      "title": "国足2027热身赛安排出炉，3月30日这场藏着老球迷熟悉的味道",
+      "blocked_by": [
+        "TT-03"
+      ],
+      "risk_score": 70,
+      "verdicts": [
+        {
+          "id": "TT-03",
+          "name": "旧闻新发 / 旧闻翻炒 / 发布已过时效内容",
+          "tier": "block",
+          "credit": 70,
+          "status": "fail",
+          "detail": "正文出现 3 处未来日期，晚于成稿日 2026-12-15",
+          "hits": [
+            "2027年3月30",
+            "2027年1月10",
+            "2027年3月30"
+          ]
+        }
+      ]
+    }
+  ],
+  "zero_publish_reason": "合规审核：本批 1 篇全部被合规规则剔除，发布集合 0 篇",
   "supply_layers": {
-    "total": 2,
+    "total": 1,
     "counts": {
       "一级·确定性": 0,
       "二级·突发": 1,
-      "三级·软性": 1
+      "三级·软性": 0
     },
     "ratios": {
       "一级·确定性": 0.0,
-      "二级·突发": 50.0,
-      "三级·软性": 50.0
+      "二级·突发": 100.0,
+      "三级·软性": 0.0
     },
     "targets": {
       "一级·确定性": 30.0,
@@ -763,12 +744,12 @@
     },
     "deviations": {
       "一级·确定性": -30.0,
-      "二级·突发": 0.0,
-      "三级·软性": 30.0
+      "二级·突发": 50.0,
+      "三级·软性": -20.0
     },
     "unclassified": 0,
     "l3_breakdown": {
-      "data_driven": 1,
+      "data_driven": 0,
       "other": 0,
       "data_types": [
         "数据对比",
@@ -778,15 +759,9 @@
   },
   "degrade_events": [
     {
-      "环节": "赛程源",
-      "原因": "本批无可用赛程选题（源不可用或无匹配）",
-      "处置": "退化为纯新闻流驱动，选题池仅由事实卡装配",
-      "数量": 1
-    },
-    {
-      "环节": "配图补齐",
-      "原因": "真实图源只拿到 1 张",
-      "处置": "用 2 张原创信息图补到 3 张",
+      "环节": "反洗稿记分",
+      "原因": "与源文连续重合 13 字（>12，疑似洗稿）；事实点数少于最强源文（18 < 37）",
+      "处置": "不阻断发布，已记入 metadata 的 _anti_copy（v2 只记分）",
       "数量": 1
     },
     {
@@ -800,56 +775,89 @@
       "原因": "真实图源只拿到 0 张",
       "处置": "用 2 张原创信息图补到 3 张",
       "数量": 1
+    },
+    {
+      "环节": "合规审核",
+      "原因": "TT-03(70分)",
+      "处置": "丢弃该篇成稿，不停整批",
+      "数量": 1
+    },
+    {
+      "环节": "合规审核",
+      "原因": "本批 1 篇全部被合规规则剔除，发布集合 0 篇",
+      "处置": "按 compliance_dropped 逐条复核规则是否过严；如需补发走补发 cron",
+      "数量": 1
     }
   ],
   "type": "match_analysis",
   "quota": {
-    "batch": "morning",
-    "max_articles": 2,
+    "batch": "noon",
+    "max_articles": 1,
     "uplifted": false,
     "reason": null,
     "requested_reason": null,
-    "normal_max": 2,
-    "uplift_max": 2,
+    "normal_max": 1,
+    "uplift_max": 1,
     "weekly_limit": 0,
     "weekly_used": 0,
-    "detail": "常态 2 篇（该批次不加发）",
+    "detail": "常态 1 篇（该批次不加发）",
     "source": "策略手册 第五章 / 完善计划 12.1 / 用户指定日更 5 篇（晨2午1晚2，不加发）"
   },
   "ranker_mode": "llm",
   "batch_mix": {
     "slots": [
-      "main",
-      "data"
+      "main"
     ],
     "picked": [
       {
         "slot": "main",
         "type": "热点球评",
-        "title": "没想到斯洛特这回被杰拉德点名，场面真遮不住了"
-      },
-      {
-        "slot": "data",
-        "type": "数据对比",
-        "title": "2030世预赛仍8席，国足这次还剩多少窗口"
+        "title": "7争2附加赛摆上台，国足这回真没退路了？"
       }
     ],
     "degraded": [],
     "skipped": [
       {
         "type": "转会资讯",
-        "title": "1亿镑维尼修斯传闻再起，阿森纳真要硬买吗"
+        "title": "1.2亿欧标价摆着，加拉塔萨雷冬窗真敢放奥斯梅恩？"
+      },
+      {
+        "type": "数据对比",
+        "title": "100万欧身价冒头，王钰栋这批年轻人真赶上好时候？"
+      },
+      {
+        "type": "转会资讯",
+        "title": "2选1选帅摆上台，亚泰这次别再折腾老球迷了"
+      },
+      {
+        "type": "热点球评",
+        "title": "68分钟首发登场，魏祥鑫在欧塞尔等来了机会"
+      },
+      {
+        "type": "热点球评",
+        "title": "第77分钟替补登场，徐彬在狼队U21终于露脸"
+      },
+      {
+        "type": "数据对比",
+        "title": "3球1助攻入选最佳35人，万项这步走得太早吗？"
+      },
+      {
+        "type": "热点球评",
+        "title": "2个比赛日各1场，足协这次先把台子搭起来"
       }
     ],
-    "day_counts": {},
-    "selected": 2,
-    "requested": 2
+    "day_counts": {
+      "热点球评": 1,
+      "数据对比": 1
+    },
+    "selected": 1,
+    "requested": 1
   },
   "batches_generated": [
-    "morning"
+    "noon"
   ],
-  "last_batch": "morning",
-  "last_updated": "2026-12-15 10:14:12",
+  "last_batch": "noon",
+  "last_updated": "2026-12-15 14:11:29",
   "batches_completed": [
     "morning"
   ]
