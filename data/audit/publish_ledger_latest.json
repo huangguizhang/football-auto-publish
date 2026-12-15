@@ -1,24 +1,24 @@
 {
   "version": 2,
   "date": "2026-12-15",
-  "generated_at": "2026-12-15 06:30:27",
-  "batch_filter": "noon",
+  "generated_at": "2026-12-15 12:13:20",
+  "batch_filter": "evening",
   "counts": {
-    "total": 1,
-    "published": 1,
+    "total": 2,
+    "published": 2,
     "failed": 0,
     "skipped_prediction": 0,
     "skipped_already_published": 0,
     "published_without_id": 0,
     "published_without_cover": 0,
-    "drafts": 1,
+    "drafts": 2,
     "dropped_compliance": 0,
     "lost_upstream": null,
     "published_with_title_gate_issue": 0
   },
   "identity": {
-    "n_records": 1,
-    "known_status": 1,
+    "n_records": 2,
+    "known_status": 2,
     "unaccounted_status": 0,
     "records_identity_ok": true,
     "cover_ok": null,
@@ -32,22 +32,31 @@
     "reason": "",
     "scope": "day_cumulative",
     "path": "/home/runner/work/_temp/output/2026-12-15/metadata.json",
-    "drafts": 1,
+    "drafts": 2,
     "dropped_compliance": 0,
-    "draft_total": 1,
+    "draft_total": 2,
     "title_gate_blocked_published": 0
   },
   "platform_id_binding": {
-    "bound": 1,
+    "bound": 2,
     "unmatched": [],
     "missing_meta": false
   },
   "records": [
     {
-      "title": "国足2027热身赛安排落地，5场背后全是老球迷的牵挂",
+      "title": "C罗40岁 fifth座世界杯前的孤独转身",
       "slug": "",
-      "batch_name": "午间",
-      "platform_id": "7719414171015692843",
+      "batch_name": "晚间",
+      "platform_id": "7719502217845146154",
+      "reason": "",
+      "images": 3,
+      "status": "published"
+    },
+    {
+      "title": "C罗第5次世界杯之旅，暮年 still 在奔跑，球迷却先老了",
+      "slug": "",
+      "batch_name": "晚间",
+      "platform_id": "7719502530178400787",
       "reason": "",
       "images": 3,
       "status": "published"
