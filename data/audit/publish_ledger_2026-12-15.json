@@ -1,7 +1,7 @@
 {
   "version": 2,
   "date": "2026-12-15",
-  "generated_at": "2026-12-15 12:13:20",
+  "generated_at": "2026-12-15 12:16:34",
   "batch_filter": "evening+morning+noon",
   "batches": [
     "evening",
@@ -39,20 +39,20 @@
   },
   "records": [
     {
-      "title": "C罗40岁 fifth座世界杯前的孤独转身",
+      "title": "宋凯发声：投资窗口 vs 只剩口号，中国足球别再空转",
       "slug": "",
       "batch_name": "晚间",
-      "platform_id": "7719502217845146154",
+      "platform_id": "7719503062507635263",
       "reason": "",
       "images": 3,
       "status": "published",
       "batch": "evening"
     },
     {
-      "title": "C罗第5次世界杯之旅，暮年 still 在奔跑，球迷却先老了",
+      "title": "苏超热度降了话题量400对1000，上座率却涨到3.1",
       "slug": "",
       "batch_name": "晚间",
-      "platform_id": "7719502530178400787",
+      "platform_id": "7719503340681380395",
       "reason": "",
       "images": 3,
       "status": "published",
