@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15 12:16:34",
-  "batch_filter": "evening",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16 01:41:34",
+  "batch_filter": "morning",
   "counts": {
     "total": 2,
     "published": 2,
@@ -31,7 +31,7 @@
     "available": true,
     "reason": "",
     "scope": "day_cumulative",
-    "path": "/home/runner/work/_temp/output/2026-12-15/metadata.json",
+    "path": "/home/runner/work/_temp/output/2026-12-16/metadata.json",
     "drafts": 2,
     "dropped_compliance": 0,
     "draft_total": 2,
@@ -44,19 +44,19 @@
   },
   "records": [
     {
-      "title": "宋凯发声：投资窗口 vs 只剩口号，中国足球别再空转",
+      "title": "没想到谢尔基51分钟独造4球，曼城5-0布拉德福德",
       "slug": "",
-      "batch_name": "晚间",
-      "platform_id": "7719503062507635263",
+      "batch_name": "晨读",
+      "platform_id": "7719710521007604265",
       "reason": "",
       "images": 3,
       "status": "published"
     },
     {
-      "title": "苏超热度降了话题量400对1000，上座率却涨到3.1",
+      "title": "曼城5-0布拉德福德，谢尔基3助攻第7分钟改写走势",
       "slug": "",
-      "batch_name": "晚间",
-      "platform_id": "7719503340681380395",
+      "batch_name": "晨读",
+      "platform_id": "7719710811291238953",
       "reason": "",
       "images": 3,
       "status": "published"
