@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-16",
-  "generated_at": "2026-12-16 09:38:34",
-  "board_total": 131,
+  "generated_at": "2026-12-16 13:09:16",
+  "board_total": 132,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.32
+        "elapsed_s": 1.54
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 52,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.07
+        "elapsed_s": 1.06
       },
       "dongqiudi": {
         "status": "empty",
         "count": 0,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.57
+        "elapsed_s": 0.51
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.61
+        "elapsed_s": 1.58
       },
       "sina_sports": {
         "status": "disabled",
@@ -71,8 +71,8 @@
   "football_hits": [
     {
       "word": "cs老将揽责不退役",
-      "rank": 12,
-      "heat": 270541,
+      "rank": 13,
+      "heat": 264276,
       "source": "tieba",
       "kind": "ugc",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374686&amp;topic_name=cs%E8%80%81%E5%B0%86%E6%8F%BD%E8%B4%A3%E4%B8%8D%E9%80%80%E5%BD%B9",
