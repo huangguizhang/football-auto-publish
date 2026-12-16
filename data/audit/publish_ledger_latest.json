@@ -1,24 +1,24 @@
 {
   "version": 2,
   "date": "2026-12-16",
-  "generated_at": "2026-12-16 01:41:34",
-  "batch_filter": "morning",
+  "generated_at": "2026-12-16 05:10:52",
+  "batch_filter": "noon",
   "counts": {
-    "total": 2,
-    "published": 2,
+    "total": 1,
+    "published": 1,
     "failed": 0,
     "skipped_prediction": 0,
     "skipped_already_published": 0,
     "published_without_id": 0,
     "published_without_cover": 0,
-    "drafts": 2,
+    "drafts": 1,
     "dropped_compliance": 0,
     "lost_upstream": null,
     "published_with_title_gate_issue": 0
   },
   "identity": {
-    "n_records": 2,
-    "known_status": 2,
+    "n_records": 1,
+    "known_status": 1,
     "unaccounted_status": 0,
     "records_identity_ok": true,
     "cover_ok": null,
@@ -32,31 +32,22 @@
     "reason": "",
     "scope": "day_cumulative",
     "path": "/home/runner/work/_temp/output/2026-12-16/metadata.json",
-    "drafts": 2,
+    "drafts": 1,
     "dropped_compliance": 0,
-    "draft_total": 2,
+    "draft_total": 1,
     "title_gate_blocked_published": 0
   },
   "platform_id_binding": {
-    "bound": 2,
+    "bound": 1,
     "unmatched": [],
     "missing_meta": false
   },
   "records": [
     {
-      "title": "没想到谢尔基51分钟独造4球，曼城5-0布拉德福德",
+      "title": "申花9月13日名单里没盖伊，米内罗红牌后谁顶上",
       "slug": "",
-      "batch_name": "晨读",
-      "platform_id": "7719710521007604265",
-      "reason": "",
-      "images": 3,
-      "status": "published"
-    },
-    {
-      "title": "曼城5-0布拉德福德，谢尔基3助攻第7分钟改写走势",
-      "slug": "",
-      "batch_name": "晨读",
-      "platform_id": "7719710811291238953",
+      "batch_name": "午间",
+      "platform_id": "7719764681191162387",
       "reason": "",
       "images": 3,
       "status": "published"
