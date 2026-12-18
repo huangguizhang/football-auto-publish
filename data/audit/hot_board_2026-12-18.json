@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18 13:40:11",
+  "board_total": 127,
+  "diag": {
+    "providers": {
+      "baidu": {
+        "status": "ok",
+        "count": 50,
+        "kind": "board",
+        "tier": "P0",
+        "elapsed_s": 1.73
+      },
+      "weibo": {
+        "status": "ok",
+        "count": 52,
+        "kind": "board",
+        "tier": "P0",
+        "elapsed_s": 1.21
+      },
+      "dongqiudi": {
+        "status": "ok",
+        "count": 30,
+        "kind": "media",
+        "tier": "P0",
+        "elapsed_s": 2.49
+      },
+      "tieba": {
+        "status": "ok",
+        "count": 25,
+        "kind": "ugc",
+        "tier": "P0",
+        "elapsed_s": 1.46
+      },
+      "sina_sports": {
+        "status": "disabled",
+        "count": 0,
+        "note": "首页可解析；RSS pubDate 全为 2018-09（死档），接入前必须先修时效"
+      },
+      "tencent_sports": {
+        "status": "disabled",
+        "count": 0,
+        "note": "纯 JS 壳，需 API"
+      },
+      "hupu": {
+        "status": "disabled",
+        "count": 0,
+        "note": "全 JS 渲染，朴素抓取 0 条"
+      },
+      "goal_cn": {
+        "status": "disabled",
+        "count": 0,
+        "note": "年龄门 + 博彩广告同页，需合规评审"
+      },
+      "qiutianxia": {
+        "status": "disabled",
+        "count": 0,
+        "note": "Cloudflare 挑战页"
+      },
+      "k7": {
+        "status": "disabled",
+        "count": 0,
+        "note": "查不到正规新闻站，命中结果均为博彩平台 SEO（用户未提供域名前不接）"
+      }
+    },
+    "errors": [],
+    "stale_dropped": 3,
+    "unknown_time": 8,
+    "stale_samples": [
+      {
+        "title": "足坛十佳球-国米化身巴萨上演精美团队配合",
+        "age_h": 92.2
+      },
+      {
+        "title": "输给水晶宫深陷降级区，曼联到底是怎么走到这一步的（上）",
+        "age_h": 94.0
+      },
+      {
+        "title": "热苏斯快问快答：最难对付的中卫、最好的队友",
+        "age_h": 99.0
+      }
+    ]
+  },
+  "football_hits": [],
+  "candidates": [
+    {
+      "word": "申花回应转会禁令：正积极解决，不会影响后续转会中超27 评",
+      "rank": 8,
+      "heat": 0,
+      "source": "dongqiudi",
+      "entities": [
+        "上海申花"
+      ],
+      "support": [
+        {
+          "title": "申花回应转会禁令：正积极解决，不会影响后续转会中超27 评",
+          "url": "https://www.dongqiudi.com/articles/6764702.html",
+          "source": "dongqiudi"
+        }
+      ],
+      "event_key": "上海申花#transfer",
+      "providers": [
+        "dongqiudi"
+      ],
+      "channel": "media"
+    }
+  ],
+  "note": "热搜词只作选题线索；候选必须带支撑报道才会被产出。football_hits 是榜单的足球切片，用于事后核对「今天到底热了什么」。"
+}
