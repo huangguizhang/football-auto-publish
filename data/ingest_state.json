@@ -665,24 +665,15 @@
       "file": "粉丝趋势_2026-11-17-2026-12-16.xlsx",
       "at": "2026-12-17 15:39",
       "status": "ok"
+    },
+    "df714acb9afa90b35db2815a1d70198a29801e11e9004d8f3c99fa3faed23fb3": {
+      "kind": "growth",
+      "file": "粉丝趋势_2026-11-18-2026-12-17.xlsx",
+      "at": "2026-12-18 15:42",
+      "status": "ok"
     }
   },
   "history": [
-    {
-      "at": "2026-10-20 20:06",
-      "files": [
-        {
-          "file": "图文_20261014-20261020_1-20_2026-10-19.xlsx",
-          "kind": "perf",
-          "status": "ok"
-        },
-        {
-          "file": "粉丝趋势_2026-09-20-2026-10-19.xlsx",
-          "kind": "growth",
-          "status": "ok"
-        }
-      ]
-    },
     {
       "at": "2026-10-21 20:20",
       "files": [
@@ -1473,8 +1464,18 @@
           "status": "ok"
         }
       ]
+    },
+    {
+      "at": "2026-12-18 15:42",
+      "files": [
+        {
+          "file": "粉丝趋势_2026-11-18-2026-12-17.xlsx",
+          "kind": "growth",
+          "status": "ok"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-17 15:39",
+  "updated_at": "2026-12-18 15:42",
   "_note": "导出投递箱幂等台账（建议7）：key = 文件 sha256，value = {kind, file, at, status}；history 保留最近 60 次投递。由 scripts/ingest_exports.py 维护。"
 }
