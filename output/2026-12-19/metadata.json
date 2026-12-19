@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T05:13:07.854977",
-  "total_articles": 1,
+  "generated_at": "2026-12-19T11:13:01.168704",
+  "total_articles": 3,
   "articles": [
     {
       "index": 1,
@@ -273,13 +273,558 @@
         "images": 3,
         "degraded": []
       }
+    },
+    {
+      "index": 1,
+      "title": "C罗5座欧冠与国家队射手王榜的落差",
+      "path": "/home/runner/work/_temp/output/2026-12-19/article-1-C罗5座欧冠与国-6294c5.md",
+      "slug": "C罗5座欧冠与国-6294c5",
+      "tags": [
+        "football",
+        "CristianoRonaldo",
+        "Messi",
+        "Klose",
+        "ChampionsLeague",
+        "WorldCup",
+        "goalscorers",
+        "footballhistory",
+        "veteranfans"
+      ],
+      "keywords": [
+        "football",
+        "CristianoRonaldo",
+        "Messi",
+        "Klose",
+        "ChampionsLeague",
+        "WorldCup",
+        "goalscorers",
+        "footballhistory",
+        "veteranfans"
+      ],
+      "images": [
+        "/home/runner/work/_temp/output/2026-12-19/images/article-1-img-001.jpg",
+        "/home/runner/work/_temp/output/2026-12-19/images/article-1-img-002.jpg",
+        "/home/runner/work/_temp/output/2026-12-19/images/article-1-img-003.jpg"
+      ],
+      "image_anchors": [],
+      "image_cards": [],
+      "image_shortfall": null,
+      "image_provenance": [
+        {
+          "file": "article-1-img-001.jpg",
+          "kind": "news_body",
+          "url": "https://vodapphs.duoduocdn.com/dc42d44avodtranscq1251542705/d8a5c97c5001834832475072291/coverBySnapshot/coverBySnapshot_10_0.jpg",
+          "origin": {
+            "article_url": "https://news.zhibo8.com/zuqiu/2026-12-18/6b252bf9ac6d9native.htm",
+            "query": "C罗",
+            "alt": "11个梅西vs11个C罗谁赢？罗杰斯：C罗 拉亚：梅西 哈兰德：打平"
+          },
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "file": "article-1-img-002.jpg",
+          "kind": "news_body",
+          "url": "https://tu.duoduocdn.com/uploads/day_261219/202612191704003868.jpg",
+          "origin": {
+            "article_url": "https://news.zhibo8.com/zuqiu/2026-12-19/6b26476f76562native.htm",
+            "query": "C罗",
+            "alt": "克瓦拉茨赫利亚：7号让我想到我的偶像C罗，我就是为了他才选7号"
+          },
+          "width": 1000,
+          "height": 1670
+        },
+        {
+          "file": "article-1-img-003.jpg",
+          "kind": "news_body",
+          "url": "https://vodapphs.duoduocdn.com/dc42d44avodtranscq1251542705/a2fcc47b5001834831970403338/coverBySnapshot/coverBySnapshot_10_0.jpg",
+          "origin": {
+            "article_url": "https://news.zhibo8.com/zuqiu/2026-12-15/6b209cb794a2anative.htm",
+            "query": "C罗",
+            "alt": "🐐两大GOAT？内马尔给山羊取名：角最大的两只应该是C罗和梅西"
+          },
+          "width": 1180,
+          "height": 2062
+        }
+      ],
+      "_gate": null,
+      "_title_score": 64,
+      "_anti_copy": null,
+      "_fidelity": null,
+      "_interaction": null,
+      "_consistency": null,
+      "_compliance": {
+        "drop": false,
+        "blocked_by": [],
+        "risk_score": 0,
+        "judged": 8,
+        "total": 14,
+        "verdicts": [
+          {
+            "id": "TT-01",
+            "name": "违反法律法规和相关政策",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无博彩话术、合规未熔断",
+            "hits": []
+          },
+          {
+            "id": "TT-02",
+            "name": "发布谣言或不实内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "metadata 无 _gate.fact（这篇没经过 v2 闸门或被清空）",
+            "hits": []
+          },
+          {
+            "id": "TT-03",
+            "name": "旧闻新发 / 旧闻翻炒 / 发布已过时效内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "无 publish_by / source_age_hours 证据；素材侧由 hot_sources 36h 闸门覆盖",
+            "hits": []
+          },
+          {
+            "id": "TT-04",
+            "name": "标题党（严重 70 / 一般 20 / 轻微 10）",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无耸动词、无传闻断言（未覆盖：「标题与内容原意有偏差」这一子类没有判据（需要标题↔正文语义比对）。 当前只覆盖…）",
+            "hits": []
+          },
+          {
+            "id": "TT-05",
+            "name": "内容中关键信息与事实不符",
+            "tier": "block",
+            "credit": 20,
+            "status": "not_judged",
+            "detail": "metadata 无 _gate.fact（这篇没经过 v2 闸门或被清空）",
+            "hits": []
+          },
+          {
+            "id": "TT-06",
+            "name": "抄袭侵权（洗稿 / 搬运 / 整合汇编）",
+            "tier": "rewrite",
+            "credit": 20,
+            "status": "not_judged",
+            "detail": "无相似度/信息增量记录（未走改写路径或未记分）",
+            "hits": []
+          },
+          {
+            "id": "TT-07",
+            "name": "诱导交互",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-08",
+            "name": "违规涨粉 / 引导互粉",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-09",
+            "name": "图文不符 / 相关性差",
+            "tier": "block",
+            "credit": 10,
+            "status": "n/a",
+            "detail": "本篇无数据图锚点（只有信息图/新闻图），本条不适用",
+            "hits": []
+          },
+          {
+            "id": "TT-10",
+            "name": "格式低质",
+            "tier": "rewrite",
+            "credit": 10,
+            "status": "pass",
+            "detail": "28 段，无乱码与重复段",
+            "hits": []
+          },
+          {
+            "id": "TT-11",
+            "name": "失实表述（含 AI 生成未标识）",
+            "tier": "block",
+            "credit": 10,
+            "status": "pass",
+            "detail": "正文含 AI 标识",
+            "hits": []
+          },
+          {
+            "id": "TT-12",
+            "name": "违规声明头条首发",
+            "tier": "pass",
+            "credit": 5,
+            "status": "pass",
+            "detail": "单平台（仅头条号）：72 小时内仅在头条发布客观成立",
+            "hits": []
+          },
+          {
+            "id": "TT-13",
+            "name": "无资质发布专业领域内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无时政类表述",
+            "hits": []
+          },
+          {
+            "id": "TT-14",
+            "name": "低质 AIGC（账号级处置）",
+            "tier": "warn",
+            "credit": 0,
+            "status": "not_judged",
+            "detail": "批量级判据（需 ≥5 篇可比样本），出口单篇不判；由发布前 verify_compliance 与每日层负责",
+            "hits": []
+          }
+        ]
+      },
+      "sources_used": [],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "榜单",
+      "topic_category": "未分类",
+      "column_id": "fan-life",
+      "column_name": "战术榜单",
+      "batch_name": "晚间",
+      "is_prediction": false,
+      "prediction_basis": 0,
+      "prediction_basis_items": [],
+      "is_recap": false,
+      "supply_layer": "三级·软性",
+      "title_elements": {
+        "numbers": [],
+        "contrasts": [
+          "差距"
+        ],
+        "proper_nouns": [
+          "C罗",
+          "欧冠"
+        ],
+        "has_number": false,
+        "has_contrast": true,
+        "has_proper": true,
+        "count": 2
+      },
+      "title_gate": {
+        "question_ending": false,
+        "fallback": "",
+        "anchor_kinds": [],
+        "anchor_repick": false,
+        "score": 64,
+        "pass": true,
+        "reasons": [
+          "标题偏短(17字<18)",
+          "无过程锚点(建议写第几分钟/连进几球/谁被换下)"
+        ],
+        "quota": {
+          "limit": 2,
+          "used": 1,
+          "exhausted": false
+        }
+      },
+      "content_stats": {
+        "chars": 2000,
+        "han_len": 1508,
+        "paragraphs": 15,
+        "headings": 4,
+        "bullets": 0,
+        "quotes": 11,
+        "tags": [],
+        "cta": false,
+        "images": 3,
+        "degraded": []
+      }
+    },
+    {
+      "index": 2,
+      "title": "C罗5座欧冠与梅西4座欧冠，淘汰赛落差很直白",
+      "path": "/home/runner/work/_temp/output/2026-12-19/article-2-C罗5座欧冠与梅-683574.md",
+      "slug": "C罗5座欧冠与梅-683574",
+      "tags": [
+        "C罗",
+        "Messi",
+        "Champions League",
+        "football data",
+        "knockout stage"
+      ],
+      "keywords": [
+        "C罗",
+        "Messi",
+        "Champions League",
+        "football data",
+        "knockout stage"
+      ],
+      "images": [
+        "/home/runner/work/_temp/output/2026-12-19/images/article-2-img-001.jpg",
+        "/home/runner/work/_temp/output/2026-12-19/images/article-2-img-002.jpg",
+        "/home/runner/work/_temp/output/2026-12-19/images/article-2-img-003.jpg"
+      ],
+      "image_anchors": [],
+      "image_cards": [
+        {
+          "file": "article-2-img-001.jpg",
+          "variant": "title",
+          "theme": "navy"
+        },
+        {
+          "file": "article-2-img-002.jpg",
+          "variant": "points",
+          "theme": "navy"
+        },
+        {
+          "file": "article-2-img-003.jpg",
+          "variant": "numbers",
+          "theme": "navy"
+        }
+      ],
+      "image_shortfall": null,
+      "image_provenance": [
+        {
+          "file": "article-2-img-001.jpg",
+          "kind": "card:title",
+          "url": "",
+          "origin": {},
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "file": "article-2-img-002.jpg",
+          "kind": "card:points",
+          "url": "",
+          "origin": {},
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "file": "article-2-img-003.jpg",
+          "kind": "card:numbers",
+          "url": "",
+          "origin": {},
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "_gate": null,
+      "_title_score": 77,
+      "_anti_copy": null,
+      "_fidelity": null,
+      "_interaction": null,
+      "_consistency": null,
+      "_compliance": {
+        "drop": false,
+        "blocked_by": [],
+        "risk_score": 0,
+        "judged": 8,
+        "total": 14,
+        "verdicts": [
+          {
+            "id": "TT-01",
+            "name": "违反法律法规和相关政策",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无博彩话术、合规未熔断",
+            "hits": []
+          },
+          {
+            "id": "TT-02",
+            "name": "发布谣言或不实内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "metadata 无 _gate.fact（这篇没经过 v2 闸门或被清空）",
+            "hits": []
+          },
+          {
+            "id": "TT-03",
+            "name": "旧闻新发 / 旧闻翻炒 / 发布已过时效内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "无 publish_by / source_age_hours 证据；素材侧由 hot_sources 36h 闸门覆盖",
+            "hits": []
+          },
+          {
+            "id": "TT-04",
+            "name": "标题党（严重 70 / 一般 20 / 轻微 10）",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无耸动词、无传闻断言（未覆盖：「标题与内容原意有偏差」这一子类没有判据（需要标题↔正文语义比对）。 当前只覆盖…）",
+            "hits": []
+          },
+          {
+            "id": "TT-05",
+            "name": "内容中关键信息与事实不符",
+            "tier": "block",
+            "credit": 20,
+            "status": "not_judged",
+            "detail": "metadata 无 _gate.fact（这篇没经过 v2 闸门或被清空）",
+            "hits": []
+          },
+          {
+            "id": "TT-06",
+            "name": "抄袭侵权（洗稿 / 搬运 / 整合汇编）",
+            "tier": "rewrite",
+            "credit": 20,
+            "status": "not_judged",
+            "detail": "无相似度/信息增量记录（未走改写路径或未记分）",
+            "hits": []
+          },
+          {
+            "id": "TT-07",
+            "name": "诱导交互",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-08",
+            "name": "违规涨粉 / 引导互粉",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-09",
+            "name": "图文不符 / 相关性差",
+            "tier": "block",
+            "credit": 10,
+            "status": "n/a",
+            "detail": "本篇无数据图锚点（只有信息图/新闻图），本条不适用",
+            "hits": []
+          },
+          {
+            "id": "TT-10",
+            "name": "格式低质",
+            "tier": "rewrite",
+            "credit": 10,
+            "status": "pass",
+            "detail": "21 段，无乱码与重复段",
+            "hits": []
+          },
+          {
+            "id": "TT-11",
+            "name": "失实表述（含 AI 生成未标识）",
+            "tier": "block",
+            "credit": 10,
+            "status": "pass",
+            "detail": "正文含 AI 标识",
+            "hits": []
+          },
+          {
+            "id": "TT-12",
+            "name": "违规声明头条首发",
+            "tier": "pass",
+            "credit": 5,
+            "status": "pass",
+            "detail": "单平台（仅头条号）：72 小时内仅在头条发布客观成立",
+            "hits": []
+          },
+          {
+            "id": "TT-13",
+            "name": "无资质发布专业领域内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无时政类表述",
+            "hits": []
+          },
+          {
+            "id": "TT-14",
+            "name": "低质 AIGC（账号级处置）",
+            "tier": "warn",
+            "credit": 0,
+            "status": "not_judged",
+            "detail": "批量级判据（需 ≥5 篇可比样本），出口单篇不判；由发布前 verify_compliance 与每日层负责",
+            "hits": []
+          }
+        ]
+      },
+      "sources_used": [],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "数据对比",
+      "topic_category": "未分类",
+      "column_id": "fan-life",
+      "column_name": "战术榜单",
+      "batch_name": "晚间",
+      "is_prediction": false,
+      "prediction_basis": 0,
+      "prediction_basis_items": [],
+      "is_recap": false,
+      "supply_layer": "三级·软性",
+      "title_elements": {
+        "numbers": [],
+        "contrasts": [
+          "差距"
+        ],
+        "proper_nouns": [
+          "C罗",
+          "梅西",
+          "欧冠"
+        ],
+        "has_number": false,
+        "has_contrast": true,
+        "has_proper": true,
+        "count": 2
+      },
+      "title_gate": {
+        "question_ending": false,
+        "fallback": "",
+        "anchor_kinds": [],
+        "anchor_repick": false,
+        "score": 77,
+        "pass": true,
+        "reasons": [
+          "无过程锚点(建议写第几分钟/连进几球/谁被换下)",
+          "缺冲突/反差动作"
+        ],
+        "quota": {
+          "limit": 2,
+          "used": 1,
+          "exhausted": false
+        }
+      },
+      "content_stats": {
+        "chars": 1443,
+        "han_len": 1079,
+        "paragraphs": 10,
+        "headings": 3,
+        "bullets": 0,
+        "quotes": 11,
+        "tags": [],
+        "cta": false,
+        "images": 3,
+        "degraded": []
+      }
     }
   ],
   "topics": [
     {
-      "title": "贝克汉姆第7次重聚曼联，圆月弯刀仍在，少年已老",
-      "content_type": "人物故事",
-      "_column_name": "人物故事",
+      "title": "C罗5座欧冠与国家队射手王榜的落差",
+      "content_type": "榜单",
+      "_column_name": "战术榜单",
+      "_from_reservoir": true
+    },
+    {
+      "title": "C罗5座欧冠与梅西4座欧冠，淘汰赛落差很直白",
+      "content_type": "数据对比",
+      "_column_name": "战术榜单",
       "_from_reservoir": true
     }
   ],
@@ -289,37 +834,37 @@
       "2026-12-06",
       "2026-12-19"
     ],
-    "n": 59,
-    "batch_n": 1,
+    "n": 61,
+    "batch_n": 2,
     "ok": false,
     "table": {
       "转会官宣": {
         "count": 3,
-        "pct": 5.1,
+        "pct": 4.9,
         "target": 30.0,
         "over": false
       },
       "中国足球": {
         "count": 9,
-        "pct": 15.3,
+        "pct": 14.8,
         "target": 25.0,
         "over": false
       },
       "冲突舆情": {
         "count": 1,
-        "pct": 1.7,
+        "pct": 1.6,
         "target": 20.0,
         "over": false
       },
       "未分类": {
-        "count": 30,
-        "pct": 50.8,
+        "count": 32,
+        "pct": 52.5,
         "target": 15.0,
         "over": true
       },
       "战报比分": {
         "count": 16,
-        "pct": 27.1,
+        "pct": 26.2,
         "target": 10.0,
         "over": true
       }
@@ -328,15 +873,15 @@
   "mix_overshoot": [
     {
       "type": "未分类",
-      "actual": 50.8,
+      "actual": 52.5,
       "target": 15.0,
-      "delta": 35.8
+      "delta": 37.5
     },
     {
       "type": "战报比分",
-      "actual": 27.1,
+      "actual": 26.2,
       "target": 10.0,
-      "delta": 17.1
+      "delta": 16.2
     }
   ],
   "image_floor": {
@@ -345,11 +890,11 @@
     "articles_below": 0
   },
   "supply_layers": {
-    "total": 1,
+    "total": 2,
     "counts": {
       "一级·确定性": 0,
       "二级·突发": 0,
-      "三级·软性": 1
+      "三级·软性": 2
     },
     "ratios": {
       "一级·确定性": 0.0,
@@ -368,8 +913,8 @@
     },
     "unclassified": 0,
     "l3_breakdown": {
-      "data_driven": 0,
-      "other": 1,
+      "data_driven": 2,
+      "other": 0,
       "data_types": [
         "数据对比",
         "排行榜"
@@ -378,45 +923,61 @@
   },
   "degrade_events": [
     {
+      "环节": "赛程源",
+      "原因": "本批无可用赛程选题（源不可用或无匹配）",
+      "处置": "退化为纯新闻流驱动，选题池仅由事实卡装配",
+      "数量": 1
+    },
+    {
+      "环节": "封面兜底",
+      "原因": "图源全断，改用标题数据卡",
+      "处置": "已配图发布；数据卡只兜底观感，不替代真实图",
+      "数量": 1
+    },
+    {
       "环节": "配图补齐",
-      "原因": "真实图源只拿到 1 张",
+      "原因": "真实图源只拿到 0 张",
       "处置": "用 2 张原创信息图补到 3 张",
       "数量": 1
     }
   ],
   "type": "match_analysis",
   "quota": {
-    "batch": "noon",
-    "max_articles": 1,
+    "batch": "evening",
+    "max_articles": 2,
     "uplifted": false,
     "reason": null,
     "requested_reason": null,
-    "normal_max": 1,
-    "uplift_max": 1,
+    "normal_max": 2,
+    "uplift_max": 2,
     "weekly_limit": 0,
     "weekly_used": 0,
-    "detail": "常态 1 篇（该批次不加发）",
+    "detail": "常态 2 篇（该批次不加发）",
     "source": "策略手册 第五章 / 完善计划 12.1 / 用户指定日更 5 篇（晨2午1晚2，不加发）"
   },
   "ranker_mode": "rule",
   "batch_mix": {
     "slots": [
-      "main"
+      "main",
+      "data"
     ],
     "picked": [],
     "degraded": [
-      "main 槽无可用候选（不凑数，本批少写 1 篇）"
+      "main 槽无可用候选（不凑数，本批少写 1 篇）",
+      "data 槽无可用候选（不凑数，本批少写 1 篇）"
     ],
     "skipped": [],
-    "day_counts": {},
+    "day_counts": {
+      "人物故事": 1
+    },
     "selected": 0,
-    "requested": 1
+    "requested": 2
   },
   "batches_generated": [
-    "noon"
+    "evening"
   ],
-  "last_batch": "noon",
-  "last_updated": "2026-12-19 13:14:30",
+  "last_batch": "evening",
+  "last_updated": "2026-12-19 19:13:01",
   "batches_completed": [
     "noon"
   ]
