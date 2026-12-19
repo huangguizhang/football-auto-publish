@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "self_check": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "articles": 0,
     "reads": null,
     "impressions": null,
@@ -9,11 +9,12 @@
     "click_rate": null
   },
   "ai_taste": {
-    "n": 0,
-    "template_ratio": null,
-    "anchor_ratio": null,
-    "dup_ratio": null,
-    "notes": "无标题样本"
+    "n": 3,
+    "template_ratio": 0.0,
+    "anchor_ratio": 0.667,
+    "dup_similarity": 0.154,
+    "template_words_hit": [],
+    "notes": ""
   },
   "benchmark": {
     "my_median_reads": null,
