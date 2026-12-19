@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-19",
-  "generated_at": "2026-12-19 19:12:44",
+  "generated_at": "2026-12-19 19:27:19",
   "board_total": 131,
   "diag": {
     "providers": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.59
+        "elapsed_s": 1.54
       },
       "weibo": {
         "status": "ok",
-        "count": 52,
+        "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.13
+        "elapsed_s": 1.02
       },
       "dongqiudi": {
         "status": "empty",
         "count": 0,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.39
+        "elapsed_s": 5.16
       },
       "tieba": {
         "status": "ok",
-        "count": 29,
+        "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.72
+        "elapsed_s": 2.87
       },
       "sina_sports": {
         "status": "disabled",
@@ -71,8 +71,8 @@
   "football_hits": [
     {
       "word": "Xiaohu续约WBG",
-      "rank": 9,
-      "heat": 1012851,
+      "rank": 10,
+      "heat": 490287,
       "source": "tieba",
       "kind": "ugc",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375109&amp;topic_name=Xiaohu%E7%BB%AD%E7%BA%A6WBG",
