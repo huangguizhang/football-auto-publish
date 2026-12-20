@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "self_check": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "articles": 0,
     "reads": null,
     "impressions": null,
@@ -11,8 +11,8 @@
   "ai_taste": {
     "n": 3,
     "template_ratio": 0.0,
-    "anchor_ratio": 0.667,
-    "dup_similarity": 0.154,
+    "anchor_ratio": 0.333,
+    "dup_similarity": 0.169,
     "template_words_hit": [],
     "notes": ""
   },
@@ -24,6 +24,7 @@
     "note": ""
   },
   "recommendations": [
-    "昨日 0 篇发布——先查发布链路是否中断（batch.yml / 头条登录态）。"
+    "昨日 0 篇发布——先查发布链路是否中断（batch.yml / 头条登录态）。",
+    "标题含具体锚点比例仅 33%——每条标题至少装一个「读者不知道结局」的具体信息。"
   ]
 }
