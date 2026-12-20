@@ -1,14 +1,15 @@
 {
   "version": 2,
   "date": "2026-12-20",
-  "generated_at": "2026-12-20 01:47:49",
-  "batch_filter": "morning",
+  "generated_at": "2026-12-20 05:15:36",
+  "batch_filter": "morning+noon",
   "batches": [
-    "morning"
+    "morning",
+    "noon"
   ],
   "counts": {
-    "total": 1,
-    "published": 1,
+    "total": 2,
+    "published": 2,
     "failed": 0,
     "skipped_prediction": 0,
     "skipped_already_published": 0,
@@ -16,16 +17,16 @@
     "published_without_cover": 0,
     "drafts": 1,
     "dropped_compliance": 0,
-    "lost_upstream": 0,
+    "lost_upstream": -1,
     "published_with_title_gate_issue": 0
   },
   "identity": {
-    "n_records": 1,
-    "known_status": 1,
+    "n_records": 2,
+    "known_status": 2,
     "unaccounted_status": 0,
     "records_identity_ok": true,
-    "cover_ok": true,
-    "lost_upstream": 0,
+    "cover_ok": false,
+    "lost_upstream": -1,
     "scope": "day_cumulative",
     "available": true,
     "reason": ""
@@ -45,6 +46,16 @@
       "images": 3,
       "status": "published",
       "batch": "morning"
+    },
+    {
+      "title": "94年踢飞那个点球31年后，巴乔活成了最不像巨星的人",
+      "slug": "",
+      "batch_name": "午间",
+      "platform_id": "7721250305068810761",
+      "reason": "",
+      "images": 3,
+      "status": "published",
+      "batch": "noon"
     }
   ],
   "no_publishable": null,
