@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-20",
-  "generated_at": "2026-12-20 09:40:49",
-  "board_total": 131,
+  "generated_at": "2026-12-20 13:14:11",
+  "board_total": 128,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 3.17
+        "elapsed_s": 1.38
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.2
+        "elapsed_s": 0.86
       },
       "dongqiudi": {
         "status": "empty",
         "count": 0,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.39
+        "elapsed_s": 0.56
       },
       "tieba": {
         "status": "ok",
-        "count": 30,
+        "count": 28,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 3.6
+        "elapsed_s": 1.03
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,26 +70,24 @@
   },
   "football_hits": [
     {
+      "word": "NAVI正在洽谈Twistzz转会",
+      "rank": 7,
+      "heat": 730334,
+      "source": "tieba",
+      "kind": "ugc",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376321&amp;topic_name=NAVI%E6%AD%A3%E5%9C%A8%E6%B4%BD%E8%B0%88Twistzz%E8%BD%AC%E4%BC%9A",
+      "published_at": "",
+      "entities": []
+    },
+    {
       "word": "Xiaohu续约WBG",
-      "rank": 13,
-      "heat": 200808,
+      "rank": 20,
+      "heat": 48627,
       "source": "tieba",
       "kind": "ugc",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375109&amp;topic_name=Xiaohu%E7%BB%AD%E7%BA%A6WBG",
       "published_at": "",
       "entities": []
-    },
-    {
-      "word": "曼城门将超级巨大离谱失误",
-      "rank": 24,
-      "heat": 229768,
-      "source": "weibo",
-      "kind": "board",
-      "url": "",
-      "published_at": "",
-      "entities": [
-        "曼城"
-      ]
     }
   ],
   "candidates": [],
