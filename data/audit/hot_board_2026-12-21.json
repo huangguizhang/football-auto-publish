@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-21",
-  "generated_at": "2026-12-21 13:59:07",
-  "board_total": 129,
+  "generated_at": "2026-12-21 19:31:51",
+  "board_total": 127,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 3.31
+        "elapsed_s": 2.67
       },
       "weibo": {
         "status": "ok",
         "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 0.83
+        "elapsed_s": 1.03
       },
       "dongqiudi": {
         "status": "empty",
         "count": 0,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 5.32
+        "elapsed_s": 5.3
       },
       "tieba": {
         "status": "ok",
-        "count": 28,
+        "count": 26,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 2.09
+        "elapsed_s": 1.35
       },
       "sina_sports": {
         "status": "disabled",
@@ -71,7 +71,7 @@
   "football_hits": [
     {
       "word": "NAVI正在洽谈Twistzz转会",
-      "rank": 18,
+      "rank": 17,
       "heat": 147532,
       "source": "tieba",
       "kind": "ugc",
@@ -80,35 +80,12 @@
       "entities": []
     },
     {
-      "word": "哈兰德质疑曼联点球",
-      "rank": 24,
-      "heat": 308718,
-      "source": "weibo",
-      "kind": "board",
-      "url": "",
-      "published_at": "",
-      "entities": [
-        "哈兰德",
-        "曼联"
-      ]
-    },
-    {
       "word": "Xiaohu续约WBG",
-      "rank": 26,
+      "rank": 24,
       "heat": 47322,
       "source": "tieba",
       "kind": "ugc",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375109&amp;topic_name=Xiaohu%E7%BB%AD%E7%BA%A6WBG",
-      "published_at": "",
-      "entities": []
-    },
-    {
-      "word": "中国足球走向转折了吗",
-      "rank": 34,
-      "heat": 0,
-      "source": "baidu",
-      "kind": "board",
-      "url": "",
       "published_at": "",
       "entities": []
     }
