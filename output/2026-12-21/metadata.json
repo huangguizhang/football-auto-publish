@@ -3,6 +3,8 @@
     "noon"
   ],
   "last_batch": "noon",
-  "last_updated": "2026-12-21 13:37:04",
-  "total_articles": 0
+  "last_updated": "2026-12-21 13:59:07",
+  "total_articles": 0,
+  "articles": [],
+  "batches_completed": []
 }
