@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-21",
-  "generated_at": "2026-12-21 13:37:04",
+  "generated_at": "2026-12-21 13:59:07",
   "board_total": 129,
   "diag": {
     "providers": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.74
+        "elapsed_s": 3.31
       },
       "weibo": {
         "status": "ok",
         "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.21
+        "elapsed_s": 0.83
       },
       "dongqiudi": {
         "status": "empty",
         "count": 0,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 5.06
+        "elapsed_s": 5.32
       },
       "tieba": {
         "status": "ok",
         "count": 28,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.76
+        "elapsed_s": 2.09
       },
       "sina_sports": {
         "status": "disabled",
@@ -80,6 +80,19 @@
       "entities": []
     },
     {
+      "word": "哈兰德质疑曼联点球",
+      "rank": 24,
+      "heat": 308718,
+      "source": "weibo",
+      "kind": "board",
+      "url": "",
+      "published_at": "",
+      "entities": [
+        "哈兰德",
+        "曼联"
+      ]
+    },
+    {
       "word": "Xiaohu续约WBG",
       "rank": 26,
       "heat": 47322,
@@ -91,7 +104,7 @@
     },
     {
       "word": "中国足球走向转折了吗",
-      "rank": 32,
+      "rank": 34,
       "heat": 0,
       "source": "baidu",
       "kind": "board",
