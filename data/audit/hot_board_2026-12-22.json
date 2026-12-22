@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-22",
-  "generated_at": "2026-12-22 13:29:30",
-  "board_total": 132,
+  "generated_at": "2026-12-22 19:26:24",
+  "board_total": 131,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 2.9
+        "elapsed_s": 1.87
       },
       "weibo": {
         "status": "ok",
-        "count": 52,
+        "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.21
+        "elapsed_s": 0.83
       },
       "dongqiudi": {
-        "status": "ok",
-        "count": 30,
+        "status": "empty",
+        "count": 0,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.1
+        "elapsed_s": 0.09
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 3.41
+        "elapsed_s": 1.11
       },
       "sina_sports": {
         "status": "disabled",
@@ -66,52 +66,30 @@
     },
     "errors": [],
     "stale_dropped": 0,
-    "unknown_time": 8
+    "unknown_time": 0
   },
   "football_hits": [
     {
-      "word": "遭耐克解约 杜兰特：震惊且难过",
-      "rank": 10,
+      "word": "NAVI正在洽谈Twistzz转会",
+      "rank": 27,
+      "heat": 19680,
+      "source": "tieba",
+      "kind": "ugc",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376321&amp;topic_name=NAVI%E6%AD%A3%E5%9C%A8%E6%B4%BD%E8%B0%88Twistzz%E8%BD%AC%E4%BC%9A",
+      "published_at": "",
+      "entities": []
+    },
+    {
+      "word": "日本没有人在意甲亢哥",
+      "rank": 29,
       "heat": 0,
       "source": "baidu",
       "kind": "board",
       "url": "",
       "published_at": "",
       "entities": []
-    },
-    {
-      "word": "NAVI正在洽谈Twistzz转会",
-      "rank": 25,
-      "heat": 30486,
-      "source": "tieba",
-      "kind": "ugc",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376321&amp;topic_name=NAVI%E6%AD%A3%E5%9C%A8%E6%B4%BD%E8%B0%88Twistzz%E8%BD%AC%E4%BC%9A",
-      "published_at": "",
-      "entities": []
     }
   ],
-  "candidates": [
-    {
-      "word": "17:12【中文播报】巴萨冬窗转会计划荔枝看球98 播放",
-      "rank": 21,
-      "heat": 0,
-      "source": "dongqiudi",
-      "entities": [
-        "巴萨"
-      ],
-      "support": [
-        {
-          "title": "17:12【中文播报】巴萨冬窗转会计划荔枝看球98 播放",
-          "url": "https://www.dongqiudi.com/articles/6750298.html",
-          "source": "dongqiudi"
-        }
-      ],
-      "event_key": "巴萨#transfer",
-      "providers": [
-        "dongqiudi"
-      ],
-      "channel": "media"
-    }
-  ],
+  "candidates": [],
   "note": "热搜词只作选题线索；候选必须带支撑报道才会被产出。football_hits 是榜单的足球切片，用于事后核对「今天到底热了什么」。"
 }
