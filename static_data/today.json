@@ -1,6 +1,8 @@
 {
   "date": "2026-12-23",
-  "batches_completed": [],
+  "batches_completed": [
+    "morning"
+  ],
   "batches": [
     {
       "batch_name": "晨读",
@@ -72,5 +74,6 @@
       "new_followers": 0
     }
   ],
-  "generated_at": "2026-12-23T01:53:58.332122"
+  "generated_at": "2026-12-23T05:28:09.563221",
+  "merged_from_previous": true
 }
