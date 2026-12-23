@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T01:52:34.098574",
-  "total_articles": 1,
+  "generated_at": "2026-12-23T11:36:55.265719",
+  "total_articles": 2,
   "articles": [
     {
       "index": 1,
@@ -319,12 +319,335 @@
         "images": 3,
         "degraded": []
       }
+    },
+    {
+      "index": 1,
+      "title": "弗拉门戈冬窗低调对续约推进，原来佩德罗不是唯一主线",
+      "path": "/home/runner/work/_temp/output/2026-12-23/article-1-弗拉门戈冬窗低调-51c6b8.md",
+      "slug": "弗拉门戈冬窗低调-51c6b8",
+      "tags": [
+        "Flamengo",
+        "Pedro",
+        "Bruno",
+        "winter transfer window",
+        "contract renewal"
+      ],
+      "keywords": [
+        "Flamengo",
+        "Pedro",
+        "Bruno",
+        "winter transfer window",
+        "contract renewal"
+      ],
+      "images": [
+        "/home/runner/work/_temp/output/2026-12-23/images/article-1-img-001.jpg",
+        "/home/runner/work/_temp/output/2026-12-23/images/article-1-img-002.jpg",
+        "/home/runner/work/_temp/output/2026-12-23/images/article-1-img-003.jpg"
+      ],
+      "image_anchors": [],
+      "image_cards": [
+        {
+          "file": "article-1-img-001.jpg",
+          "variant": "title",
+          "theme": "navy"
+        },
+        {
+          "file": "article-1-img-002.jpg",
+          "variant": "points",
+          "theme": "navy"
+        },
+        {
+          "file": "article-1-img-003.jpg",
+          "variant": "numbers",
+          "theme": "navy"
+        }
+      ],
+      "image_shortfall": null,
+      "image_provenance": [
+        {
+          "file": "article-1-img-001.jpg",
+          "kind": "card:title",
+          "url": "",
+          "origin": {},
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "file": "article-1-img-002.jpg",
+          "kind": "card:points",
+          "url": "",
+          "origin": {},
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "file": "article-1-img-003.jpg",
+          "kind": "card:numbers",
+          "url": "",
+          "origin": {},
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "_gate": {
+        "fact": {
+          "mode": "v2",
+          "judged": false,
+          "contradictions": [],
+          "suspicious": [],
+          "missing": [
+            "事实卡为空"
+          ],
+          "coverage": 0.0,
+          "legacy_issues": [],
+          "subject": "巴媒：弗拉门戈冬窗将保持低调",
+          "legacy_conflicts": []
+        }
+      },
+      "_title_score": {
+        "score": 0,
+        "ok": false,
+        "reasons": [
+          "[三要素] 标题信息量不足（三要素只命中 1/3，下限 2 项且须含专名）。缺：一个可核对的具体数字（比分/第几轮/第几分钟/积分/人数/年龄）；一个可检索的专名（球队/球员/教练/赛事/城市，不要写「这支豪门」）。只能用事实卡里已有的数字，不得编造。",
+          "[三要素] 三要素 1/3 未达下限（需 ≥2 项且含专名）",
+          "[三要素] 缺：数字、专名"
+        ],
+        "judged": true
+      },
+      "_anti_copy": null,
+      "_fidelity": {
+        "ok": true,
+        "issues": []
+      },
+      "_interaction": null,
+      "_consistency": null,
+      "_compliance": {
+        "drop": false,
+        "blocked_by": [],
+        "risk_score": 0,
+        "judged": 9,
+        "total": 14,
+        "verdicts": [
+          {
+            "id": "TT-01",
+            "name": "违反法律法规和相关政策",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无博彩话术、合规未熔断",
+            "hits": []
+          },
+          {
+            "id": "TT-02",
+            "name": "发布谣言或不实内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "闸门判 judged=False（空事实卡，未判定 ≠ 通过）",
+            "hits": []
+          },
+          {
+            "id": "TT-03",
+            "name": "旧闻新发 / 旧闻翻炒 / 发布已过时效内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "not_judged",
+            "detail": "无 publish_by / source_age_hours 证据；素材侧由 hot_sources 36h 闸门覆盖",
+            "hits": []
+          },
+          {
+            "id": "TT-04",
+            "name": "标题党（严重 70 / 一般 20 / 轻微 10）",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无耸动词、无传闻断言（未覆盖：「标题与内容原意有偏差」这一子类没有判据（需要标题↔正文语义比对）。 当前只覆盖…）",
+            "hits": []
+          },
+          {
+            "id": "TT-05",
+            "name": "内容中关键信息与事实不符",
+            "tier": "block",
+            "credit": 20,
+            "status": "not_judged",
+            "detail": "闸门判 judged=False（空事实卡，未判定 ≠ 通过）",
+            "hits": []
+          },
+          {
+            "id": "TT-06",
+            "name": "抄袭侵权（洗稿 / 搬运 / 整合汇编）",
+            "tier": "rewrite",
+            "credit": 20,
+            "status": "pass",
+            "detail": "相似度 0 字 / 0%，未达重度线",
+            "hits": []
+          },
+          {
+            "id": "TT-07",
+            "name": "诱导交互",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-08",
+            "name": "违规涨粉 / 引导互粉",
+            "tier": "block",
+            "credit": 20,
+            "status": "pass",
+            "detail": "无诱导话术",
+            "hits": []
+          },
+          {
+            "id": "TT-09",
+            "name": "图文不符 / 相关性差",
+            "tier": "block",
+            "credit": 10,
+            "status": "n/a",
+            "detail": "本篇无数据图锚点（只有信息图/新闻图），本条不适用",
+            "hits": []
+          },
+          {
+            "id": "TT-10",
+            "name": "格式低质",
+            "tier": "rewrite",
+            "credit": 10,
+            "status": "pass",
+            "detail": "20 段，无乱码与重复段",
+            "hits": []
+          },
+          {
+            "id": "TT-11",
+            "name": "失实表述（含 AI 生成未标识）",
+            "tier": "block",
+            "credit": 10,
+            "status": "pass",
+            "detail": "正文含 AI 标识",
+            "hits": []
+          },
+          {
+            "id": "TT-12",
+            "name": "违规声明头条首发",
+            "tier": "pass",
+            "credit": 5,
+            "status": "pass",
+            "detail": "单平台（仅头条号）：72 小时内仅在头条发布客观成立",
+            "hits": []
+          },
+          {
+            "id": "TT-13",
+            "name": "无资质发布专业领域内容",
+            "tier": "block",
+            "credit": 70,
+            "status": "pass",
+            "detail": "无时政类表述",
+            "hits": []
+          },
+          {
+            "id": "TT-14",
+            "name": "低质 AIGC（账号级处置）",
+            "tier": "warn",
+            "credit": 0,
+            "status": "not_judged",
+            "detail": "批量级判据（需 ≥5 篇可比样本），出口单篇不判；由发布前 verify_compliance 与每日层负责",
+            "hits": []
+          }
+        ]
+      },
+      "sources_used": [
+        "直播吧 zhibo8.cc"
+      ],
+      "source_post": "",
+      "originality_note": "",
+      "content_type": "热点球评",
+      "topic_category": "转会官宣",
+      "column_id": "hot-take",
+      "column_name": "老六辣评",
+      "batch_name": "晚间",
+      "is_prediction": false,
+      "prediction_basis": 0,
+      "prediction_basis_items": [],
+      "is_recap": false,
+      "supply_layer": "二级·突发",
+      "title_elements": {
+        "numbers": [],
+        "contrasts": [
+          "反差"
+        ],
+        "proper_nouns": [],
+        "has_number": false,
+        "has_contrast": true,
+        "has_proper": false,
+        "count": 1
+      },
+      "title_gate": {
+        "question_ending": false,
+        "fallback": "",
+        "anchor_kinds": [],
+        "anchor_repick": false,
+        "score": 0,
+        "pass": false,
+        "reasons": [
+          "[三要素] 标题信息量不足（三要素只命中 1/3，下限 2 项且须含专名）。缺：一个可核对的具体数字（比分/第几轮/第几",
+          "[三要素] 三要素 1/3 未达下限（需 ≥2 项且含专名）"
+        ],
+        "quota": {
+          "limit": 2,
+          "used": 1,
+          "exhausted": false
+        }
+      },
+      "content_stats": {
+        "chars": 1136,
+        "han_len": 837,
+        "paragraphs": 10,
+        "headings": 2,
+        "bullets": 0,
+        "quotes": 4,
+        "tags": [],
+        "cta": true,
+        "images": 3,
+        "degraded": []
+      },
+      "hot_event_key": "佩德罗#contract",
+      "hot_rank": 8,
+      "hot_source": "dongqiudi",
+      "hot_channel": "media"
     }
   ],
   "topics": [
     {
-      "title": "利雅得新月血洗对手，4球大胜震惊",
-      "content_type": "紧急球评-惨案"
+      "title": "巴媒：弗拉门戈冬窗将保持低调",
+      "angle": "热点事件「巴媒：弗拉门戈冬窗将保持低调」，从球迷情绪与争议点切入",
+      "keywords": [],
+      "keywords_cn": [
+        "巴媒：弗拉门戈冬窗将保持低调",
+        "佩德罗"
+      ],
+      "content_type": "热点球评",
+      "score": 100,
+      "controversy_level": "high",
+      "why_pick": "媒体头条（dongqiudi）",
+      "_supply_layer": "二级·突发",
+      "_hot_event_key": "佩德罗#contract",
+      "_hot_rank": 8,
+      "_hot_source": "dongqiudi",
+      "_hot_channel": "media",
+      "_hot_providers": [
+        "dongqiudi"
+      ],
+      "_hot_support": [
+        "巴媒：弗拉门戈冬窗将保持低调，优先续约佩德罗与佩雷拉五洲"
+      ],
+      "_hot_support_raw": [
+        {
+          "title": "巴媒：弗拉门戈冬窗将保持低调，优先续约佩德罗与佩雷拉五洲",
+          "url": "https://www.dongqiudi.com/articles/6778901.html",
+          "source": "dongqiudi"
+        }
+      ]
     }
   ],
   "data_sources": {},
@@ -333,19 +656,19 @@
       "2026-12-10",
       "2026-12-23"
     ],
-    "n": 45,
+    "n": 46,
     "batch_n": 1,
     "ok": false,
     "table": {
       "转会官宣": {
-        "count": 2,
-        "pct": 4.4,
+        "count": 3,
+        "pct": 6.5,
         "target": 30.0,
         "over": false
       },
       "中国足球": {
         "count": 5,
-        "pct": 11.1,
+        "pct": 10.9,
         "target": 25.0,
         "over": false
       },
@@ -357,13 +680,13 @@
       },
       "未分类": {
         "count": 28,
-        "pct": 62.2,
+        "pct": 60.9,
         "target": 15.0,
         "over": true
       },
       "战报比分": {
         "count": 9,
-        "pct": 20.0,
+        "pct": 19.6,
         "target": 10.0,
         "over": true
       }
@@ -372,15 +695,15 @@
   "mix_overshoot": [
     {
       "type": "未分类",
-      "actual": 62.2,
+      "actual": 60.9,
       "target": 15.0,
-      "delta": 47.2
+      "delta": 45.9
     },
     {
       "type": "战报比分",
-      "actual": 20.0,
+      "actual": 19.6,
       "target": 10.0,
-      "delta": 10.0
+      "delta": 9.6
     }
   ],
   "image_floor": {
@@ -428,27 +751,33 @@
       "数量": 1
     },
     {
-      "环节": "软性补位跳过",
-      "原因": "晨读批禁用软性补位（P0-2：晨读吃隔夜赛果+硬新闻）",
-      "处置": "本批篇数不足，按实际成稿发布（不拿软性顶替）",
+      "环节": "标题评分记分",
+      "原因": "0分：[三要素] 标题信息量不足（三要素只命中 1/3，下限 2 项且须含专名）。缺：一个可核对的具体数字",
+      "处置": "不阻断发布，已尝试重拟与三要素兜底（v2 只记分）",
       "数量": 1
     },
     {
-      "环节": "反洗稿记分",
-      "原因": "事实点数少于最强源文（29 < 68）",
-      "处置": "不阻断发布，已记入 metadata 的 _anti_copy（v2 只记分）",
+      "环节": "标题三要素",
+      "原因": "缺可用数字/专名，拼不出兜底标题",
+      "处置": "保留原题发布，metadata 记 title_elements.count",
+      "数量": 1
+    },
+    {
+      "环节": "封面兜底",
+      "原因": "图源全断，改用标题数据卡",
+      "处置": "已配图发布；数据卡只兜底观感，不替代真实图",
       "数量": 1
     },
     {
       "环节": "配图补齐",
-      "原因": "真实图源只拿到 1 张",
+      "原因": "真实图源只拿到 0 张",
       "处置": "用 2 张原创信息图补到 3 张",
       "数量": 1
     }
   ],
   "type": "match_analysis",
   "quota": {
-    "batch": "morning",
+    "batch": "evening",
     "max_articles": 2,
     "uplifted": false,
     "reason": null,
@@ -461,27 +790,42 @@
     "source": "策略手册 第五章 / 完善计划 12.1 / 用户指定日更 5 篇（晨2午1晚2，不加发）"
   },
   "ranker_mode": "rule",
+  "hot_topics": [
+    {
+      "title": "巴媒：弗拉门戈冬窗将保持低调",
+      "rank": 8,
+      "source": "dongqiudi",
+      "channel": "media",
+      "event_key": "佩德罗#contract"
+    }
+  ],
   "batch_mix": {
     "slots": [
       "main",
       "data"
     ],
-    "picked": [],
+    "picked": [
+      {
+        "slot": "main",
+        "type": "热点球评",
+        "title": "巴媒：弗拉门戈冬窗将保持低调"
+      }
+    ],
     "degraded": [
-      "main 槽无可用候选（不凑数，本批少写 1 篇）",
       "data 槽无可用候选（不凑数，本批少写 1 篇）"
     ],
     "skipped": [],
-    "day_counts": {},
-    "selected": 0,
+    "day_counts": {
+      "热点球评": 1
+    },
+    "selected": 1,
     "requested": 2
   },
   "batches_generated": [
-    "morning",
-    "noon"
+    "evening"
   ],
-  "last_batch": "noon",
-  "last_updated": "2026-12-23 13:46:40",
+  "last_batch": "evening",
+  "last_updated": "2026-12-23 19:36:55",
   "batches_completed": [
     "morning"
   ]
