@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22 05:32:01",
-  "batch_filter": "noon",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23 01:53:56",
+  "batch_filter": "morning",
   "counts": {
     "total": 1,
     "published": 1,
@@ -31,7 +31,7 @@
     "available": true,
     "reason": "",
     "scope": "day_cumulative",
-    "path": "/home/runner/work/_temp/output/2026-12-22/metadata.json",
+    "path": "/home/runner/work/_temp/output/2026-12-23/metadata.json",
     "drafts": 1,
     "dropped_compliance": 0,
     "draft_total": 1,
@@ -44,10 +44,10 @@
   },
   "records": [
     {
-      "title": "巴萨冬窗转会计划：补人vs稳阵，别被风声带跑",
+      "title": "利雅得新月26分钟破僵，60分钟4-0利雅得体育",
       "slug": "",
-      "batch_name": "午间",
-      "platform_id": "7721996706191802920",
+      "batch_name": "晨读",
+      "platform_id": "7722311602925617718",
       "reason": "",
       "images": 3,
       "status": "published"
