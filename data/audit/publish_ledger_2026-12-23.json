@@ -1,14 +1,15 @@
 {
   "version": 2,
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 01:53:56",
-  "batch_filter": "morning",
+  "generated_at": "2026-12-23 11:38:19",
+  "batch_filter": "evening+morning",
   "batches": [
+    "evening",
     "morning"
   ],
   "counts": {
-    "total": 1,
-    "published": 1,
+    "total": 2,
+    "published": 2,
     "failed": 0,
     "skipped_prediction": 0,
     "skipped_already_published": 0,
@@ -16,16 +17,16 @@
     "published_without_cover": 0,
     "drafts": 1,
     "dropped_compliance": 0,
-    "lost_upstream": 0,
+    "lost_upstream": -1,
     "published_with_title_gate_issue": 0
   },
   "identity": {
-    "n_records": 1,
-    "known_status": 1,
+    "n_records": 2,
+    "known_status": 2,
     "unaccounted_status": 0,
     "records_identity_ok": true,
-    "cover_ok": true,
-    "lost_upstream": 0,
+    "cover_ok": false,
+    "lost_upstream": -1,
     "scope": "day_cumulative",
     "available": true,
     "reason": ""
@@ -36,6 +37,16 @@
     "missing_meta": false
   },
   "records": [
+    {
+      "title": "弗拉门戈冬窗低调对续约推进，原来佩德罗不是唯一主线",
+      "slug": "",
+      "batch_name": "晚间",
+      "platform_id": "7722462196669186560",
+      "reason": "",
+      "images": 3,
+      "status": "published",
+      "batch": "evening"
+    },
     {
       "title": "利雅得新月26分钟破僵，60分钟4-0利雅得体育",
       "slug": "",

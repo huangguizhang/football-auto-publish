@@ -1,8 +1,8 @@
 {
   "version": 2,
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 01:53:56",
-  "batch_filter": "morning",
+  "generated_at": "2026-12-23 11:38:19",
+  "batch_filter": "evening",
   "counts": {
     "total": 1,
     "published": 1,
@@ -44,10 +44,10 @@
   },
   "records": [
     {
-      "title": "利雅得新月26分钟破僵，60分钟4-0利雅得体育",
+      "title": "弗拉门戈冬窗低调对续约推进，原来佩德罗不是唯一主线",
       "slug": "",
-      "batch_name": "晨读",
-      "platform_id": "7722311602925617718",
+      "batch_name": "晚间",
+      "platform_id": "7722462196669186560",
       "reason": "",
       "images": 3,
       "status": "published"
