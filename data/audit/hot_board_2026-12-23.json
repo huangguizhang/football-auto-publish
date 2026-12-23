@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 13:46:40",
-  "board_total": 131,
+  "generated_at": "2026-12-23 19:26:31",
+  "board_total": 132,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.89
+        "elapsed_s": 1.39
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 52,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.11
+        "elapsed_s": 0.87
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.35
+        "elapsed_s": 0.89
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.74
+        "elapsed_s": 1.07
       },
       "sina_sports": {
         "status": "disabled",
@@ -72,14 +72,46 @@
     {
       "word": "BLG发布和Bin续约预告",
       "rank": 2,
-      "heat": 2398561,
+      "heat": 2779476,
       "source": "tieba",
       "kind": "ugc",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376872&amp;topic_name=BLG%E5%8F%91%E5%B8%83%E5%92%8CBin%E7%BB%AD%E7%BA%A6%E9%A2%84%E5%91%8A",
       "published_at": "",
       "entities": []
+    },
+    {
+      "word": "郭艾伦称CBA合同不签等于退役",
+      "rank": 27,
+      "heat": 227611,
+      "source": "weibo",
+      "kind": "board",
+      "url": "",
+      "published_at": "",
+      "entities": []
     }
   ],
-  "candidates": [],
+  "candidates": [
+    {
+      "word": "巴媒：弗拉门戈冬窗将保持低调，优先续约佩德罗与佩雷拉五洲",
+      "rank": 8,
+      "heat": 0,
+      "source": "dongqiudi",
+      "entities": [
+        "佩德罗"
+      ],
+      "support": [
+        {
+          "title": "巴媒：弗拉门戈冬窗将保持低调，优先续约佩德罗与佩雷拉五洲",
+          "url": "https://www.dongqiudi.com/articles/6778901.html",
+          "source": "dongqiudi"
+        }
+      ],
+      "event_key": "佩德罗#contract",
+      "providers": [
+        "dongqiudi"
+      ],
+      "channel": "media"
+    }
+  ],
   "note": "热搜词只作选题线索；候选必须带支撑报道才会被产出。football_hits 是榜单的足球切片，用于事后核对「今天到底热了什么」。"
 }

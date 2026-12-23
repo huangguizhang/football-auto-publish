@@ -1,60 +1,54 @@
 {
-  "generated_at": "2026-12-23 09:52",
+  "generated_at": "2026-12-23 19:36",
   "summary": {
-    "total": 23,
+    "total": 40,
     "by_kind": {
-      "ok": 13,
+      "ok": 38,
       "empty": 2,
       "blocked": 0,
-      "challenge": 8,
+      "challenge": 0,
       "network": 0,
       "http_error": 0,
       "parse": 0
     },
     "by_source": {
       "http": {
-        "ok": 11
+        "ok": 14
       },
       "dongqiudi": {
-        "challenge": 8
+        "ok": 24
       },
       "news_body": {
-        "ok": 1,
         "empty": 1
-      },
-      "wikimedia": {
-        "ok": 1
       },
       "gallery": {
         "empty": 1
       }
     },
-    "attention_sources": {
-      "dongqiudi": "challenge"
-    },
-    "ok": false
+    "attention_sources": {},
+    "ok": true
   },
   "records": [
     {
-      "at": "2026-12-23 09:41:40",
+      "at": "2026-12-23 19:20:54",
       "source": "http",
       "url": "https://www.zhibo8.cc/",
       "kind": "ok",
       "status": 200,
-      "count": 450241,
-      "detail": "450241 字符"
+      "count": 452503,
+      "detail": "452503 字符"
     },
     {
-      "at": "2026-12-23 09:41:41",
+      "at": "2026-12-23 19:20:55",
       "source": "http",
       "url": "https://www.zhibo8.cc/",
       "kind": "ok",
       "status": 200,
-      "count": 450241,
-      "detail": "450241 字符"
+      "count": 452503,
+      "detail": "452503 字符"
     },
     {
-      "at": "2026-12-23 09:41:42",
+      "at": "2026-12-23 19:20:56",
       "source": "http",
       "url": "https://www.zhibo8.cc/zhibo/zuqiu/2026/match2358480v.htm",
       "kind": "ok",
@@ -63,7 +57,7 @@
       "detail": "34729 字符"
     },
     {
-      "at": "2026-12-23 09:41:43",
+      "at": "2026-12-23 19:20:57",
       "source": "http",
       "url": "https://www.zhibo8.cc/zhibo/zuqiu/2026/match2350339v.htm",
       "kind": "ok",
@@ -72,7 +66,7 @@
       "detail": "34739 字符"
     },
     {
-      "at": "2026-12-23 09:41:44",
+      "at": "2026-12-23 19:20:59",
       "source": "http",
       "url": "https://www.zhibo8.cc/zhibo/zuqiu/2026/match2350342v.htm",
       "kind": "ok",
@@ -81,7 +75,16 @@
       "detail": "34735 字符"
     },
     {
-      "at": "2026-12-23 09:41:47",
+      "at": "2026-12-23 19:21:01",
+      "source": "http",
+      "url": "https://news.zhibo8.com/zuqiu/2026-12-23/6b2b65cca4e10native.htm",
+      "kind": "ok",
+      "status": 200,
+      "count": 21456,
+      "detail": "21456 字符"
+    },
+    {
+      "at": "2026-12-23 19:21:02",
       "source": "http",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-23/match2305444date2026vnative.htm",
       "kind": "ok",
@@ -90,7 +93,7 @@
       "detail": "17535 字符"
     },
     {
-      "at": "2026-12-23 09:41:48",
+      "at": "2026-12-23 19:21:03",
       "source": "http",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-22/match2067795date2026vnative.htm",
       "kind": "ok",
@@ -99,7 +102,7 @@
       "detail": "16984 字符"
     },
     {
-      "at": "2026-12-23 09:41:49",
+      "at": "2026-12-23 19:21:04",
       "source": "http",
       "url": "https://news.zhibo8.com/zuqiu/2026-12-22/match2119472date2026vnative.htm",
       "kind": "ok",
@@ -108,139 +111,283 @@
       "detail": "16634 字符"
     },
     {
-      "at": "2026-12-23 09:41:51",
+      "at": "2026-12-23 19:21:06",
       "source": "http",
       "url": "https://news.zhibo8.com/zuqiu/",
       "kind": "ok",
       "status": 200,
-      "count": 310577,
-      "detail": "310577 字符"
+      "count": 310835,
+      "detail": "310835 字符"
     },
     {
-      "at": "2026-12-23 09:41:51",
+      "at": "2026-12-23 19:21:07",
       "source": "dongqiudi",
       "url": "https://www.dongqiudi.com/",
-      "kind": "challenge",
+      "kind": "ok",
       "status": 200,
-      "count": 0,
-      "detail": "挑战页壳子 24302 字节"
+      "count": 322146,
+      "detail": "330282 字节"
     },
     {
-      "at": "2026-12-23 09:41:51",
+      "at": "2026-12-23 19:21:09",
       "source": "dongqiudi",
-      "url": "https://www.dongqiudi.com/",
-      "kind": "challenge",
-      "status": null,
-      "count": 0,
-      "detail": "ScraperChallengeError: 挑战页壳子（24302 字节）"
+      "url": "https://www.dongqiudi.com/articles/6778678.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 250550,
+      "detail": "274794 字节"
     },
     {
-      "at": "2026-12-23 09:41:53",
+      "at": "2026-12-23 19:21:10",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778910.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 57861,
+      "detail": "61717 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:13",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778909.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 65424,
+      "detail": "79524 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:14",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778908.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 57188,
+      "detail": "64602 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:16",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778907.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 57311,
+      "detail": "63621 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:17",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778904.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 53539,
+      "detail": "58961 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:18",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778902.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 58260,
+      "detail": "65022 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:19",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778901.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 60138,
+      "detail": "69310 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:19",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778899.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 89945,
+      "detail": "105626 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:20",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778897.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 57496,
+      "detail": "63416 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:21",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778882.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 65221,
+      "detail": "72226 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:23",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778886.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 64967,
+      "detail": "71818 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:23",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778557.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 63056,
+      "detail": "65163 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:24",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778556.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 54117,
+      "detail": "56523 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:25",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6776168.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 49624,
+      "detail": "51158 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:26",
       "source": "http",
       "url": "https://news.zhibo8.com/zuqiu/",
       "kind": "ok",
       "status": 200,
-      "count": 310577,
-      "detail": "310577 字符"
+      "count": 310835,
+      "detail": "310835 字符"
     },
     {
-      "at": "2026-12-23 09:41:53",
+      "at": "2026-12-23 19:21:27",
       "source": "dongqiudi",
       "url": "https://www.dongqiudi.com/",
-      "kind": "challenge",
+      "kind": "ok",
       "status": 200,
-      "count": 0,
-      "detail": "挑战页壳子 25033 字节"
+      "count": 320782,
+      "detail": "328782 字节"
     },
     {
-      "at": "2026-12-23 09:41:53",
+      "at": "2026-12-23 19:21:28",
       "source": "dongqiudi",
-      "url": "https://www.dongqiudi.com/",
-      "kind": "challenge",
-      "status": null,
-      "count": 0,
-      "detail": "ScraperChallengeError: 挑战页壳子（25033 字节）"
+      "url": "https://www.dongqiudi.com/articles/6778909.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 65424,
+      "detail": "79524 字节"
     },
     {
-      "at": "2026-12-23 09:41:55",
+      "at": "2026-12-23 19:21:28",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778901.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 60138,
+      "detail": "69310 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:30",
       "source": "http",
       "url": "https://news.zhibo8.com/zuqiu/",
       "kind": "ok",
       "status": 200,
-      "count": 310577,
-      "detail": "310577 字符"
+      "count": 310835,
+      "detail": "310835 字符"
     },
     {
-      "at": "2026-12-23 09:41:55",
+      "at": "2026-12-23 19:21:30",
       "source": "dongqiudi",
       "url": "https://www.dongqiudi.com/",
-      "kind": "challenge",
-      "status": 200,
-      "count": 0,
-      "detail": "挑战页壳子 25238 字节"
-    },
-    {
-      "at": "2026-12-23 09:41:55",
-      "source": "dongqiudi",
-      "url": "https://www.dongqiudi.com/",
-      "kind": "challenge",
-      "status": null,
-      "count": 0,
-      "detail": "ScraperChallengeError: 挑战页壳子（25238 字节）"
-    },
-    {
-      "at": "2026-12-23 09:41:59",
-      "source": "dongqiudi",
-      "url": "https://www.dongqiudi.com/",
-      "kind": "challenge",
-      "status": 200,
-      "count": 0,
-      "detail": "挑战页壳子 24890 字节"
-    },
-    {
-      "at": "2026-12-23 09:41:59",
-      "source": "dongqiudi",
-      "url": "https://www.dongqiudi.com/",
-      "kind": "challenge",
-      "status": null,
-      "count": 0,
-      "detail": "ScraperChallengeError: 挑战页壳子（24890 字节）"
-    },
-    {
-      "at": "2026-12-23 09:46:56",
-      "source": "news_body",
-      "url": "https://news.zhibo8.com/zuqiu/",
       "kind": "ok",
       "status": 200,
-      "count": 604,
-      "detail": "新闻列表 604 条（缓存 600s）"
+      "count": 320360,
+      "detail": "328304 字节"
     },
     {
-      "at": "2026-12-23 09:46:56",
+      "at": "2026-12-23 19:21:31",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778909.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 65424,
+      "detail": "79524 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:32",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778901.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 60138,
+      "detail": "69310 字节"
+    },
+    {
+      "at": "2026-12-23 19:21:35",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/",
+      "kind": "ok",
+      "status": 200,
+      "count": 320360,
+      "detail": "328304 字节"
+    },
+    {
+      "at": "2026-12-23 19:26:32",
+      "source": "dongqiudi",
+      "url": "https://www.dongqiudi.com/articles/6778901.html",
+      "kind": "ok",
+      "status": 200,
+      "count": 60138,
+      "detail": "69310 字节"
+    },
+    {
+      "at": "2026-12-23 19:26:32",
       "source": "news_body",
       "url": "https://news.zhibo8.com/zuqiu/",
       "kind": "empty",
       "status": null,
       "count": 0,
-      "detail": "当日 604 条新闻里没有命中实体 ['利雅得新月'] 的报道"
+      "detail": "无正文实体，不爬新闻图（避免不限主题的随机配图）"
     },
     {
-      "at": "2026-12-23 09:46:59",
-      "source": "wikimedia",
-      "url": "https://commons.wikimedia.org/w/api.php",
-      "kind": "ok",
-      "status": 200,
-      "count": 0,
-      "detail": "query=Al Hilal 拒={}"
-    },
-    {
-      "at": "2026-12-23 09:46:59",
+      "at": "2026-12-23 19:26:32",
       "source": "gallery",
       "url": "skipped",
       "kind": "empty",
       "status": null,
       "count": 0,
-      "detail": "实体不在图库白名单 ['利雅得新月']，不查英文图库 → 走数据卡"
+      "detail": "实体不在图库白名单 []，不查英文图库 → 走数据卡"
+    },
+    {
+      "at": "2026-12-23 19:36:53",
+      "source": "http",
+      "url": "https://www.zhibo8.cc/",
+      "kind": "ok",
+      "status": 200,
+      "count": 452787,
+      "detail": "452787 字符"
+    },
+    {
+      "at": "2026-12-23 19:36:55",
+      "source": "http",
+      "url": "https://www.zhibo8.cc/",
+      "kind": "ok",
+      "status": 200,
+      "count": 452787,
+      "detail": "452787 字符"
     }
   ]
 }
