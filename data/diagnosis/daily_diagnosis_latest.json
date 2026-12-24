@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "self_check": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "articles": 0,
     "reads": null,
     "impressions": null,
@@ -9,10 +9,10 @@
     "click_rate": null
   },
   "ai_taste": {
-    "n": 1,
+    "n": 2,
     "template_ratio": 0.0,
-    "anchor_ratio": 1.0,
-    "dup_similarity": null,
+    "anchor_ratio": 0.5,
+    "dup_similarity": 0.041,
     "template_words_hit": [],
     "notes": ""
   },
