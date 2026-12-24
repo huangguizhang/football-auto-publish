@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23 11:38:19",
-  "batch_filter": "evening",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24 02:05:51",
+  "batch_filter": "morning",
   "counts": {
     "total": 1,
     "published": 1,
@@ -31,7 +31,7 @@
     "available": true,
     "reason": "",
     "scope": "day_cumulative",
-    "path": "/home/runner/work/_temp/output/2026-12-23/metadata.json",
+    "path": "/home/runner/work/_temp/output/2026-12-24/metadata.json",
     "drafts": 1,
     "dropped_compliance": 0,
     "draft_total": 1,
@@ -44,10 +44,10 @@
   },
   "records": [
     {
-      "title": "弗拉门戈冬窗低调对续约推进，原来佩德罗不是唯一主线",
+      "title": "奥斯梅恩受伤引发质疑 vs 加拉塔萨雷否认，没想到复出抢戏",
       "slug": "",
-      "batch_name": "晚间",
-      "platform_id": "7722462196669186560",
+      "batch_name": "晨读",
+      "platform_id": "7722685753624363556",
       "reason": "",
       "images": 3,
       "status": "published"
