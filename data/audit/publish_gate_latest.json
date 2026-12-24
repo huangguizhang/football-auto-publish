@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-24 10:04",
+  "generated_at": "2026-12-24 19:31",
   "ok": null,
   "checks": [
     {
       "item": "成稿标题零硬违规（生效日起）",
       "ok": true,
       "skipped": false,
-      "total": 48,
+      "total": 49,
       "violations": [],
       "legacy_violations": 0,
       "r11": 0,
       "detail": [
-        "近 14 天成稿标题 48 条；生效日（2026-11-05）后 48 条，硬违规 0 条",
+        "近 14 天成稿标题 49 条；生效日（2026-11-05）后 49 条，硬违规 0 条",
         "零硬违规 ✅"
       ]
     },
@@ -20,12 +20,12 @@
       "ok": true,
       "advisory": true,
       "skipped": false,
-      "total": 48,
-      "passed": 44,
-      "rate": 0.9167,
+      "total": 49,
+      "passed": 45,
+      "rate": 0.9184,
       "fails": [],
       "detail": [
-        "近 14 天成稿 48 条，合规（≥60 分）44 条，通过率 91.7%（目标≥90%）",
+        "近 14 天成稿 49 条，合规（≥60 分）45 条，通过率 91.8%（目标≥90%）",
         "达标 ✅",
         "无未达标样例"
       ]
@@ -68,28 +68,20 @@
       "ok": true,
       "advisory": true,
       "skipped": false,
-      "total": 1179,
-      "with_src": 328,
-      "rate": 0.2782,
+      "total": 1180,
+      "with_src": 329,
+      "rate": 0.2788,
       "detail": [
-        "成稿 1179 条，带来源 328 条，覆盖率 27.8%（目标 100%）",
+        "成稿 1180 条，带来源 329 条，覆盖率 27.9%（目标 100%）",
         "⚠️ 未达标（存量缺口，告警不阻断；口径与 audit_isolation D 一致）"
       ]
     },
     {
       "item": "一致性校验拦截率可统计",
       "ok": true,
-      "skipped": false,
-      "events": 1,
-      "blocking_checks": 1,
-      "rejects": 0,
-      "warn_only": 0,
-      "reject_rate": 0.0,
-      "reject_rate_display": "0.0%",
-      "has_records": true,
+      "skipped": true,
       "detail": [
-        "硬校验 1 次，打回 0 次，拦截率 0.0%；warn-only 0 次",
-        "拦截率可统计 ✅"
+        "consistency_stats 台账暂无运行记录，机制就绪，本项跳过"
       ]
     },
     {
@@ -120,9 +112,9 @@
       "dates": [
         "2026-12-24"
       ],
-      "checked": 81,
-      "dropped": 3,
-      "unknown": 10,
+      "checked": 70,
+      "dropped": 2,
+      "unknown": 11,
       "over_limit_runs": 0,
       "over_limit": [],
       "missing_days": [
@@ -140,14 +132,14 @@
         "2026-12-12",
         "2026-12-11"
       ],
-      "unknown_ratio": 0.1235,
+      "unknown_ratio": 0.1571,
       "violation_records": [],
       "ok": null,
       "detail": [
-        "近 14 天闸门运行 6 次，覆盖 1/14 天；剔除超时效 3 条，未知 10 条（占已检查 81 条的 12.3%）",
+        "近 14 天闸门运行 6 次，覆盖 1/14 天；剔除超时效 2 条，未知 11 条（占已检查 70 条的 15.7%）",
         "台账尚未满 14 天（累计 1 天，持续累积中）",
         "无「已知时效>上限仍保留」✅",
-        "⏸ 已检查样本 81 条不足 100 条，时间未知比例未判定（不等于通过）"
+        "⏸ 已检查样本 70 条不足 100 条，时间未知比例未判定（不等于通过）"
       ]
     },
     {
@@ -156,9 +148,9 @@
       "advisory": true,
       "skipped": false,
       "hits": [],
-      "total": 48,
+      "total": 49,
       "detail": [
-        "近 14 天成稿 48 条，命中赛果播报式 0 条 ✅"
+        "近 14 天成稿 49 条，命中赛果播报式 0 条 ✅"
       ]
     },
     {
@@ -167,13 +159,13 @@
       "advisory": true,
       "skipped": false,
       "coverage": {
-        "n": 48,
-        "number": 68.8,
-        "contrast": 64.6,
-        "proper": 91.7,
-        "all_three": 35.4,
-        "pass_rate": 91.7,
-        "median_count": 2.0
+        "n": 49,
+        "number": 67.3,
+        "contrast": 65.3,
+        "proper": 91.8,
+        "all_three": 34.7,
+        "pass_rate": 91.8,
+        "median_count": 2
       },
       "legacy": {
         "n": 0,
@@ -181,8 +173,8 @@
       },
       "detail": [
         "生效日前无存量样本",
-        "生效日后 48 条：数字 68.8% / 对比 64.6% / 专名 91.7% / 三项全过 35.4%",
-        "达下限（≥2 项且含专名）通过率 91.7%（目标 ≥85%，与硬闸门语义一致） ✅",
+        "生效日后 49 条：数字 67.3% / 对比 65.3% / 专名 91.8% / 三项全过 34.7%",
+        "达下限（≥2 项且含专名）通过率 91.8%（目标 ≥85%，与硬闸门语义一致） ✅",
         "尺子松紧由 scripts/verify_title_elements.py 硬判（我方单调性 + 头部不误杀 + 压力带）"
       ]
     },

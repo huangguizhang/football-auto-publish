@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-24",
-  "generated_at": "2026-12-24 10:00:05",
-  "board_total": 131,
+  "generated_at": "2026-12-24 19:30:49",
+  "board_total": 130,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.95
+        "elapsed_s": 3.15
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 0.96
+        "elapsed_s": 0.88
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.89
+        "elapsed_s": 11.65
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.52
+        "elapsed_s": 1.31
       },
       "sina_sports": {
         "status": "disabled",
@@ -65,51 +65,35 @@
       }
     },
     "errors": [],
-    "stale_dropped": 3,
+    "stale_dropped": 2,
     "unknown_time": 8,
     "stale_samples": [
       {
         "title": "梦三巴萨传控剪辑",
-        "age_h": 37.6
+        "age_h": 47.2
       },
       {
         "title": "从诺坎普狂奔到伯纳乌落泪，穆里尼奥国米三冠王之路",
-        "age_h": 41.6
-      },
-      {
-        "title": "7秒狂奔半场回防，迪奥曼德展现极致速度",
-        "age_h": 36.5
+        "age_h": 51.2
       }
     ]
   },
   "football_hits": [
     {
-      "word": "BLG发布和Bin续约预告",
-      "rank": 4,
-      "heat": 926802,
+      "word": "Bin续约BLG到2028年",
+      "rank": 3,
+      "heat": 1772176,
       "source": "tieba",
       "kind": "ugc",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376872&amp;topic_name=BLG%E5%8F%91%E5%B8%83%E5%92%8CBin%E7%BB%AD%E7%BA%A6%E9%A2%84%E5%91%8A",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28377107&amp;topic_name=Bin%E7%BB%AD%E7%BA%A6BLG%E5%88%B02028%E5%B9%B4",
       "published_at": "",
       "entities": []
     },
     {
-      "word": "C罗率队打破50年魔咒夺冠",
-      "rank": 8,
-      "heat": 352421,
+      "word": "Bin续约BLG两年",
+      "rank": 40,
+      "heat": 233004,
       "source": "weibo",
-      "kind": "board",
-      "url": "",
-      "published_at": "",
-      "entities": [
-        "C罗"
-      ]
-    },
-    {
-      "word": "乌拉圭宣布明年起对中国公民免签",
-      "rank": 49,
-      "heat": 0,
-      "source": "baidu",
       "kind": "board",
       "url": "",
       "published_at": "",
@@ -118,22 +102,21 @@
   ],
   "candidates": [
     {
-      "word": "奥斯梅恩受伤引发质疑，加拉塔萨雷加快更换主场草皮五洲",
-      "rank": 10,
+      "word": "热那亚队长巴斯克斯：谈过续约，但当前首要任务是保级意甲",
+      "rank": 6,
       "heat": 0,
       "source": "dongqiudi",
       "entities": [
-        "加拉塔萨雷",
-        "奥斯梅恩"
+        "热那亚"
       ],
       "support": [
         {
-          "title": "奥斯梅恩受伤引发质疑，加拉塔萨雷加快更换主场草皮五洲",
-          "url": "https://www.dongqiudi.com/articles/6780569.html",
+          "title": "热那亚队长巴斯克斯：谈过续约，但当前首要任务是保级意甲",
+          "url": "https://www.dongqiudi.com/articles/6781334.html",
           "source": "dongqiudi"
         }
       ],
-      "event_key": "加拉塔萨雷|奥斯梅恩#injury",
+      "event_key": "热那亚#contract",
       "providers": [
         "dongqiudi"
       ],
