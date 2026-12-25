@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-25",
-  "generated_at": "2026-12-25 09:44:25",
-  "board_total": 130,
+  "generated_at": "2026-12-25 09:57:22",
+  "board_total": 131,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.56
+        "elapsed_s": 1.37
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 52,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.06
+        "elapsed_s": 1.12
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.17
+        "elapsed_s": 1.1
       },
       "tieba": {
         "status": "ok",
         "count": 29,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 3.18
+        "elapsed_s": 1.44
       },
       "sina_sports": {
         "status": "disabled",
@@ -65,16 +65,20 @@
       }
     },
     "errors": [],
-    "stale_dropped": 2,
+    "stale_dropped": 3,
     "unknown_time": 8,
     "stale_samples": [
       {
         "title": "梦三巴萨传控剪辑",
-        "age_h": 61.4
+        "age_h": 61.6
       },
       {
         "title": "从诺坎普狂奔到伯纳乌落泪，穆里尼奥国米三冠王之路",
-        "age_h": 65.4
+        "age_h": 65.6
+      },
+      {
+        "title": "7秒狂奔半场回防，迪奥曼德展现极致速度",
+        "age_h": 60.5
       }
     ]
   },
@@ -90,20 +94,20 @@
       "entities": []
     },
     {
-      "word": "热火啦啦队员中场表演疑突发癫痫",
-      "rank": 39,
-      "heat": 0,
-      "source": "baidu",
+      "word": "北京WB认证暖阳全能小队长",
+      "rank": 44,
+      "heat": 137962,
+      "source": "weibo",
       "kind": "board",
       "url": "",
       "published_at": "",
       "entities": []
     },
     {
-      "word": "北京WB认证暖阳全能小队长",
-      "rank": 42,
-      "heat": 129947,
-      "source": "weibo",
+      "word": "热火啦啦队员中场表演疑突发癫痫",
+      "rank": 45,
+      "heat": 0,
+      "source": "baidu",
       "kind": "board",
       "url": "",
       "published_at": "",
