@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-26",
-  "generated_at": "2026-12-26 13:16:12",
-  "board_total": 120,
+  "generated_at": "2026-12-26 13:35:01",
+  "board_total": 123,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.88
+        "elapsed_s": 2.91
       },
       "weibo": {
         "status": "ok",
-        "count": 50,
+        "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.22
+        "elapsed_s": 0.95
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.43
+        "elapsed_s": 0.85
       },
       "tieba": {
         "status": "ok",
-        "count": 20,
+        "count": 22,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 6.17
+        "elapsed_s": 4.23
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,23 +70,23 @@
     "stale_samples": [
       {
         "title": "梦三巴萨传控剪辑",
-        "age_h": 88.9
+        "age_h": 89.2
       },
       {
         "title": "从诺坎普狂奔到伯纳乌落泪，穆里尼奥国米三冠王之路",
-        "age_h": 93.0
+        "age_h": 93.3
       },
       {
         "title": "皮尔洛，米兰圣诞树的根",
-        "age_h": 38.7
+        "age_h": 39.0
       }
     ]
   },
   "football_hits": [
     {
       "word": "Bin续约BLG到2028年",
-      "rank": 19,
-      "heat": 58800,
+      "rank": 21,
+      "heat": 192988,
       "source": "tieba",
       "kind": "ugc",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28377107&amp;topic_name=Bin%E7%BB%AD%E7%BA%A6BLG%E5%88%B02028%E5%B9%B4",
