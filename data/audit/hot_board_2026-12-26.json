@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-26",
-  "generated_at": "2026-12-26 09:50:29",
-  "board_total": 131,
+  "generated_at": "2026-12-26 13:16:12",
+  "board_total": 120,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 4.11
+        "elapsed_s": 1.88
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.03
+        "elapsed_s": 1.22
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.17
+        "elapsed_s": 0.43
       },
       "tieba": {
         "status": "ok",
-        "count": 30,
+        "count": 20,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 2.86
+        "elapsed_s": 6.17
       },
       "sina_sports": {
         "status": "disabled",
@@ -65,37 +65,31 @@
       }
     },
     "errors": [],
-    "stale_dropped": 2,
+    "stale_dropped": 3,
     "unknown_time": 8,
     "stale_samples": [
       {
         "title": "梦三巴萨传控剪辑",
-        "age_h": 85.5
+        "age_h": 88.9
       },
       {
         "title": "从诺坎普狂奔到伯纳乌落泪，穆里尼奥国米三冠王之路",
-        "age_h": 89.5
+        "age_h": 93.0
+      },
+      {
+        "title": "皮尔洛，米兰圣诞树的根",
+        "age_h": 38.7
       }
     ]
   },
   "football_hits": [
     {
       "word": "Bin续约BLG到2028年",
-      "rank": 18,
-      "heat": 83642,
+      "rank": 19,
+      "heat": 58800,
       "source": "tieba",
       "kind": "ugc",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28377107&amp;topic_name=Bin%E7%BB%AD%E7%BA%A6BLG%E5%88%B02028%E5%B9%B4",
-      "published_at": "",
-      "entities": []
-    },
-    {
-      "word": "继续发挥国家队稳市作用",
-      "rank": 40,
-      "heat": 123910,
-      "source": "weibo",
-      "kind": "board",
-      "url": "",
       "published_at": "",
       "entities": []
     }
