@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-26",
-  "generated_at": "2026-12-26 09:38:20",
+  "generated_at": "2026-12-26 09:50:29",
   "board_total": 131,
   "diag": {
     "providers": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 2.72
+        "elapsed_s": 4.11
       },
       "weibo": {
         "status": "ok",
         "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.23
+        "elapsed_s": 1.03
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.61
+        "elapsed_s": 1.17
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.77
+        "elapsed_s": 2.86
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,11 +70,11 @@
     "stale_samples": [
       {
         "title": "梦三巴萨传控剪辑",
-        "age_h": 85.3
+        "age_h": 85.5
       },
       {
         "title": "从诺坎普狂奔到伯纳乌落泪，穆里尼奥国米三冠王之路",
-        "age_h": 89.3
+        "age_h": 89.5
       }
     ]
   },
@@ -91,8 +91,8 @@
     },
     {
       "word": "继续发挥国家队稳市作用",
-      "rank": 31,
-      "heat": 196448,
+      "rank": 40,
+      "heat": 123910,
       "source": "weibo",
       "kind": "board",
       "url": "",
