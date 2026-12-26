@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 13:35",
+  "generated_at": "2026-12-26 19:11",
   "ok": null,
   "checks": [
     {
@@ -79,9 +79,17 @@
     {
       "item": "一致性校验拦截率可统计",
       "ok": true,
-      "skipped": true,
+      "skipped": false,
+      "events": 1,
+      "blocking_checks": 1,
+      "rejects": 0,
+      "warn_only": 0,
+      "reject_rate": 0.0,
+      "reject_rate_display": "0.0%",
+      "has_records": true,
       "detail": [
-        "consistency_stats 台账暂无运行记录，机制就绪，本项跳过"
+        "硬校验 1 次，打回 0 次，拦截率 0.0%；warn-only 0 次",
+        "拦截率可统计 ✅"
       ]
     },
     {
@@ -112,9 +120,9 @@
       "dates": [
         "2026-12-26"
       ],
-      "checked": 69,
-      "dropped": 3,
-      "unknown": 9,
+      "checked": 84,
+      "dropped": 4,
+      "unknown": 12,
       "over_limit_runs": 0,
       "over_limit": [],
       "missing_days": [
@@ -132,14 +140,14 @@
         "2026-12-14",
         "2026-12-13"
       ],
-      "unknown_ratio": 0.1304,
+      "unknown_ratio": 0.1429,
       "violation_records": [],
       "ok": null,
       "detail": [
-        "近 14 天闸门运行 6 次，覆盖 1/14 天；剔除超时效 3 条，未知 9 条（占已检查 69 条的 13.0%）",
+        "近 14 天闸门运行 6 次，覆盖 1/14 天；剔除超时效 4 条，未知 12 条（占已检查 84 条的 14.3%）",
         "台账尚未满 14 天（累计 1 天，持续累积中）",
         "无「已知时效>上限仍保留」✅",
-        "⏸ 已检查样本 69 条不足 100 条，时间未知比例未判定（不等于通过）"
+        "⏸ 已检查样本 84 条不足 100 条，时间未知比例未判定（不等于通过）"
       ]
     },
     {

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-26",
-  "generated_at": "2026-12-26 13:35:01",
-  "board_total": 123,
+  "generated_at": "2026-12-26 19:09:17",
+  "board_total": 127,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 2.91
+        "elapsed_s": 1.43
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 0.95
+        "elapsed_s": 0.9
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.85
+        "elapsed_s": 0.79
       },
       "tieba": {
         "status": "ok",
-        "count": 22,
+        "count": 27,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 4.23
+        "elapsed_s": 1.25
       },
       "sina_sports": {
         "status": "disabled",
@@ -65,35 +65,73 @@
       }
     },
     "errors": [],
-    "stale_dropped": 3,
+    "stale_dropped": 4,
     "unknown_time": 8,
     "stale_samples": [
       {
-        "title": "梦三巴萨传控剪辑",
-        "age_h": 89.2
-      },
-      {
         "title": "从诺坎普狂奔到伯纳乌落泪，穆里尼奥国米三冠王之路",
-        "age_h": 93.3
+        "age_h": 98.8
       },
       {
         "title": "皮尔洛，米兰圣诞树的根",
-        "age_h": 39.0
+        "age_h": 44.6
+      },
+      {
+        "title": "足球不止是残酷也可以很温柔，皇家贝蒂斯不会迟到的圣诞礼物",
+        "age_h": 50.8
+      },
+      {
+        "title": "7秒狂奔半场回防，迪奥曼德展现极致速度",
+        "age_h": 93.7
       }
     ]
   },
   "football_hits": [
     {
       "word": "Bin续约BLG到2028年",
-      "rank": 21,
-      "heat": 192988,
+      "rank": 26,
+      "heat": 31874,
       "source": "tieba",
       "kind": "ugc",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28377107&amp;topic_name=Bin%E7%BB%AD%E7%BA%A6BLG%E5%88%B02028%E5%B9%B4",
       "published_at": "",
       "entities": []
+    },
+    {
+      "word": "周震南去浙江当电竞队长了",
+      "rank": 27,
+      "heat": 179087,
+      "source": "weibo",
+      "kind": "board",
+      "url": "",
+      "published_at": "",
+      "entities": [
+        "浙江队"
+      ]
     }
   ],
-  "candidates": [],
+  "candidates": [
+    {
+      "word": "纳乔-佩雷斯停赛托利安伤缺，莱万特德比面临右后卫荒西甲",
+      "rank": 2,
+      "heat": 0,
+      "source": "dongqiudi",
+      "entities": [
+        "莱万特"
+      ],
+      "support": [
+        {
+          "title": "纳乔-佩雷斯停赛托利安伤缺，莱万特德比面临右后卫荒西甲",
+          "url": "https://www.dongqiudi.com/articles/6784824.html",
+          "source": "dongqiudi"
+        }
+      ],
+      "event_key": "莱万特#ban",
+      "providers": [
+        "dongqiudi"
+      ],
+      "channel": "media"
+    }
+  ],
   "note": "热搜词只作选题线索；候选必须带支撑报道才会被产出。football_hits 是榜单的足球切片，用于事后核对「今天到底热了什么」。"
 }
