@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24 02:05:51",
-  "batch_filter": "morning",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26 11:13:14",
+  "batch_filter": "evening",
   "counts": {
     "total": 1,
     "published": 1,
@@ -31,7 +31,7 @@
     "available": true,
     "reason": "",
     "scope": "day_cumulative",
-    "path": "/home/runner/work/_temp/output/2026-12-24/metadata.json",
+    "path": "/home/runner/work/_temp/output/2026-12-26/metadata.json",
     "drafts": 1,
     "dropped_compliance": 0,
     "draft_total": 1,
@@ -44,10 +44,10 @@
   },
   "records": [
     {
-      "title": "奥斯梅恩受伤引发质疑 vs 加拉塔萨雷否认，没想到复出抢戏",
+      "title": "莱万特右后卫闹人荒：托利安伤缺5场，纳乔-佩雷斯又停赛",
       "slug": "",
-      "batch_name": "晨读",
-      "platform_id": "7722685753624363556",
+      "batch_name": "晚间",
+      "platform_id": "7723568964538647055",
       "reason": "",
       "images": 3,
       "status": "published"
