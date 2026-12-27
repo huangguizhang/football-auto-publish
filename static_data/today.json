@@ -1,6 +1,8 @@
 {
   "date": "2026-12-27",
-  "batches_completed": [],
+  "batches_completed": [
+    "noon"
+  ],
   "batches": [
     {
       "batch_name": "午间",
@@ -74,6 +76,6 @@
       "new_followers": 0
     }
   ],
-  "generated_at": "2026-12-27T05:25:06.857969",
+  "generated_at": "2026-12-27T11:08:09.187944",
   "merged_from_previous": true
 }
