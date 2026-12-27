@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-27",
-  "generated_at": "2026-12-27 13:19:33",
-  "board_total": 127,
+  "generated_at": "2026-12-27 19:07:59",
+  "board_total": 125,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 2.47
+        "elapsed_s": 3.39
       },
       "weibo": {
         "status": "ok",
-        "count": 52,
+        "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.06
+        "elapsed_s": 1.21
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.67
+        "elapsed_s": 0.58
       },
       "tieba": {
         "status": "ok",
-        "count": 25,
+        "count": 24,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.43
+        "elapsed_s": 1.66
       },
       "sina_sports": {
         "status": "disabled",
@@ -65,26 +65,30 @@
       }
     },
     "errors": [],
-    "stale_dropped": 3,
+    "stale_dropped": 1,
     "unknown_time": 8,
     "stale_samples": [
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 45.4
-      },
-      {
-        "title": "从诺坎普狂奔到伯纳乌落泪，穆里尼奥国米三冠王之路",
-        "age_h": 117.0
-      },
-      {
-        "title": "皮尔洛，米兰圣诞树的根",
-        "age_h": 62.8
+        "age_h": 51.2
       }
     ]
   },
   "football_hits": [
     {
-      "word": "国家队ETF持仓约1.53万亿",
+      "word": "小鬼在浙江当了一回电竞队长",
+      "rank": 31,
+      "heat": 170294,
+      "source": "weibo",
+      "kind": "board",
+      "url": "",
+      "published_at": "",
+      "entities": [
+        "浙江队"
+      ]
+    },
+    {
+      "word": "国家队持仓家底披露",
       "rank": 45,
       "heat": 0,
       "source": "baidu",
@@ -94,28 +98,6 @@
       "entities": []
     }
   ],
-  "candidates": [
-    {
-      "word": "斯基拉：国米未来几个月将决定是否激活祖贝雷克续约选项意甲1 评",
-      "rank": 8,
-      "heat": 0,
-      "source": "dongqiudi",
-      "entities": [
-        "国际米兰"
-      ],
-      "support": [
-        {
-          "title": "斯基拉：国米未来几个月将决定是否激活祖贝雷克续约选项意甲1 评",
-          "url": "https://www.dongqiudi.com/articles/6787232.html",
-          "source": "dongqiudi"
-        }
-      ],
-      "event_key": "国际米兰#contract",
-      "providers": [
-        "dongqiudi"
-      ],
-      "channel": "media"
-    }
-  ],
+  "candidates": [],
   "note": "热搜词只作选题线索；候选必须带支撑报道才会被产出。football_hits 是榜单的足球切片，用于事后核对「今天到底热了什么」。"
 }

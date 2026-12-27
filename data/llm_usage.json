@@ -4,10 +4,10 @@
     "prompt_tokens": 7379,
     "completion_tokens": 7722,
     "total_tokens": 323063,
-    "fail_streak": 1,
+    "fail_streak": 3,
     "free_quota_pct": 69.1,
     "free_quota_expires_at": "2027-08-11 11:04:10",
-    "last_fail_at": "2026-12-27T13:21:00+08:00",
+    "last_fail_at": "2026-12-27T19:07:36+08:00",
     "quota_synced_at": "2026-12-04 15:19:22",
     "free_quota_total_tokens": 1000000
   },
@@ -38,10 +38,10 @@
     "prompt_tokens": 7335,
     "completion_tokens": 2048,
     "total_tokens": 136383,
-    "fail_streak": 23,
+    "fail_streak": 25,
     "free_quota_pct": 87.3,
     "free_quota_expires_at": "2027-09-14 09:24:30",
-    "last_fail_at": "2026-12-27T13:22:05+08:00",
+    "last_fail_at": "2026-12-27T19:07:58+08:00",
     "quota_synced_at": "2026-12-04 15:19:22",
     "free_quota_total_tokens": 1000000
   },
@@ -173,12 +173,12 @@
     "prompt_tokens": 5826,
     "completion_tokens": 2010,
     "total_tokens": 67836,
-    "fail_streak": 0,
+    "fail_streak": 2,
     "free_quota_pct": 94.0,
     "free_quota_expires_at": "2027-10-26 09:32:41",
     "quota_synced_at": "2026-12-04 15:19:22",
     "free_quota_total_tokens": 1000000,
-    "last_fail_at": "2026-12-27T13:19:31+08:00"
+    "last_fail_at": "2026-12-27T19:06:52+08:00"
   },
   "kimi-k3.1-pro-highspeed": {
     "prompt_tokens": 33396,
