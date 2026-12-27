@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-27",
-  "generated_at": "2026-12-27 19:07:59",
-  "board_total": 125,
+  "generated_at": "2026-12-27 19:29:08",
+  "board_total": 126,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 3.39
+        "elapsed_s": 4.32
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 52,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.21
+        "elapsed_s": 0.82
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.58
+        "elapsed_s": 0.73
       },
       "tieba": {
         "status": "ok",
         "count": 24,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.66
+        "elapsed_s": 0.89
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,26 +70,14 @@
     "stale_samples": [
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 51.2
+        "age_h": 51.6
       }
     ]
   },
   "football_hits": [
     {
-      "word": "小鬼在浙江当了一回电竞队长",
-      "rank": 31,
-      "heat": 170294,
-      "source": "weibo",
-      "kind": "board",
-      "url": "",
-      "published_at": "",
-      "entities": [
-        "浙江队"
-      ]
-    },
-    {
       "word": "国家队持仓家底披露",
-      "rank": 45,
+      "rank": 48,
       "heat": 0,
       "source": "baidu",
       "kind": "board",
@@ -98,6 +86,28 @@
       "entities": []
     }
   ],
-  "candidates": [],
+  "candidates": [
+    {
+      "word": "西班牙六台：丹尼尔-马丁内斯接近加盟奥萨苏纳西甲",
+      "rank": 9,
+      "heat": 0,
+      "source": "dongqiudi",
+      "entities": [
+        "奥萨苏纳"
+      ],
+      "support": [
+        {
+          "title": "西班牙六台：丹尼尔-马丁内斯接近加盟奥萨苏纳西甲",
+          "url": "https://www.dongqiudi.com/articles/6787768.html",
+          "source": "dongqiudi"
+        }
+      ],
+      "event_key": "奥萨苏纳#transfer",
+      "providers": [
+        "dongqiudi"
+      ],
+      "channel": "media"
+    }
+  ],
   "note": "热搜词只作选题线索；候选必须带支撑报道才会被产出。football_hits 是榜单的足球切片，用于事后核对「今天到底热了什么」。"
 }
