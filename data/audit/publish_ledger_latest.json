@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26 11:13:14",
-  "batch_filter": "evening",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27 05:25:05",
+  "batch_filter": "noon",
   "counts": {
     "total": 1,
     "published": 1,
@@ -31,7 +31,7 @@
     "available": true,
     "reason": "",
     "scope": "day_cumulative",
-    "path": "/home/runner/work/_temp/output/2026-12-26/metadata.json",
+    "path": "/home/runner/work/_temp/output/2026-12-27/metadata.json",
     "drafts": 1,
     "dropped_compliance": 0,
     "draft_total": 1,
@@ -44,10 +44,10 @@
   },
   "records": [
     {
-      "title": "莱万特右后卫闹人荒：托利安伤缺5场，纳乔-佩雷斯又停赛",
+      "title": "没想到国际米兰握着续约选项，祖贝雷克续约却卡住了",
       "slug": "",
-      "batch_name": "晚间",
-      "platform_id": "7723568964538647055",
+      "batch_name": "午间",
+      "platform_id": "7723850330168951347",
       "reason": "",
       "images": 3,
       "status": "published"
