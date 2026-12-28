@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-28",
-  "generated_at": "2026-12-28 13:47:43",
-  "board_total": 124,
+  "generated_at": "2026-12-28 19:20:27",
+  "board_total": 127,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.38
+        "elapsed_s": 2.34
       },
       "weibo": {
         "status": "ok",
         "count": 52,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 0.93
+        "elapsed_s": 1.01
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 6.37
+        "elapsed_s": 1.27
       },
       "tieba": {
         "status": "ok",
-        "count": 22,
+        "count": 25,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.09
+        "elapsed_s": 1.13
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,30 +70,42 @@
     "stale_samples": [
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 38.3
+        "age_h": 43.9
       },
       {
         "title": "恩佐染红，托雷斯第106分钟绝杀！西班牙1比0阿根廷夺冠",
-        "age_h": 38.0
+        "age_h": 43.6
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 69.9
+        "age_h": 75.5
       }
     ]
   },
-  "football_hits": [
+  "football_hits": [],
+  "candidates": [
     {
-      "word": "蒋梦婕自曝25岁掏光积蓄解约",
-      "rank": 37,
+      "word": "铃木彩艳触球70次零封利兹联，创加盟维拉后新高英超1 评",
+      "rank": 8,
       "heat": 0,
-      "source": "baidu",
-      "kind": "board",
-      "url": "",
-      "published_at": "",
-      "entities": []
+      "source": "dongqiudi",
+      "entities": [
+        "利兹联",
+        "阿斯顿维拉"
+      ],
+      "support": [
+        {
+          "title": "铃木彩艳触球70次零封利兹联，创加盟维拉后新高英超1 评",
+          "url": "https://www.dongqiudi.com/articles/6790110.html",
+          "source": "dongqiudi"
+        }
+      ],
+      "event_key": "利兹联|阿斯顿维拉#transfer",
+      "providers": [
+        "dongqiudi"
+      ],
+      "channel": "media"
     }
   ],
-  "candidates": [],
   "note": "热搜词只作选题线索；候选必须带支撑报道才会被产出。football_hits 是榜单的足球切片，用于事后核对「今天到底热了什么」。"
 }
