@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-28",
-  "generated_at": "2026-12-28 19:20:27",
-  "board_total": 127,
+  "generated_at": "2026-12-28 19:36:43",
+  "board_total": 126,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 2.34
+        "elapsed_s": 1.72
       },
       "weibo": {
         "status": "ok",
-        "count": 52,
+        "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.01
+        "elapsed_s": 1.1
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.27
+        "elapsed_s": 6.32
       },
       "tieba": {
         "status": "ok",
         "count": 25,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.13
+        "elapsed_s": 1.51
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,37 +70,38 @@
     "stale_samples": [
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 43.9
+        "age_h": 44.1
       },
       {
         "title": "恩佐染红，托雷斯第106分钟绝杀！西班牙1比0阿根廷夺冠",
-        "age_h": 43.6
+        "age_h": 43.8
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 75.5
+        "age_h": 75.7
       }
     ]
   },
   "football_hits": [],
   "candidates": [
     {
-      "word": "铃木彩艳触球70次零封利兹联，创加盟维拉后新高英超1 评",
-      "rank": 8,
+      "word": "那不勒斯冬窗酝酿大清洗，卢卡赴热那亚、德布劳内接近离队意甲",
+      "rank": 7,
       "heat": 0,
       "source": "dongqiudi",
       "entities": [
-        "利兹联",
-        "阿斯顿维拉"
+        "那不勒斯",
+        "德布劳内",
+        "热那亚"
       ],
       "support": [
         {
-          "title": "铃木彩艳触球70次零封利兹联，创加盟维拉后新高英超1 评",
-          "url": "https://www.dongqiudi.com/articles/6790110.html",
+          "title": "那不勒斯冬窗酝酿大清洗，卢卡赴热那亚、德布劳内接近离队意甲",
+          "url": "https://www.dongqiudi.com/articles/6790146.html",
           "source": "dongqiudi"
         }
       ],
-      "event_key": "利兹联|阿斯顿维拉#transfer",
+      "event_key": "德布劳内|热那亚|那不勒斯#transfer",
       "providers": [
         "dongqiudi"
       ],
