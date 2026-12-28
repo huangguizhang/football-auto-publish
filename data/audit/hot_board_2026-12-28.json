@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-28",
-  "generated_at": "2026-12-28 09:47:49",
-  "board_total": 127,
+  "generated_at": "2026-12-28 13:35:13",
+  "board_total": 124,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.74
+        "elapsed_s": 3.18
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 52,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.21
+        "elapsed_s": 1.24
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.02
+        "elapsed_s": 1.27
       },
       "tieba": {
         "status": "ok",
-        "count": 26,
+        "count": 22,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.67
+        "elapsed_s": 1.37
       },
       "sina_sports": {
         "status": "disabled",
@@ -65,39 +65,52 @@
       }
     },
     "errors": [],
-    "stale_dropped": 2,
+    "stale_dropped": 3,
     "unknown_time": 8,
     "stale_samples": [
       {
-        "title": "足球这一年太疯狂，8分钟完整复盘2026世界足坛！",
-        "age_h": 40.9
+        "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
+        "age_h": 38.1
+      },
+      {
+        "title": "恩佐染红，托雷斯第106分钟绝杀！西班牙1比0阿根廷夺冠",
+        "age_h": 37.8
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 65.9
+        "age_h": 69.7
       }
     ]
   },
-  "football_hits": [],
+  "football_hits": [
+    {
+      "word": "蒋梦婕自曝25岁掏光积蓄解约",
+      "rank": 36,
+      "heat": 0,
+      "source": "baidu",
+      "kind": "board",
+      "url": "",
+      "published_at": "",
+      "entities": []
+    }
+  ],
   "candidates": [
     {
-      "word": "剑南春｜切尔西3-1考文垂，若昂-佩德罗戴帽后伤退，大马丁神扑英超6814 评",
-      "rank": 3,
+      "word": "官方：FC首尔与中场李承模续约，将继续携手金基东五洲",
+      "rank": 4,
       "heat": 0,
       "source": "dongqiudi",
       "entities": [
-        "切尔西",
-        "考文垂",
-        "佩德罗"
+        "首尔FC"
       ],
       "support": [
         {
-          "title": "剑南春｜切尔西3-1考文垂，若昂-佩德罗戴帽后伤退，大马丁神扑英超6814 评",
-          "url": "https://www.dongqiudi.com/articles/6788268.html",
+          "title": "官方：FC首尔与中场李承模续约，将继续携手金基东五洲",
+          "url": "https://www.dongqiudi.com/articles/6789566.html",
           "source": "dongqiudi"
         }
       ],
-      "event_key": "佩德罗|切尔西|考文垂#injury",
+      "event_key": "首尔FC#contract",
       "providers": [
         "dongqiudi"
       ],
