@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-29",
-  "generated_at": "2026-12-29 14:06:32",
-  "board_total": 131,
+  "generated_at": "2026-12-29 14:14:39",
+  "board_total": 132,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.45
+        "elapsed_s": 1.55
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 52,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 0.83
+        "elapsed_s": 1.05
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.66
+        "elapsed_s": 0.59
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.17
+        "elapsed_s": 1.56
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,26 +70,26 @@
     "stale_samples": [
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 62.6
+        "age_h": 62.8
       },
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 48.1
+        "age_h": 48.2
       },
       {
         "title": "恩佐染红，托雷斯第106分钟绝杀！西班牙1比0阿根廷夺冠",
-        "age_h": 62.3
+        "age_h": 62.5
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 94.2
+        "age_h": 94.4
       }
     ]
   },
   "football_hits": [
     {
       "word": "古巴军事设施遭美打击前后卫星照曝光",
-      "rank": 21,
+      "rank": 10,
       "heat": 0,
       "source": "baidu",
       "kind": "board",
@@ -101,7 +101,7 @@
   "candidates": [
     {
       "word": "西媒：塞维利亚中卫卡斯特林续约停滞，正考虑其他报价西甲",
-      "rank": 8,
+      "rank": 13,
       "heat": 0,
       "source": "dongqiudi",
       "entities": [
