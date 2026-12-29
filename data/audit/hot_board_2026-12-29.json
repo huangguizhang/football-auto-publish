@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-29",
-  "generated_at": "2026-12-29 14:14:39",
-  "board_total": 132,
+  "generated_at": "2026-12-29 19:22:13",
+  "board_total": 131,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.55
+        "elapsed_s": 1.74
       },
       "weibo": {
         "status": "ok",
-        "count": 52,
+        "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.05
+        "elapsed_s": 1.22
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.59
+        "elapsed_s": 0.62
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.56
+        "elapsed_s": 1.64
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,51 +70,40 @@
     "stale_samples": [
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 62.8
+        "age_h": 67.9
       },
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 48.2
+        "age_h": 53.4
       },
       {
         "title": "恩佐染红，托雷斯第106分钟绝杀！西班牙1比0阿根廷夺冠",
-        "age_h": 62.5
+        "age_h": 67.6
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 94.4
+        "age_h": 99.5
       }
     ]
   },
-  "football_hits": [
-    {
-      "word": "古巴军事设施遭美打击前后卫星照曝光",
-      "rank": 10,
-      "heat": 0,
-      "source": "baidu",
-      "kind": "board",
-      "url": "",
-      "published_at": "",
-      "entities": []
-    }
-  ],
+  "football_hits": [],
   "candidates": [
     {
-      "word": "西媒：塞维利亚中卫卡斯特林续约停滞，正考虑其他报价西甲",
-      "rank": 13,
+      "word": "西甲每体：巴萨弃100万欧买断费尔南德斯，现解约金3500万",
+      "rank": 1,
       "heat": 0,
       "source": "dongqiudi",
       "entities": [
-        "塞维利亚"
+        "巴萨"
       ],
       "support": [
         {
-          "title": "西媒：塞维利亚中卫卡斯特林续约停滞，正考虑其他报价西甲",
-          "url": "https://www.dongqiudi.com/articles/6792191.html",
+          "title": "西甲每体：巴萨弃100万欧买断费尔南德斯，现解约金3500万",
+          "url": "https://www.dongqiudi.com/articles/6792758.html",
           "source": "dongqiudi"
         }
       ],
-      "event_key": "塞维利亚#contract",
+      "event_key": "巴萨#transfer",
       "providers": [
         "dongqiudi"
       ],
