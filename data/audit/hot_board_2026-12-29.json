@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-29",
-  "generated_at": "2026-12-29 19:22:13",
+  "generated_at": "2026-12-29 19:33:39",
   "board_total": 131,
   "diag": {
     "providers": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.74
+        "elapsed_s": 1.63
       },
       "weibo": {
         "status": "ok",
         "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.22
+        "elapsed_s": 1.1
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.62
+        "elapsed_s": 0.47
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.64
+        "elapsed_s": 1.46
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,40 +70,41 @@
     "stale_samples": [
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 67.9
+        "age_h": 68.1
       },
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 53.4
+        "age_h": 53.6
       },
       {
         "title": "恩佐染红，托雷斯第106分钟绝杀！西班牙1比0阿根廷夺冠",
-        "age_h": 67.6
+        "age_h": 67.8
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 99.5
+        "age_h": 99.7
       }
     ]
   },
   "football_hits": [],
   "candidates": [
     {
-      "word": "西甲每体：巴萨弃100万欧买断费尔南德斯，现解约金3500万",
-      "rank": 1,
+      "word": "米体：多纳鲁马愿意转会国米，但需降薪且冬窗难行意甲",
+      "rank": 2,
       "heat": 0,
       "source": "dongqiudi",
       "entities": [
-        "巴萨"
+        "多纳鲁马",
+        "国际米兰"
       ],
       "support": [
         {
-          "title": "西甲每体：巴萨弃100万欧买断费尔南德斯，现解约金3500万",
-          "url": "https://www.dongqiudi.com/articles/6792758.html",
+          "title": "米体：多纳鲁马愿意转会国米，但需降薪且冬窗难行意甲",
+          "url": "https://www.dongqiudi.com/articles/6792794.html",
           "source": "dongqiudi"
         }
       ],
-      "event_key": "巴萨#transfer",
+      "event_key": "国际米兰|多纳鲁马#transfer",
       "providers": [
         "dongqiudi"
       ],
