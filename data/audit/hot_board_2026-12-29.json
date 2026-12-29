@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-29",
-  "generated_at": "2026-12-29 10:59:24",
-  "board_total": 129,
+  "generated_at": "2026-12-29 14:06:32",
+  "board_total": 131,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.59
+        "elapsed_s": 1.45
       },
       "weibo": {
         "status": "ok",
-        "count": 50,
+        "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.19
+        "elapsed_s": 0.83
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.06
+        "elapsed_s": 0.66
       },
       "tieba": {
         "status": "ok",
-        "count": 29,
+        "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.64
+        "elapsed_s": 1.17
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,44 +70,56 @@
     "stale_samples": [
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 59.5
+        "age_h": 62.6
       },
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 45.0
+        "age_h": 48.1
       },
       {
         "title": "恩佐染红，托雷斯第106分钟绝杀！西班牙1比0阿根廷夺冠",
-        "age_h": 59.2
+        "age_h": 62.3
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 91.1
+        "age_h": 94.2
       }
     ]
   },
   "football_hits": [
     {
       "word": "古巴军事设施遭美打击前后卫星照曝光",
-      "rank": 36,
+      "rank": 21,
       "heat": 0,
       "source": "baidu",
       "kind": "board",
       "url": "",
       "published_at": "",
       "entities": []
-    },
-    {
-      "word": "立陶宛博主钻过境免签空子被遣返",
-      "rank": 37,
-      "heat": 181217,
-      "source": "weibo",
-      "kind": "board",
-      "url": "",
-      "published_at": "",
-      "entities": []
     }
   ],
-  "candidates": [],
+  "candidates": [
+    {
+      "word": "西媒：塞维利亚中卫卡斯特林续约停滞，正考虑其他报价西甲",
+      "rank": 8,
+      "heat": 0,
+      "source": "dongqiudi",
+      "entities": [
+        "塞维利亚"
+      ],
+      "support": [
+        {
+          "title": "西媒：塞维利亚中卫卡斯特林续约停滞，正考虑其他报价西甲",
+          "url": "https://www.dongqiudi.com/articles/6792191.html",
+          "source": "dongqiudi"
+        }
+      ],
+      "event_key": "塞维利亚#contract",
+      "providers": [
+        "dongqiudi"
+      ],
+      "channel": "media"
+    }
+  ],
   "note": "热搜词只作选题线索；候选必须带支撑报道才会被产出。football_hits 是榜单的足球切片，用于事后核对「今天到底热了什么」。"
 }
