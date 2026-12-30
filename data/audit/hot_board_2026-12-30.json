@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-30",
-  "generated_at": "2026-12-30 13:41:27",
-  "board_total": 131,
+  "generated_at": "2026-12-30 19:14:53",
+  "board_total": 132,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.42
+        "elapsed_s": 1.69
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 52,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.02
+        "elapsed_s": 1.21
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.77
+        "elapsed_s": 0.76
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.39
+        "elapsed_s": 3.3
       },
       "sina_sports": {
         "status": "disabled",
@@ -65,39 +65,58 @@
       }
     },
     "errors": [],
-    "stale_dropped": 4,
+    "stale_dropped": 3,
     "unknown_time": 8,
     "stale_samples": [
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 71.7
-      },
-      {
-        "title": "恩佐染红，托雷斯第106分钟绝杀！西班牙1比0阿根廷夺冠",
-        "age_h": 85.9
+        "age_h": 77.2
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 117.8
+        "age_h": 123.4
       },
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 86.2
+        "age_h": 91.8
       }
     ]
   },
   "football_hits": [
     {
-      "word": "EXO解约时间线",
-      "rank": 35,
-      "heat": 219767,
-      "source": "weibo",
+      "word": "马宁任中国足协裁判委员会主任",
+      "rank": 21,
+      "heat": 0,
+      "source": "baidu",
       "kind": "board",
       "url": "",
       "published_at": "",
       "entities": []
     }
   ],
-  "candidates": [],
+  "candidates": [
+    {
+      "word": "全市场：若多纳鲁马加盟国米，何塞普-马丁内斯或离队意甲3 评",
+      "rank": 12,
+      "heat": 0,
+      "source": "dongqiudi",
+      "entities": [
+        "多纳鲁马",
+        "国际米兰"
+      ],
+      "support": [
+        {
+          "title": "全市场：若多纳鲁马加盟国米，何塞普-马丁内斯或离队意甲3 评",
+          "url": "https://www.dongqiudi.com/articles/6795268.html",
+          "source": "dongqiudi"
+        }
+      ],
+      "event_key": "国际米兰|多纳鲁马#transfer",
+      "providers": [
+        "dongqiudi"
+      ],
+      "channel": "media"
+    }
+  ],
   "note": "热搜词只作选题线索；候选必须带支撑报道才会被产出。football_hits 是榜单的足球切片，用于事后核对「今天到底热了什么」。"
 }
