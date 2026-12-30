@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-30",
-  "generated_at": "2026-12-30 09:47:56",
-  "board_total": 129,
+  "generated_at": "2026-12-30 13:24:02",
+  "board_total": 130,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.45
+        "elapsed_s": 1.74
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.2
+        "elapsed_s": 1.17
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.92
+        "elapsed_s": 0.63
       },
       "tieba": {
         "status": "ok",
-        "count": 28,
+        "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 3.24
+        "elapsed_s": 1.8
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,27 +70,27 @@
     "stale_samples": [
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 67.8
+        "age_h": 71.4
       },
       {
         "title": "恩佐染红，托雷斯第106分钟绝杀！西班牙1比0阿根廷夺冠",
-        "age_h": 82.0
+        "age_h": 85.6
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 113.9
+        "age_h": 117.5
       },
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 82.3
+        "age_h": 85.9
       }
     ]
   },
   "football_hits": [
     {
-      "word": "追梦格林 买断",
-      "rank": 34,
-      "heat": 271712,
+      "word": "EXO解约时间线",
+      "rank": 33,
+      "heat": 249138,
       "source": "weibo",
       "kind": "board",
       "url": "",
