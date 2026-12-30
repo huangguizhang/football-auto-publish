@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-30",
-  "generated_at": "2026-12-30 19:14:53",
-  "board_total": 132,
+  "generated_at": "2026-12-30 19:28:37",
+  "board_total": 131,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.69
+        "elapsed_s": 1.99
       },
       "weibo": {
         "status": "ok",
-        "count": 52,
+        "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.21
+        "elapsed_s": 0.84
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.76
+        "elapsed_s": 1.23
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 3.3
+        "elapsed_s": 1.22
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,15 +70,15 @@
     "stale_samples": [
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 77.2
+        "age_h": 77.5
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 123.4
+        "age_h": 123.6
       },
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 91.8
+        "age_h": 92.0
       }
     ]
   },
@@ -92,31 +92,18 @@
       "url": "",
       "published_at": "",
       "entities": []
-    }
-  ],
-  "candidates": [
+    },
     {
-      "word": "全市场：若多纳鲁马加盟国米，何塞普-马丁内斯或离队意甲3 评",
-      "rank": 12,
-      "heat": 0,
-      "source": "dongqiudi",
-      "entities": [
-        "多纳鲁马",
-        "国际米兰"
-      ],
-      "support": [
-        {
-          "title": "全市场：若多纳鲁马加盟国米，何塞普-马丁内斯或离队意甲3 评",
-          "url": "https://www.dongqiudi.com/articles/6795268.html",
-          "source": "dongqiudi"
-        }
-      ],
-      "event_key": "国际米兰|多纳鲁马#transfer",
-      "providers": [
-        "dongqiudi"
-      ],
-      "channel": "media"
+      "word": "国家队出手了",
+      "rank": 35,
+      "heat": 134781,
+      "source": "weibo",
+      "kind": "board",
+      "url": "",
+      "published_at": "",
+      "entities": []
     }
   ],
+  "candidates": [],
   "note": "热搜词只作选题线索；候选必须带支撑报道才会被产出。football_hits 是榜单的足球切片，用于事后核对「今天到底热了什么」。"
 }
