@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "generated_at": "2026-12-31 19:16:55",
+  "generated_at": "2026-12-31 19:32:04",
   "board_total": 126,
   "diag": {
     "providers": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.57
+        "elapsed_s": 1.58
       },
       "weibo": {
         "status": "ok",
         "count": 52,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 0.95
+        "elapsed_s": 1.12
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.88
+        "elapsed_s": 0.93
       },
       "tieba": {
         "status": "ok",
         "count": 24,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.67
+        "elapsed_s": 1.51
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,41 +70,41 @@
     "stale_samples": [
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 101.3
+        "age_h": 101.5
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 147.4
+        "age_h": 147.6
       },
       {
         "title": "一脚倒钩，让尤文主场为他鼓掌！C罗欧冠名场面",
-        "age_h": 46.1
+        "age_h": 46.4
       },
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 115.8
+        "age_h": 116.1
       }
     ]
   },
   "football_hits": [],
   "candidates": [
     {
-      "word": "泽奇埃尔：今年夏天差点加盟里尔，当时在费耶诺德看不到前景法甲五洲",
-      "rank": 10,
+      "word": "每体：米格尔-罗曼曾拒拉科加盟塞尔塔B队，望在德比复出西甲",
+      "rank": 13,
       "heat": 0,
       "source": "dongqiudi",
       "entities": [
-        "费耶诺德",
-        "里尔"
+        "塞尔塔",
+        "拉科鲁尼亚"
       ],
       "support": [
         {
-          "title": "泽奇埃尔：今年夏天差点加盟里尔，当时在费耶诺德看不到前景法甲五洲",
-          "url": "https://www.dongqiudi.com/articles/6798160.html",
+          "title": "每体：米格尔-罗曼曾拒拉科加盟塞尔塔B队，望在德比复出西甲",
+          "url": "https://www.dongqiudi.com/articles/6798188.html",
           "source": "dongqiudi"
         }
       ],
-      "event_key": "费耶诺德|里尔#transfer",
+      "event_key": "塞尔塔|拉科鲁尼亚#transfer",
       "providers": [
         "dongqiudi"
       ],
