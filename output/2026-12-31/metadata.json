@@ -1,8 +1,11 @@
 {
   "batches_generated": [
-    "morning"
+    "morning",
+    "noon"
   ],
-  "last_batch": "morning",
-  "last_updated": "2026-12-31 09:48:47",
-  "total_articles": 0
+  "last_batch": "noon",
+  "last_updated": "2026-12-31 13:25:31",
+  "total_articles": 0,
+  "articles": [],
+  "batches_completed": []
 }
