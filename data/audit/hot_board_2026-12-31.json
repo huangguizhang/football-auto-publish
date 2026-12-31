@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "generated_at": "2026-12-31 13:41:35",
-  "board_total": 129,
+  "generated_at": "2026-12-31 19:16:55",
+  "board_total": 126,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.52
+        "elapsed_s": 1.57
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 52,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.03
+        "elapsed_s": 0.95
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.36
+        "elapsed_s": 0.88
       },
       "tieba": {
         "status": "ok",
-        "count": 28,
+        "count": 24,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.48
+        "elapsed_s": 1.67
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,40 +70,41 @@
     "stale_samples": [
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 95.7
+        "age_h": 101.3
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 141.8
+        "age_h": 147.4
       },
       {
         "title": "一脚倒钩，让尤文主场为他鼓掌！C罗欧冠名场面",
-        "age_h": 40.5
+        "age_h": 46.1
       },
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 110.2
+        "age_h": 115.8
       }
     ]
   },
   "football_hits": [],
   "candidates": [
     {
-      "word": "韩媒独家：首尔核心中卫亚赞-阿拉伯接近转会大阪钢巴五洲",
-      "rank": 3,
+      "word": "泽奇埃尔：今年夏天差点加盟里尔，当时在费耶诺德看不到前景法甲五洲",
+      "rank": 10,
       "heat": 0,
       "source": "dongqiudi",
       "entities": [
-        "首尔FC"
+        "费耶诺德",
+        "里尔"
       ],
       "support": [
         {
-          "title": "韩媒独家：首尔核心中卫亚赞-阿拉伯接近转会大阪钢巴五洲",
-          "url": "https://www.dongqiudi.com/articles/6797574.html",
+          "title": "泽奇埃尔：今年夏天差点加盟里尔，当时在费耶诺德看不到前景法甲五洲",
+          "url": "https://www.dongqiudi.com/articles/6798160.html",
           "source": "dongqiudi"
         }
       ],
-      "event_key": "首尔FC#transfer",
+      "event_key": "费耶诺德|里尔#transfer",
       "providers": [
         "dongqiudi"
       ],
