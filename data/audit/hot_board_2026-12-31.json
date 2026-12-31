@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "generated_at": "2026-12-31 13:24:40",
+  "generated_at": "2026-12-31 13:41:35",
   "board_total": 129,
   "diag": {
     "providers": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 2.73
+        "elapsed_s": 1.52
       },
       "weibo": {
         "status": "ok",
         "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 0.97
+        "elapsed_s": 1.03
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.81
+        "elapsed_s": 1.36
       },
       "tieba": {
         "status": "ok",
         "count": 28,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.52
+        "elapsed_s": 1.48
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,27 +70,27 @@
     "stale_samples": [
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 95.4
+        "age_h": 95.7
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 141.5
+        "age_h": 141.8
       },
       {
         "title": "一脚倒钩，让尤文主场为他鼓掌！C罗欧冠名场面",
-        "age_h": 40.2
+        "age_h": 40.5
       },
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 109.9
+        "age_h": 110.2
       }
     ]
   },
   "football_hits": [],
   "candidates": [
     {
-      "word": "官方：首尔衣恋与24岁后腰尹石柱完成续约五洲",
-      "rank": 6,
+      "word": "韩媒独家：首尔核心中卫亚赞-阿拉伯接近转会大阪钢巴五洲",
+      "rank": 3,
       "heat": 0,
       "source": "dongqiudi",
       "entities": [
@@ -98,12 +98,12 @@
       ],
       "support": [
         {
-          "title": "官方：首尔衣恋与24岁后腰尹石柱完成续约五洲",
-          "url": "https://www.dongqiudi.com/articles/6797551.html",
+          "title": "韩媒独家：首尔核心中卫亚赞-阿拉伯接近转会大阪钢巴五洲",
+          "url": "https://www.dongqiudi.com/articles/6797574.html",
           "source": "dongqiudi"
         }
       ],
-      "event_key": "首尔FC#contract",
+      "event_key": "首尔FC#transfer",
       "providers": [
         "dongqiudi"
       ],
