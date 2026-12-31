@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "generated_at": "2026-12-31 09:47:19",
-  "board_total": 131,
+  "generated_at": "2026-12-31 13:24:40",
+  "board_total": 129,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,25 +10,25 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 2.89
+        "elapsed_s": 2.73
       },
       "weibo": {
         "status": "ok",
         "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 0.95
+        "elapsed_s": 0.97
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.45
+        "elapsed_s": 0.81
       },
       "tieba": {
         "status": "ok",
-        "count": 30,
+        "count": 28,
         "kind": "ugc",
         "tier": "P0",
         "elapsed_s": 1.52
@@ -70,40 +70,40 @@
     "stale_samples": [
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 91.8
+        "age_h": 95.4
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 137.9
+        "age_h": 141.5
       },
       {
         "title": "一脚倒钩，让尤文主场为他鼓掌！C罗欧冠名场面",
-        "age_h": 36.6
+        "age_h": 40.2
       },
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 106.3
+        "age_h": 109.9
       }
     ]
   },
   "football_hits": [],
   "candidates": [
     {
-      "word": "官方：37岁老将池忠国与北京国安合同到期，球员选择退役中超22 评",
-      "rank": 11,
+      "word": "官方：首尔衣恋与24岁后腰尹石柱完成续约五洲",
+      "rank": 6,
       "heat": 0,
       "source": "dongqiudi",
       "entities": [
-        "北京国安"
+        "首尔FC"
       ],
       "support": [
         {
-          "title": "官方：37岁老将池忠国与北京国安合同到期，球员选择退役中超22 评",
-          "url": "https://www.dongqiudi.com/articles/6797304.html",
+          "title": "官方：首尔衣恋与24岁后腰尹石柱完成续约五洲",
+          "url": "https://www.dongqiudi.com/articles/6797551.html",
           "source": "dongqiudi"
         }
       ],
-      "event_key": "北京国安#retire",
+      "event_key": "首尔FC#contract",
       "providers": [
         "dongqiudi"
       ],
