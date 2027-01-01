@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "generated_at": "2027-01-01 09:41:56",
-  "board_total": 125,
+  "generated_at": "2027-01-01 09:54:21",
+  "board_total": 126,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.44
+        "elapsed_s": 1.25
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 52,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.23
+        "elapsed_s": 1.02
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.08
+        "elapsed_s": 0.89
       },
       "tieba": {
         "status": "ok",
         "count": 24,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 2.83
+        "elapsed_s": 1.19
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,26 +70,26 @@
     "stale_samples": [
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 115.7
+        "age_h": 115.9
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 161.8
+        "age_h": 162.0
       },
       {
         "title": "一脚倒钩，让尤文主场为他鼓掌！C罗欧冠名场面",
-        "age_h": 60.5
+        "age_h": 60.7
       },
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 130.2
+        "age_h": 130.4
       }
     ]
   },
   "football_hits": [],
   "candidates": [
     {
-      "word": "加盟中日德兰倒计时！浙江跟队：王钰栋明日启程前往丹麦中超五洲532 评",
+      "word": "加盟中日德兰倒计时！浙江跟队：王钰栋明日启程前往丹麦中超五洲560 评",
       "rank": 2,
       "heat": 0,
       "source": "dongqiudi",
@@ -98,7 +98,7 @@
       ],
       "support": [
         {
-          "title": "加盟中日德兰倒计时！浙江跟队：王钰栋明日启程前往丹麦中超五洲532 评",
+          "title": "加盟中日德兰倒计时！浙江跟队：王钰栋明日启程前往丹麦中超五洲560 评",
           "url": "https://www.dongqiudi.com/articles/6799721.html",
           "source": "dongqiudi"
         }
