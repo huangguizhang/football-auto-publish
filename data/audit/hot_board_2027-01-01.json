@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "generated_at": "2027-01-01 19:17:55",
+  "generated_at": "2027-01-01 19:31:00",
   "board_total": 129,
   "diag": {
     "providers": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 2.12
+        "elapsed_s": 3.22
       },
       "weibo": {
         "status": "ok",
         "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.09
+        "elapsed_s": 0.83
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.22
+        "elapsed_s": 1.36
       },
       "tieba": {
         "status": "ok",
         "count": 28,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.33
+        "elapsed_s": 2.18
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,19 +70,19 @@
     "stale_samples": [
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 125.3
+        "age_h": 125.5
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 171.4
+        "age_h": 171.6
       },
       {
         "title": "一脚倒钩，让尤文主场为他鼓掌！C罗欧冠名场面",
-        "age_h": 70.1
+        "age_h": 70.3
       },
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 139.8
+        "age_h": 140.0
       }
     ]
   },
@@ -99,8 +99,8 @@
     },
     {
       "word": "央视复播西甲",
-      "rank": 30,
-      "heat": 197619,
+      "rank": 50,
+      "heat": 146162,
       "source": "weibo",
       "kind": "board",
       "url": "",
