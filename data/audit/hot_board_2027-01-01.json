@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "generated_at": "2027-01-01 13:46:05",
+  "generated_at": "2027-01-01 19:17:55",
   "board_total": 129,
   "diag": {
     "providers": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.33
+        "elapsed_s": 2.12
       },
       "weibo": {
         "status": "ok",
-        "count": 52,
+        "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 0.93
+        "elapsed_s": 1.09
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.32
+        "elapsed_s": 1.22
       },
       "tieba": {
         "status": "ok",
-        "count": 27,
+        "count": 28,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.3
+        "elapsed_s": 1.33
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,40 +70,63 @@
     "stale_samples": [
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 119.8
+        "age_h": 125.3
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 165.9
+        "age_h": 171.4
       },
       {
         "title": "一脚倒钩，让尤文主场为他鼓掌！C罗欧冠名场面",
-        "age_h": 64.6
+        "age_h": 70.1
       },
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 134.3
+        "age_h": 139.8
       }
     ]
   },
-  "football_hits": [],
+  "football_hits": [
+    {
+      "word": "国足终于不是“养老院”了",
+      "rank": 7,
+      "heat": 0,
+      "source": "baidu",
+      "kind": "board",
+      "url": "",
+      "published_at": "",
+      "entities": []
+    },
+    {
+      "word": "央视复播西甲",
+      "rank": 30,
+      "heat": 197619,
+      "source": "weibo",
+      "kind": "board",
+      "url": "",
+      "published_at": "",
+      "entities": []
+    }
+  ],
   "candidates": [
     {
-      "word": "中超五洲加盟中日德兰倒计时！浙江跟队：王钰栋明日启程前往丹麦",
+      "word": "英超意甲西甲德媒：热刺、巴萨、曼联等俱乐部关注米卡塔泽，解约金7800万欧",
       "rank": 1,
       "heat": 0,
       "source": "dongqiudi",
       "entities": [
-        "浙江队"
+        "热刺",
+        "巴萨",
+        "曼联"
       ],
       "support": [
         {
-          "title": "中超五洲加盟中日德兰倒计时！浙江跟队：王钰栋明日启程前往丹麦",
-          "url": "https://www.dongqiudi.com/articles/6799721.html",
+          "title": "英超意甲西甲德媒：热刺、巴萨、曼联等俱乐部关注米卡塔泽，解约金7800万欧",
+          "url": "https://www.dongqiudi.com/articles/6800462.html",
           "source": "dongqiudi"
         }
       ],
-      "event_key": "浙江队#transfer",
+      "event_key": "巴萨|曼联|热刺#contract",
       "providers": [
         "dongqiudi"
       ],
