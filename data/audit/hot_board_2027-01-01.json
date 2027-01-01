@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "generated_at": "2027-01-01 09:54:21",
-  "board_total": 126,
+  "generated_at": "2027-01-01 13:25:59",
+  "board_total": 128,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.25
+        "elapsed_s": 3.25
       },
       "weibo": {
         "status": "ok",
-        "count": 52,
+        "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.02
+        "elapsed_s": 1.22
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 0.89
+        "elapsed_s": 1.03
       },
       "tieba": {
         "status": "ok",
-        "count": 24,
+        "count": 27,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.19
+        "elapsed_s": 3.22
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,27 +70,27 @@
     "stale_samples": [
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 115.9
+        "age_h": 119.4
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 162.0
+        "age_h": 165.5
       },
       {
         "title": "一脚倒钩，让尤文主场为他鼓掌！C罗欧冠名场面",
-        "age_h": 60.7
+        "age_h": 64.3
       },
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 130.4
+        "age_h": 134.0
       }
     ]
   },
   "football_hits": [],
   "candidates": [
     {
-      "word": "加盟中日德兰倒计时！浙江跟队：王钰栋明日启程前往丹麦中超五洲560 评",
-      "rank": 2,
+      "word": "中超五洲加盟中日德兰倒计时！浙江跟队：王钰栋明日启程前往丹麦",
+      "rank": 1,
       "heat": 0,
       "source": "dongqiudi",
       "entities": [
@@ -98,7 +98,7 @@
       ],
       "support": [
         {
-          "title": "加盟中日德兰倒计时！浙江跟队：王钰栋明日启程前往丹麦中超五洲560 评",
+          "title": "中超五洲加盟中日德兰倒计时！浙江跟队：王钰栋明日启程前往丹麦",
           "url": "https://www.dongqiudi.com/articles/6799721.html",
           "source": "dongqiudi"
         }
