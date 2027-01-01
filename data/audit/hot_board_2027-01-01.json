@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2027-01-01",
-  "generated_at": "2027-01-01 13:25:59",
-  "board_total": 128,
+  "generated_at": "2027-01-01 13:46:05",
+  "board_total": 129,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 3.25
+        "elapsed_s": 1.33
       },
       "weibo": {
         "status": "ok",
-        "count": 51,
+        "count": 52,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.22
+        "elapsed_s": 0.93
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.03
+        "elapsed_s": 1.32
       },
       "tieba": {
         "status": "ok",
         "count": 27,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 3.22
+        "elapsed_s": 1.3
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,19 +70,19 @@
     "stale_samples": [
       {
         "title": "梅西C罗同场破门！四粒进球一张红牌，巴萨2比2皇马",
-        "age_h": 119.4
+        "age_h": 119.8
       },
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 165.5
+        "age_h": 165.9
       },
       {
         "title": "一脚倒钩，让尤文主场为他鼓掌！C罗欧冠名场面",
-        "age_h": 64.3
+        "age_h": 64.6
       },
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 134.0
+        "age_h": 134.3
       }
     ]
   },
