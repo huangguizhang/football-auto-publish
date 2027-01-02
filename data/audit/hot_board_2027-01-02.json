@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 09:44:49",
+  "generated_at": "2027-01-02 13:14:10",
   "board_total": 130,
   "diag": {
     "providers": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 2.15
+        "elapsed_s": 3.08
       },
       "weibo": {
         "status": "ok",
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.15
+        "elapsed_s": 1.14
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.12
+        "elapsed_s": 1.07
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 2.39
+        "elapsed_s": 1.58
       },
       "sina_sports": {
         "status": "disabled",
@@ -65,42 +65,35 @@
       }
     },
     "errors": [],
-    "stale_dropped": 2,
+    "stale_dropped": 3,
     "unknown_time": 8,
     "stale_samples": [
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 185.9
+        "age_h": 189.3
       },
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 154.3
+        "age_h": 157.8
+      },
+      {
+        "title": "一场女队医风波，真的能让一支英超冠军走向崩塌吗？",
+        "age_h": 44.7
       }
     ]
   },
-  "football_hits": [],
-  "candidates": [
+  "football_hits": [
     {
-      "word": "德转更新陈晋一合同：与申花续约至2029年12月31日中超2 评",
-      "rank": 8,
+      "word": "王钰栋计划租借加盟丹超中日德兰",
+      "rank": 43,
       "heat": 0,
-      "source": "dongqiudi",
-      "entities": [
-        "上海申花"
-      ],
-      "support": [
-        {
-          "title": "德转更新陈晋一合同：与申花续约至2029年12月31日中超2 评",
-          "url": "https://www.dongqiudi.com/articles/6802370.html",
-          "source": "dongqiudi"
-        }
-      ],
-      "event_key": "上海申花#contract",
-      "providers": [
-        "dongqiudi"
-      ],
-      "channel": "media"
+      "source": "baidu",
+      "kind": "board",
+      "url": "",
+      "published_at": "",
+      "entities": []
     }
   ],
+  "candidates": [],
   "note": "热搜词只作选题线索；候选必须带支撑报道才会被产出。football_hits 是榜单的足球切片，用于事后核对「今天到底热了什么」。"
 }
