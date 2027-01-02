@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 13:14:10",
+  "generated_at": "2027-01-02 13:30:53",
   "board_total": 130,
   "diag": {
     "providers": {
@@ -10,14 +10,14 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 3.08
+        "elapsed_s": 1.28
       },
       "weibo": {
         "status": "ok",
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.14
+        "elapsed_s": 0.83
       },
       "dongqiudi": {
         "status": "ok",
@@ -31,7 +31,7 @@
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.58
+        "elapsed_s": 1.12
       },
       "sina_sports": {
         "status": "disabled",
@@ -70,22 +70,22 @@
     "stale_samples": [
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 189.3
+        "age_h": 189.6
       },
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 157.8
+        "age_h": 158.0
       },
       {
         "title": "一场女队医风波，真的能让一支英超冠军走向崩塌吗？",
-        "age_h": 44.7
+        "age_h": 45.0
       }
     ]
   },
   "football_hits": [
     {
       "word": "王钰栋计划租借加盟丹超中日德兰",
-      "rank": 43,
+      "rank": 42,
       "heat": 0,
       "source": "baidu",
       "kind": "board",
