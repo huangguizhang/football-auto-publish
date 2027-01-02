@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 13:30:53",
+  "generated_at": "2027-01-02 19:04:03",
   "board_total": 130,
   "diag": {
     "providers": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 1.28
+        "elapsed_s": 3.45
       },
       "weibo": {
         "status": "ok",
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 0.83
+        "elapsed_s": 0.99
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.07
+        "elapsed_s": 1.25
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.12
+        "elapsed_s": 1.5
       },
       "sina_sports": {
         "status": "disabled",
@@ -65,35 +65,42 @@
       }
     },
     "errors": [],
-    "stale_dropped": 3,
+    "stale_dropped": 2,
     "unknown_time": 8,
     "stale_samples": [
       {
         "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 189.6
+        "age_h": 195.2
       },
       {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 158.0
-      },
-      {
-        "title": "一场女队医风波，真的能让一支英超冠军走向崩塌吗？",
-        "age_h": 45.0
+        "age_h": 163.6
       }
     ]
   },
-  "football_hits": [
+  "football_hits": [],
+  "candidates": [
     {
-      "word": "王钰栋计划租借加盟丹超中日德兰",
-      "rank": 42,
+      "word": "十年四次下课，皇马为什么还要请回穆里尼奥",
+      "rank": 22,
       "heat": 0,
-      "source": "baidu",
-      "kind": "board",
-      "url": "",
-      "published_at": "",
-      "entities": []
+      "source": "dongqiudi",
+      "entities": [
+        "皇马"
+      ],
+      "support": [
+        {
+          "title": "十年四次下课，皇马为什么还要请回穆里尼奥",
+          "url": "https://www.dongqiudi.com/articles/6802956.html",
+          "source": "dongqiudi"
+        }
+      ],
+      "event_key": "皇马#coach",
+      "providers": [
+        "dongqiudi"
+      ],
+      "channel": "media"
     }
   ],
-  "candidates": [],
   "note": "热搜词只作选题线索；候选必须带支撑报道才会被产出。football_hits 是榜单的足球切片，用于事后核对「今天到底热了什么」。"
 }
