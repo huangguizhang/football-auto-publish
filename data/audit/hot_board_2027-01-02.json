@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 19:04:03",
-  "board_total": 130,
+  "generated_at": "2027-01-02 19:18:17",
+  "board_total": 131,
   "diag": {
     "providers": {
       "baidu": {
@@ -10,28 +10,28 @@
         "count": 50,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 3.45
+        "elapsed_s": 3.19
       },
       "weibo": {
         "status": "ok",
-        "count": 50,
+        "count": 51,
         "kind": "board",
         "tier": "P0",
-        "elapsed_s": 0.99
+        "elapsed_s": 1.1
       },
       "dongqiudi": {
         "status": "ok",
         "count": 30,
         "kind": "media",
         "tier": "P0",
-        "elapsed_s": 1.25
+        "elapsed_s": 1.18
       },
       "tieba": {
         "status": "ok",
         "count": 30,
         "kind": "ugc",
         "tier": "P0",
-        "elapsed_s": 1.5
+        "elapsed_s": 2.53
       },
       "sina_sports": {
         "status": "disabled",
@@ -65,37 +65,34 @@
       }
     },
     "errors": [],
-    "stale_dropped": 2,
+    "stale_dropped": 1,
     "unknown_time": 8,
     "stale_samples": [
       {
-        "title": "穆里尼奥与全世界为敌的 24 年，不是处境，是选择",
-        "age_h": 195.2
-      },
-      {
         "title": "梅西两送助攻！阿根廷85分钟扳平，劳塔罗补时绝杀英格兰",
-        "age_h": 163.6
+        "age_h": 163.8
       }
     ]
   },
   "football_hits": [],
   "candidates": [
     {
-      "word": "十年四次下课，皇马为什么还要请回穆里尼奥",
-      "rank": 22,
+      "word": "离开曼城后暂停执教，瓜迪奥拉希望找回更多家庭时间英超",
+      "rank": 13,
       "heat": 0,
       "source": "dongqiudi",
       "entities": [
-        "皇马"
+        "曼城",
+        "阿萨内·迪奥"
       ],
       "support": [
         {
-          "title": "十年四次下课，皇马为什么还要请回穆里尼奥",
-          "url": "https://www.dongqiudi.com/articles/6802956.html",
+          "title": "离开曼城后暂停执教，瓜迪奥拉希望找回更多家庭时间英超",
+          "url": "https://www.dongqiudi.com/articles/6803269.html",
           "source": "dongqiudi"
         }
       ],
-      "event_key": "皇马#coach",
+      "event_key": "曼城|阿萨内·迪奥#coach",
       "providers": [
         "dongqiudi"
       ],
